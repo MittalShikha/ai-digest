@@ -12,7 +12,15 @@ import re
 
 import requests
 
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
+# Primary endpoint, then the legacy Azure-hosted one (model ids without the publisher prefix).
+ENDPOINTS = [
+    ("https://models.github.ai/inference/chat/completions", lambda m: m),
+    ("https://models.inference.ai.azure.com/chat/completions", lambda m: m.split("/")[-1]),
+]
+
+
+class EndpointBroken(RuntimeError):
+    """The endpoint answered with something that isn't a chat API (try the next endpoint)."""
 CATALOG = "https://models.github.ai/catalog/models"
 # Tried in order; override with the GH_MODELS env var (comma-separated).
 PREFERRED = ["openai/gpt-4.1-mini", "openai/gpt-4o-mini", "openai/gpt-4.1", "openai/gpt-4o",
@@ -80,7 +88,7 @@ def _headers() -> dict:
             "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
 
 
-def _call(model: str, user: str) -> dict:
+def _call(endpoint: str, model: str, user: str) -> dict:
     body = {
         "model": model,
         "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
@@ -88,17 +96,17 @@ def _call(model: str, user: str) -> dict:
         "max_tokens": 3500,
         "response_format": {"type": "json_object"},
     }
-    r = requests.post(ENDPOINT, json=body, timeout=120, headers=_headers())
+    r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
     if r.status_code == 400 and "response_format" in r.text:
         body.pop("response_format")
-        r = requests.post(ENDPOINT, json=body, timeout=120, headers=_headers())
+        r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
     if not r.ok:
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
     try:
         text = r.json()["choices"][0]["message"]["content"] or ""
     except (ValueError, KeyError, IndexError) as e:
-        raise RuntimeError(f"unexpected response ({r.status_code}, {r.headers.get('content-type')}): "
-                           f"{r.text[:200]!r}") from e
+        raise EndpointBroken(f"unexpected response ({r.status_code}, {r.headers.get('content-type')}, "
+                             f"server={r.headers.get('server')}): {r.text[:200]!r}") from e
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     m = re.search(r"\{.*\}", text, re.S)
     try:
@@ -148,11 +156,17 @@ def generate(items: list[dict], detected: list[dict]) -> tuple[dict, str]:
     user = _prompt(trimmed, detected)
     ids = {i["id"] for i in items}
     errors = []
-    for model in _candidates():
-        try:
-            print(f"  … asking GitHub Models ({model})")
-            return _validate(_call(model, user), ids), model
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"{model}: {str(e)[:300]}")
-            print(f"    ✗ {model}: {str(e)[:300]}")
+    models = _candidates()
+    for endpoint, name_for in ENDPOINTS:
+        for model in models:
+            try:
+                print(f"  … asking {endpoint.split('/')[2]} ({name_for(model)})")
+                return _validate(_call(endpoint, name_for(model), user), ids), name_for(model)
+            except EndpointBroken as e:
+                errors.append(f"{endpoint.split('/')[2]}: {str(e)[:300]}")
+                print(f"    ✗ endpoint not usable: {str(e)[:300]}")
+                break  # same answer for every model, try the next endpoint
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{model}: {str(e)[:300]}")
+                print(f"    ✗ {model}: {str(e)[:300]}")
     raise RuntimeError("; ".join(errors))
