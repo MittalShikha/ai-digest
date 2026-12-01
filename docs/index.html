@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Daily Digest</title>
+  <meta name="description" content="Daily AI news, blogs, podcasts and papers with explainers and a quiz.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🧠</span>
+        <div>
+          <h1>AI Daily Digest</h1>
+          <p class="sub" id="updated">Loading…</p>
+        </div>
+      </div>
+      <div class="streak" id="streak" title="Daily streak: read something or take the quiz each day">🔥 <b>0</b><span>day streak</span></div>
+    </div>
+    <nav class="wrap tabs" role="tablist">
+      <button role="tab" data-tab="today" aria-selected="true">Today</button>
+      <button role="tab" data-tab="learn">Learn</button>
+      <button role="tab" data-tab="quiz">Quiz <span class="pill" id="quiz-pill"></span></button>
+      <button role="tab" data-tab="progress">Progress</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="tab-today" class="tab"></section>
+    <section id="tab-learn" class="tab" hidden></section>
+    <section id="tab-quiz" class="tab" hidden></section>
+    <section id="tab-progress" class="tab" hidden></section>
+  </main>
+
+  <footer class="wrap foot">
+    Built from free, open feeds · refreshed daily at 8:00 AM IST ·
+    <a href="https://github.com" id="repo-link" target="_blank" rel="noopener">source</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

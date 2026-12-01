@@ -1,0 +1,338 @@
+/* AI Daily Digest — static front end. Data: data/today.json, data/glossary.json.
+   Personal progress lives in this browser's localStorage only. */
+(() => {
+  "use strict";
+
+  // ------------------------------------------------------------ storage
+  const KEY = "aidigest:v1";
+  const blank = () => ({ read: {}, saved: {}, quiz: {}, days: [] });
+  let state = blank();
+  try { state = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {} };
+
+  const localDate = (d = new Date()) => {
+    const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000);
+    return z.toISOString().slice(0, 10);
+  };
+  const markActive = () => {
+    const t = localDate();
+    if (!state.days.includes(t)) { state.days.push(t); state.days.sort(); }
+  };
+
+  // ------------------------------------------------------------ utils
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+  const ago = (iso) => {
+    const h = (Date.now() - new Date(iso).getTime()) / 36e5;
+    if (!isFinite(h)) return "";
+    if (h < 1) return "just now";
+    if (h < 24) return `${Math.round(h)}h ago`;
+    const d = Math.round(h / 24);
+    return d === 1 ? "yesterday" : `${d}d ago`;
+  };
+  const shiftDay = (iso, n) => { const d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return localDate(d); };
+
+  let today = null;
+  let glossary = {};
+  let itemsById = {};
+  let termsByItem = {};
+
+  // ------------------------------------------------------------ tabs
+  const tabs = document.querySelectorAll(".tabs button");
+  function showTab(name, push = true) {
+    tabs.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
+    document.querySelectorAll(".tab").forEach((s) => (s.hidden = s.id !== `tab-${name}`));
+    if (name === "progress") renderProgress();
+    if (push) history.replaceState(null, "", `#${name}`);
+    window.scrollTo({ top: 0 });
+  }
+  tabs.forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
+
+  // ------------------------------------------------------------ streak
+  function streak() {
+    const set = new Set(state.days);
+    let d = localDate();
+    if (!set.has(d)) d = shiftDay(d, -1); // today isn't over yet
+    let n = 0;
+    while (set.has(d)) { n++; d = shiftDay(d, -1); }
+    return n;
+  }
+  function longestStreak() {
+    let best = 0, cur = 0, prev = null;
+    for (const d of state.days) {
+      cur = prev && shiftDay(prev, 1) === d ? cur + 1 : 1;
+      best = Math.max(best, cur); prev = d;
+    }
+    return best;
+  }
+  function renderHeader() {
+    $("#streak b").textContent = streak();
+    const done = state.quiz[today?.date];
+    $("#quiz-pill").textContent = today && !done?.finished ? today.quiz.length : "";
+  }
+
+  // ------------------------------------------------------------ today
+  function card(it) {
+    const isRead = !!state.read[it.id], isSaved = !!state.saved[it.id];
+    const meta = [
+      `<span class="src">${esc(it.source)}</span>`,
+      `<span>${ago(it.published)}</span>`,
+      it.minutes ? `<span>${it.section === "podcasts" ? "🎧" : "📖"} ${it.minutes} min</span>` : "",
+      it.upvotes ? `<span>▲ ${it.upvotes}</span>` : "",
+      it.also?.length ? `<span>also: ${esc(it.also.join(", "))}</span>` : "",
+    ].join("");
+    const tags = (termsByItem[it.id] || []).map((t) =>
+      `<button class="tag" data-term="${esc(t)}">${esc(t)}</button>`).join("");
+    const extra = [
+      it.discussion ? `<a class="link" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener">discussion</a>` : "",
+      it.pdf ? `<a class="link" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener">pdf</a>` : "",
+    ].join(" ");
+    const verb = it.section === "podcasts" ? "Listened" : "Read";
+    return `<article class="card${isRead ? " read" : ""}" data-id="${esc(it.id)}">
+      <div class="meta">${meta}</div>
+      <h3><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
+      ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
+      ${it.audio ? `<audio controls preload="none" src="${safeUrl(it.audio)}"></audio>` : ""}
+      <div class="row">${tags}<span class="spacer"></span>${extra}
+        <button class="act${isSaved ? " saved" : ""}" data-save="${esc(it.id)}">${isSaved ? "★ Saved" : "☆ Save"}</button>
+        <button class="act${isRead ? " on" : ""}" data-read="${esc(it.id)}">${isRead ? `✓ ${verb}` : `Mark ${verb.toLowerCase()}`}</button>
+      </div></article>`;
+  }
+
+  function renderToday() {
+    const el = $("#tab-today");
+    const sec = (title, icon, list) => !list?.length ? "" :
+      `<h2>${icon} ${title} <span class="count">${list.filter((i) => state.read[i.id]).length}/${list.length} done</span></h2>
+       <div class="cards">${list.map(card).join("")}</div>`;
+    const brief = today.brief?.length
+      ? `<div class="brief"><b>Today in 30 seconds</b><ul>${today.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></div>` : "";
+    el.innerHTML = brief + sec("Top news", "📰", today.news) + sec("Blogs", "✍️", today.blogs)
+      + sec("Podcasts", "🎙️", today.podcasts) + sec("Research papers", "📄", today.papers)
+      || `<div class="empty">No items today. Check the source health panel in Progress.</div>`;
+  }
+
+  function toggleRead(id, force) {
+    const it = itemsById[id];
+    if (!it) return;
+    const on = force ?? !state.read[id];
+    if (on) { state.read[id] = { title: it.title, url: it.url, section: it.section, date: localDate() }; markActive(); }
+    else delete state.read[id];
+    save(); renderToday(); renderHeader();
+  }
+  function toggleSave(id) {
+    const it = itemsById[id];
+    if (!it) return;
+    if (state.saved[id]) delete state.saved[id];
+    else state.saved[id] = { title: it.title, url: it.url, source: it.source, date: localDate() };
+    save(); renderToday();
+  }
+
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-read],[data-save],[data-term],[data-open]");
+    if (!t) return;
+    if (t.dataset.read) toggleRead(t.dataset.read);
+    else if (t.dataset.save) toggleSave(t.dataset.save);
+    else if (t.dataset.term) { showTab("learn"); focusTerm(t.dataset.term); }
+    else if (t.dataset.open && !state.read[t.dataset.open]) setTimeout(() => toggleRead(t.dataset.open, true), 300);
+  });
+
+  // ------------------------------------------------------------ learn
+  function renderLearn() {
+    const el = $("#tab-learn");
+    const terms = today.terms.map((t) => {
+      const refs = (t.item_ids || []).map((id) => itemsById[id]).filter(Boolean)
+        .map((i) => `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="muted">· ${esc(i.source)}</span></li>`).join("");
+      return `<div class="term" data-termcard="${esc(t.term.toLowerCase())}">
+        <div class="cat">${esc(t.category)}</div><h3>${esc(t.term)}</h3><p>${esc(t.explainer)}</p>
+        ${refs ? `<ul>${refs}</ul>` : ""}</div>`;
+    }).join("");
+    el.innerHTML = `<h2>💡 Technologies in today's content</h2><div class="cards">${terms}</div>
+      <h2>📚 Your glossary <span class="count">${Object.keys(glossary).length} terms seen so far</span></h2>
+      <input class="search" id="gl-search" type="search" placeholder="Search terms…" aria-label="Search glossary">
+      <div class="cards" id="gl-list" style="margin-top:10px"></div>`;
+    renderGlossary("");
+    $("#gl-search").addEventListener("input", (e) => renderGlossary(e.target.value));
+  }
+  function renderGlossary(q) {
+    q = q.trim().toLowerCase();
+    const list = Object.values(glossary)
+      .filter((g) => !q || g.term.toLowerCase().includes(q) || (g.definition || "").toLowerCase().includes(q))
+      .sort((a, b) => (b.last_seen || "").localeCompare(a.last_seen || "") || a.term.localeCompare(b.term));
+    $("#gl-list").innerHTML = list.map((g) => `<details class="gl">
+      <summary>${esc(g.term)} <small>· ${esc(g.category)} · seen ${g.count}× · last ${esc(g.last_seen)}</small></summary>
+      <p>${esc(g.definition)}</p>
+      ${g.recent?.length ? `<ul>${g.recent.map((r) => `<li><a href="${safeUrl(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="muted">${esc(r.date)}</span></li>`).join("")}</ul>` : ""}
+      </details>`).join("") || `<p class="muted">No matching terms.</p>`;
+  }
+  function focusTerm(name) {
+    const key = name.toLowerCase();
+    let el = document.querySelector(`[data-termcard="${CSS.escape(key)}"]`);
+    if (!el) {
+      $("#gl-search").value = name; renderGlossary(name);
+      el = $("#gl-list details"); if (el) el.open = true;
+    }
+    if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+  }
+
+  // ------------------------------------------------------------ quiz
+  function quizState() {
+    return state.quiz[today.date] ||= { answers: [], finished: false, score: 0, total: today.quiz.length, wrongTerms: [] };
+  }
+  function renderQuiz() {
+    const el = $("#tab-quiz");
+    const qs = quizState();
+    const qHtml = today.quiz.map((q, i) => {
+      const a = qs.answers[i];
+      const answered = a !== undefined && a !== null;
+      const opts = q.options.map((o, j) => {
+        let cls = "opt";
+        if (answered && j === q.answer) cls += " correct";
+        else if (answered && j === a) cls += " wrong";
+        return `<button class="${cls}" data-q="${i}" data-a="${j}" ${answered ? "disabled" : ""}>${esc(o)}</button>`;
+      }).join("");
+      const src = q.item_id && itemsById[q.item_id];
+      const exp = answered ? `<div class="explain"><b class="${a === q.answer ? "ok" : "no"}">${a === q.answer ? "Correct!" : "Not quite."}</b>
+        ${esc(q.explanation)} ${src ? `<a href="${safeUrl(src.url)}" target="_blank" rel="noopener">Source →</a>` : ""}</div>` : "";
+      return `<div class="q"><div class="num">Question ${i + 1} of ${today.quiz.length}${q.type === "tf" ? " · true / false" : ""}</div>
+        <h3>${esc(q.question)}</h3><div class="opts">${opts}</div>${exp}</div>`;
+    }).join("");
+    const score = qs.finished
+      ? `<div class="score"><div class="big">${qs.score}/${qs.total}</div>
+         <p>${qs.score === qs.total ? "Perfect score! 🎉" : qs.score / qs.total >= .6 ? "Nice work — keep the streak going." : "Good practice. Review the Learn tab and try again tomorrow."}</p>
+         <button class="btn ghost" id="retake">Practice again (first score is kept)</button></div>` : "";
+    el.innerHTML = `<h2>🧩 Daily quiz <span class="count">${esc(today.date)} · ${esc(today.engine)}</span></h2>
+      ${score}<div class="cards" style="margin-top:10px">${qHtml}</div>`;
+    $("#retake")?.addEventListener("click", () => { qs.practice = true; qs.answers = []; save(); renderQuiz(); });
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-q]");
+    if (!b || b.disabled) return;
+    const qs = quizState(), i = +b.dataset.q, a = +b.dataset.a;
+    qs.answers[i] = a;
+    if (!qs.practice) {
+      const q = today.quiz[i];
+      if (a !== q.answer) {
+        const text = (q.question + " " + q.options.join(" ")).toLowerCase();
+        today.terms.forEach((t) => { if (text.includes(t.term.toLowerCase()) && !qs.wrongTerms.includes(t.term)) qs.wrongTerms.push(t.term); });
+      }
+      if (today.quiz.every((_, k) => qs.answers[k] !== undefined && qs.answers[k] !== null)) {
+        qs.finished = true;
+        qs.score = today.quiz.filter((q, k) => qs.answers[k] === q.answer).length;
+        qs.total = today.quiz.length;
+        markActive();
+      }
+    }
+    save(); renderQuiz(); renderHeader();
+    if (qs.finished && !qs.practice) $("#tab-quiz .score")?.scrollIntoView({ behavior: "smooth" });
+  });
+
+  // ------------------------------------------------------------ progress
+  function renderProgress() {
+    if (!today) return;
+    const el = $("#tab-progress");
+    const reads = Object.values(state.read);
+    const weekAgo = shiftDay(localDate(), -6);
+    const thisWeek = reads.filter((r) => r.date >= weekAgo).length;
+    const quizzes = Object.entries(state.quiz).filter(([, q]) => q.finished).sort(([a], [b]) => a.localeCompare(b));
+    const totalQ = quizzes.reduce((s, [, q]) => s + q.total, 0);
+    const right = quizzes.reduce((s, [, q]) => s + q.score, 0);
+    const acc = totalQ ? Math.round((100 * right) / totalQ) + "%" : "–";
+
+    // last 28 days calendar, aligned so each row is a week ending today
+    const days = new Set(state.days), t = localDate();
+    const cal = Array.from({ length: 28 }, (_, i) => {
+      const d = shiftDay(t, i - 27);
+      return `<div class="${days.has(d) ? "on" : ""}${d === t ? " today" : ""}" title="${d}"></div>`;
+    }).join("");
+
+    const last = quizzes.slice(-14);
+    const bars = last.length ? `<div class="bars">${last.map(([d, q]) =>
+      `<div class="bar" style="height:${Math.max(3, (100 * q.score) / q.total)}%" title="${d}: ${q.score}/${q.total}"><span>${d.slice(8)}</span></div>`).join("")}</div>`
+      : `<p class="muted">Finish a daily quiz to see your accuracy trend.</p>`;
+
+    const weak = {};
+    quizzes.forEach(([, q]) => (q.wrongTerms || []).forEach((w) => (weak[w] = (weak[w] || 0) + 1)));
+    const weakList = Object.entries(weak).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+    const saved = Object.entries(state.saved).sort(([, a], [, b]) => b.date.localeCompare(a.date));
+    const health = today.sources || [];
+    const bad = health.filter((h) => !h.ok);
+
+    el.innerHTML = `<h2>📈 Your habit</h2>
+      <div class="stats">
+        <div class="stat"><div class="v">🔥 ${streak()}</div><div class="l">current streak</div></div>
+        <div class="stat"><div class="v">${longestStreak()}</div><div class="l">longest streak</div></div>
+        <div class="stat"><div class="v">${thisWeek}</div><div class="l">read / listened this week</div></div>
+        <div class="stat"><div class="v">${acc}</div><div class="l">quiz accuracy (${quizzes.length} quizzes)</div></div>
+      </div>
+      <h2>🗓️ Last 4 weeks</h2><div class="cal">${cal}</div>
+      <h2>🎯 Quiz scores</h2>${bars}
+      <h2>🔁 Review these topics</h2>
+      ${weakList.length ? `<div class="row">${weakList.map(([w, n]) => `<button class="tag" data-term="${esc(w)}">${esc(w)} · missed ${n}×</button>`).join("")}</div>`
+        : `<p class="muted">Topics you miss in quizzes will show up here.</p>`}
+      <h2>★ Saved for later <span class="count">${saved.length}</span></h2>
+      ${saved.length ? `<ul class="list">${saved.map(([id, s]) => `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+        <span class="muted">· ${esc(s.source)}</span> <button class="act" data-unsave="${esc(id)}">remove</button></li>`).join("")}</ul>`
+        : `<p class="muted">Tap ☆ Save on any card to keep it here.</p>`}
+      <h2>💾 Your data</h2>
+      <p class="muted" style="margin-top:0">Progress is stored only in this browser. Export it to back it up or move it to another device.</p>
+      <div class="tools"><button class="btn ghost" id="export">Export progress</button>
+        <label class="btn ghost">Import progress<input type="file" id="import" accept="application/json" hidden></label></div>
+      <h2>🩺 Source health <span class="count">${health.length - bad.length}/${health.length} OK · updated ${esc(ago(today.generated_at))}</span></h2>
+      <ul class="health">${health.map((h) => `<li class="${h.ok ? "" : "bad"}" title="${esc(h.error || "")}">${h.ok ? "✓" : "✗"} ${esc(h.name)} <span class="muted">${h.ok ? h.count : esc((h.error || "").slice(0, 40))}</span></li>`).join("")}</ul>`;
+
+    el.querySelectorAll("[data-unsave]").forEach((b) => b.addEventListener("click", () => {
+      delete state.saved[b.dataset.unsave]; save(); renderProgress(); renderToday();
+    }));
+    $("#export").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `ai-digest-progress-${localDate()}.json` });
+      a.click(); URL.revokeObjectURL(a.href);
+    });
+    $("#import").addEventListener("change", async (e) => {
+      try {
+        const incoming = JSON.parse(await e.target.files[0].text());
+        // merge rather than overwrite
+        state.read = { ...incoming.read, ...state.read };
+        state.saved = { ...incoming.saved, ...state.saved };
+        state.quiz = { ...incoming.quiz, ...state.quiz };
+        state.days = [...new Set([...(incoming.days || []), ...state.days])].sort();
+        save(); renderAll(); alert("Progress imported and merged.");
+      } catch (err) { alert("That file doesn't look like an AI Digest export."); }
+    });
+  }
+
+  // ------------------------------------------------------------ boot
+  function renderAll() {
+    renderToday(); renderLearn(); renderQuiz(); renderHeader();
+    if (!$("#tab-progress").hidden) renderProgress();
+  }
+
+  async function load() {
+    const gh = location.hostname.match(/^([\w-]+)\.github\.io$/);
+    if (gh) $("#repo-link").href = `https://github.com/${gh[1]}/${location.pathname.split("/")[1] || ""}`;
+    try {
+      const v = Date.now().toString().slice(0, -5); // cache-bust roughly every 100 s
+      const [t, g] = await Promise.all([
+        fetch(`data/today.json?v=${v}`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+        fetch(`data/glossary.json?v=${v}`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+      ]);
+      today = t; glossary = g;
+    } catch (e) {
+      $("#updated").textContent = "No digest yet";
+      $("#tab-today").innerHTML = `<div class="empty">The first daily digest hasn't been built yet.<br>
+        Run the “Daily digest” workflow in GitHub Actions (or wait for 8:00 AM IST).</div>`;
+      return;
+    }
+    for (const sec of ["news", "blogs", "podcasts", "papers"]) (today[sec] ||= []).forEach((i) => (itemsById[i.id] = i));
+    today.terms.forEach((t) => (t.item_ids || []).forEach((id) => (termsByItem[id] ||= []).push(t.term)));
+    const when = new Date(today.generated_at);
+    $("#updated").textContent = `${when.toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" })} · updated ${ago(today.generated_at)}`;
+    renderAll();
+    const hash = location.hash.slice(1);
+    if (["today", "learn", "quiz", "progress"].includes(hash)) showTab(hash, false);
+  }
+  load();
+})();

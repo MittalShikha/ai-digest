@@ -1,1 +1,59 @@
-# ai-digest
+# 🧠 AI Daily Digest
+
+A personal, **free** website that collects the day's AI news, blogs, podcasts and research papers in one place. It explains the technologies they mention and gives you a daily quiz to build a long-term learning habit.
+
+- **Today**: about 12 top news stories (deduped and ranked; stories covered by several outlets rank higher), the latest blog posts, podcast episodes with an inline player, and Hugging Face trending papers.
+- **Learn**: short explainers for the AI technologies that appear in today's content, plus a searchable glossary that grows every day.
+- **Quiz**: 8 questions on today's content, with instant feedback and links to the source.
+- **Progress**: daily streak, a 4-week calendar, quiz score trend, "review these topics", saved items, export/import of your progress, and a health check for every source.
+
+See [REQUIREMENTS.md](REQUIREMENTS.md) for the full spec.
+
+## How it works (₹0 / $0)
+
+| Piece | Free service |
+|-------|--------------|
+| Daily refresh at **8:00 AM IST** | GitHub Actions cron (`.github/workflows/daily.yml`) |
+| Content | Public RSS/Atom feeds, Hacker News Algolia API, Hugging Face Daily Papers API (`sources.yaml`) |
+| Explainers and quiz | **GitHub Models** free tier through the built-in `GITHUB_TOKEN`; falls back to a rule-based generator automatically |
+| Hosting | GitHub Pages (static files in `docs/`) |
+| Your progress | Your browser's localStorage (no account, no tracking) |
+
+## One-time setup (about 5 minutes)
+
+1. **Create a public GitHub repo** named `ai-digest` and push this folder to it (`main` branch).
+   _GitHub Pages and Actions are free for public repos. Only the content digest is public. Your reading progress never leaves your browser._
+2. In the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+3. Go to **Actions → Daily digest → Run workflow** to build the first digest. It takes about 1–2 minutes.
+4. Open **`https://<your-username>.github.io/ai-digest/`**. Bookmark it, or use "Add to Home Screen" on your phone.
+
+From then on it refreshes itself every day at 8:00 AM IST. If a run fails, GitHub emails you.
+
+## Customizing
+
+- **Add or remove sources:** edit `sources.yaml`. Any RSS/Atom feed works. Add `ai_filter: true` for general feeds so only AI-related items are kept.
+- **Change the refresh time:** edit the `cron` line in `.github/workflows/daily.yml` (it is in UTC; IST = UTC + 5:30).
+- **Change the LLM:** set a repo variable or env `GH_MODELS` to a comma-separated list of GitHub Models IDs (e.g. `openai/gpt-4.1-mini`).
+- **Add glossary terms:** add entries to `scripts/glossary_seed.json`. These drive term detection and the no-LLM fallback.
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+```
+
+```bash
+python scripts/build_digest.py --no-llm
+```
+
+```bash
+cd docs && python -m http.server 8000
+```
+
+To test without network access: `python tests/make_fixtures.py fixtures && python scripts/build_digest.py --offline fixtures`.
+
+## Notes
+
+- Only titles, short summaries and links are shown. Full content stays on the publishers' sites.
+- One broken feed never breaks the site. It shows as ✗ under **Progress → Source health**, and the rest carries on.
+- GitHub pauses scheduled workflows after 60 days with no repository activity. The daily data commit keeps it active.
