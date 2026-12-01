@@ -51,7 +51,7 @@ def _candidates() -> list[str]:
     env = os.environ.get("GH_MODELS")
     prefs = [m.strip() for m in env.split(",")] if env else PREFERRED
     try:
-        r = requests.get(CATALOG, timeout=20, headers={"Authorization": f"Bearer {_token()}"})
+        r = requests.get(CATALOG, timeout=20, headers=_headers())
         r.raise_for_status()
         cat = r.json()
         avail = {m["id"] for m in cat}
@@ -59,8 +59,10 @@ def _candidates() -> list[str]:
         if not picked:  # catalog changed: take any low-tier chat model
             picked = [m["id"] for m in cat if m.get("rate_limit_tier") == "low"
                       and "text" in (m.get("supported_output_modalities") or ["text"])][:3]
+        print(f"  … GitHub Models catalog: {len(avail)} models, trying {picked or prefs}")
         return picked or prefs
-    except Exception:  # noqa: BLE001
+    except Exception as e:  # noqa: BLE001
+        print(f"  … could not read GitHub Models catalog ({str(e)[:150]}); using defaults")
         return prefs
 
 
@@ -73,6 +75,11 @@ def _prompt(items: list[dict], detected: list[dict]) -> str:
     return f"Detected terms: {terms}\n\nToday's items:\n" + "\n".join(lines)
 
 
+def _headers() -> dict:
+    return {"Authorization": f"Bearer {_token()}", "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+
+
 def _call(model: str, user: str) -> dict:
     body = {
         "model": model,
@@ -81,16 +88,23 @@ def _call(model: str, user: str) -> dict:
         "max_tokens": 3500,
         "response_format": {"type": "json_object"},
     }
-    r = requests.post(ENDPOINT, json=body, timeout=120,
-                      headers={"Authorization": f"Bearer {_token()}", "Content-Type": "application/json"})
+    r = requests.post(ENDPOINT, json=body, timeout=120, headers=_headers())
     if r.status_code == 400 and "response_format" in r.text:
         body.pop("response_format")
-        r = requests.post(ENDPOINT, json=body, timeout=120,
-                          headers={"Authorization": f"Bearer {_token()}", "Content-Type": "application/json"})
-    r.raise_for_status()
-    text = r.json()["choices"][0]["message"]["content"]
+        r = requests.post(ENDPOINT, json=body, timeout=120, headers=_headers())
+    if not r.ok:
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+    try:
+        text = r.json()["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError) as e:
+        raise RuntimeError(f"unexpected response ({r.status_code}, {r.headers.get('content-type')}): "
+                           f"{r.text[:200]!r}") from e
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     m = re.search(r"\{.*\}", text, re.S)
-    return json.loads(m.group(0) if m else text)
+    try:
+        return json.loads(m.group(0) if m else text)
+    except ValueError as e:
+        raise RuntimeError(f"model reply was not JSON: {text[:200]!r}") from e
 
 
 def _validate(data: dict, ids: set[str]) -> dict:
@@ -139,5 +153,6 @@ def generate(items: list[dict], detected: list[dict]) -> tuple[dict, str]:
             print(f"  … asking GitHub Models ({model})")
             return _validate(_call(model, user), ids), model
         except Exception as e:  # noqa: BLE001
-            errors.append(f"{model}: {str(e)[:120]}")
+            errors.append(f"{model}: {str(e)[:300]}")
+            print(f"    ✗ {model}: {str(e)[:300]}")
     raise RuntimeError("; ".join(errors))
