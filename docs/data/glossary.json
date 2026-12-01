@@ -4,7 +4,7 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Netomi unlocks the agentic web for the enterprise",
@@ -34,7 +34,7 @@
   "category": "Models",
   "definition": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
@@ -54,7 +54,7 @@
   "category": "Infrastructure",
   "definition": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -74,7 +74,7 @@
   "category": "Architecture",
   "definition": "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them. The model can have a huge total parameter count while using only a fraction per token, which keeps it cheap to run.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
@@ -89,7 +89,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
@@ -104,7 +104,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
