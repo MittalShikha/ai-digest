@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:46:42+00:00",
+ "generated_at": "2026-12-01T15:48:34+00:00",
  "date": "2026-12-01",
  "engine": "rule-based",
  "brief": [
@@ -15,9 +15,9 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "discussion": "https://news.ycombinator.com/item?id=50707834",
-   "summary": "747 points · 392 comments on Hacker News",
+   "summary": "748 points · 392 comments on Hacker News",
    "published": "2026-11-30T22:55:32+00:00",
-   "points": 747,
+   "points": 748,
    "also": []
   },
   {
@@ -186,39 +186,16 @@
    "minutes": 3
   },
   {
-   "id": "5cc76b6f65",
+   "id": "56ed04547c",
    "section": "blogs",
-   "source": "Import AI",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "summary": "What else reaches back in time besides AI?",
-   "published": "2026-11-30T13:31:36+00:00",
-   "minutes": 4
+   "source": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "published": "2026-11-30T08:00:00+00:00"
   }
  ],
  "podcasts": [
-  {
-   "id": "308aa07d79",
-   "section": "podcasts",
-   "source": "Latent Space",
-   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-   "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-   "published": "2026-11-30T18:51:36+00:00",
-   "minutes": 82,
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3"
-  },
-  {
-   "id": "ee98a80629",
-   "section": "podcasts",
-   "source": "Dwarkesh Podcast",
-   "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-   "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-   "summary": "New podcast episode between Ege Erdil and Daniel Kokotajlo. I thought this was going to be a debate, but they ended up agreeing on a lot more than I expected. Their main point of disagreement is how likely it is that we get some intelligence explosion that gives us AIs more competent than any human…",
-   "published": "2026-11-27T18:01:14+00:00",
-   "minutes": 96,
-   "audio": "https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3"
-  },
   {
    "id": "4802e16531",
    "section": "podcasts",
@@ -240,6 +217,17 @@
    "published": "2026-11-26T10:00:00+00:00",
    "minutes": 56,
    "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/45701c1a/c3f3fb4a.mp3"
+  },
+  {
+   "id": "b8b3c3bc0d",
+   "section": "podcasts",
+   "source": "TWIML AI Podcast",
+   "title": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
+   "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
+   "summary": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo. We discuss why he believes reliable reasoning requires explicit representations of knowledge and uncertainty…",
+   "published": "2026-11-24T20:15:00+00:00",
+   "minutes": 70,
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN2250038870.mp3"
   }
  ],
  "papers": [
@@ -306,6 +294,7 @@
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
     "87b7d18bd6",
+    "56ed04547c",
     "7adef1ab4e",
     "886f21d44e"
    ]
@@ -398,7 +387,7 @@
    "options": [
     "Hugging Face",
     "Google Research",
-    "Microsoft Research",
+    "OpenAI",
     "Interconnects"
    ],
    "answer": 3,
@@ -410,7 +399,7 @@
    "question": "Which source published: “Squashfs: Fix a lot of AI issues and AI style issues”?",
    "options": [
     "The Decoder",
-    "MIT Technology Review",
+    "Microsoft Research",
     "Google Research",
     "Hacker News"
    ],
@@ -565,8 +554,9 @@
   {
    "name": "Import AI",
    "section": "blogs",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
   },
   {
    "name": "The Gradient",
@@ -577,8 +567,9 @@
   {
    "name": "Latent Space",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/1084089.rss"
   },
   {
    "name": "Practical AI",
@@ -595,8 +586,9 @@
   {
    "name": "Dwarkesh Podcast",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/69345.rss"
   },
   {
    "name": "Lex Fridman",
