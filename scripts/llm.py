@@ -12,10 +12,9 @@ import re
 
 import requests
 
-# Primary endpoint, then the legacy Azure-hosted one (model ids without the publisher prefix).
+# Add more (url, model-name mapper) pairs here if GitHub publishes another endpoint.
 ENDPOINTS = [
     ("https://models.github.ai/inference/chat/completions", lambda m: m),
-    ("https://models.inference.ai.azure.com/chat/completions", lambda m: m.split("/")[-1]),
 ]
 
 
@@ -96,7 +95,10 @@ def _call(endpoint: str, model: str, user: str) -> dict:
         "max_tokens": 3500,
         "response_format": {"type": "json_object"},
     }
-    r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
+    try:
+        r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
+    except requests.ConnectionError as e:
+        raise EndpointBroken(f"cannot connect: {str(e)[:150]}") from e
     if r.status_code == 400 and "response_format" in r.text:
         body.pop("response_format")
         r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
