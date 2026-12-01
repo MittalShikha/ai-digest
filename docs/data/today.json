@@ -1,0 +1,620 @@
+{
+ "generated_at": "2026-12-01T15:46:42+00:00",
+ "date": "2026-12-01",
+ "engine": "rule-based",
+ "brief": [
+  "Initial Assessment of Anthropic's Findings on Lattice Cryptography (Hacker News)",
+  "People report Claude sabotages any ML-related projects/tasks (Hacker News)",
+  "Squashfs: Fix a lot of AI issues and AI style issues (Hacker News)"
+ ],
+ "news": [
+  {
+   "id": "0e3bf56e0a",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "discussion": "https://news.ycombinator.com/item?id=50707834",
+   "summary": "747 points · 392 comments on Hacker News",
+   "published": "2026-11-30T22:55:32+00:00",
+   "points": 747,
+   "also": []
+  },
+  {
+   "id": "b4c6ceb95b",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "discussion": "https://news.ycombinator.com/item?id=50698797",
+   "summary": "1085 points · 369 comments on Hacker News",
+   "published": "2026-11-30T12:09:28+00:00",
+   "points": 1085,
+   "also": []
+  },
+  {
+   "id": "8240c66d18",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "discussion": "https://news.ycombinator.com/item?id=50713966",
+   "summary": "178 points · 127 comments on Hacker News",
+   "published": "2026-12-01T12:13:00+00:00",
+   "points": 178,
+   "also": []
+  },
+  {
+   "id": "7407e5910c",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+   "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+   "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his…",
+   "published": "2026-12-01T15:21:28+00:00",
+   "also": []
+  },
+  {
+   "id": "88f88b2961",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "published": "2026-12-01T15:10:22+00:00",
+   "also": []
+  },
+  {
+   "id": "22a8b089e6",
+   "section": "news",
+   "source": "MIT Technology Review",
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and…",
+   "published": "2026-12-01T15:00:00+00:00",
+   "minutes": 5,
+   "also": []
+  },
+  {
+   "id": "a628224de1",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+   "published": "2026-12-01T14:55:32+00:00",
+   "also": []
+  },
+  {
+   "id": "042396d3a2",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+   "published": "2026-12-01T14:00:00+00:00",
+   "also": []
+  },
+  {
+   "id": "62ad41a383",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter…",
+   "published": "2026-12-01T13:29:36+00:00",
+   "also": []
+  },
+  {
+   "id": "87b7d18bd6",
+   "section": "news",
+   "source": "MIT Technology Review",
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities…",
+   "published": "2026-12-01T13:00:00+00:00",
+   "minutes": 2,
+   "also": []
+  },
+  {
+   "id": "fa03a191c3",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing…",
+   "published": "2026-12-01T12:31:34+00:00",
+   "also": []
+  },
+  {
+   "id": "0489663c74",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+   "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+   "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+   "published": "2026-12-01T12:28:12+00:00",
+   "also": []
+  }
+ ],
+ "blogs": [
+  {
+   "id": "e093bb0035",
+   "section": "blogs",
+   "source": "Hugging Face",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "summary": "",
+   "published": "2026-11-30T22:15:02+00:00"
+  },
+  {
+   "id": "1acced7548",
+   "section": "blogs",
+   "source": "Google Research",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "summary": "Climate & Sustainability",
+   "published": "2026-11-30T19:25:53+00:00"
+  },
+  {
+   "id": "b9352a7323",
+   "section": "blogs",
+   "source": "Microsoft Research",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap…",
+   "published": "2026-11-30T17:00:54+00:00",
+   "minutes": 7
+  },
+  {
+   "id": "4dbb5820bd",
+   "section": "blogs",
+   "source": "Hugging Face",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "summary": "",
+   "published": "2026-11-30T16:17:39+00:00"
+  },
+  {
+   "id": "fc5f805c35",
+   "section": "blogs",
+   "source": "Interconnects",
+   "title": "My recent talks on the state of post-training & open models",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "summary": "Some things I’ve spent a lot of time on in the last few months.",
+   "published": "2026-11-30T14:15:28+00:00",
+   "minutes": 3
+  },
+  {
+   "id": "5cc76b6f65",
+   "section": "blogs",
+   "source": "Import AI",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "summary": "What else reaches back in time besides AI?",
+   "published": "2026-11-30T13:31:36+00:00",
+   "minutes": 4
+  }
+ ],
+ "podcasts": [
+  {
+   "id": "308aa07d79",
+   "section": "podcasts",
+   "source": "Latent Space",
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+   "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+   "published": "2026-11-30T18:51:36+00:00",
+   "minutes": 82,
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3"
+  },
+  {
+   "id": "ee98a80629",
+   "section": "podcasts",
+   "source": "Dwarkesh Podcast",
+   "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+   "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+   "summary": "New podcast episode between Ege Erdil and Daniel Kokotajlo. I thought this was going to be a debate, but they ended up agreeing on a lot more than I expected. Their main point of disagreement is how likely it is that we get some intelligence explosion that gives us AIs more competent than any human…",
+   "published": "2026-11-27T18:01:14+00:00",
+   "minutes": 96,
+   "audio": "https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3"
+  },
+  {
+   "id": "4802e16531",
+   "section": "podcasts",
+   "source": "Hard Fork",
+   "title": "How A.I. Is Transforming Mathematics",
+   "url": "https://www.nytimes.com/column/hard-fork",
+   "summary": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing. An interview with the mathematician Terence Tao, a Fields Medal winner who is thinking…",
+   "published": "2026-11-27T11:00:00+00:00",
+   "minutes": 38,
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/912177c1-4ce9-4a8d-81e7-af816ca8a851/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=912177c1-4ce9-4a8d-81e7-af816ca8a851&feed=l2i9YnTd"
+  },
+  {
+   "id": "7adef1ab4e",
+   "section": "podcasts",
+   "source": "Practical AI",
+   "title": "Humans in a Post-Human World",
+   "url": "https://share.transistor.fm/s/45701c1a",
+   "summary": "I’ve spent more than forty years writing software. AI agents now write it better than I do. My daughter Athena is fourteen and earns straight A’s in high school. How do I help her choose a career when her AI study partner will likely do that work better than she can? Today those agents are my…",
+   "published": "2026-11-26T10:00:00+00:00",
+   "minutes": 56,
+   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/45701c1a/c3f3fb4a.mp3"
+  }
+ ],
+ "papers": [
+  {
+   "id": "4fc0580088",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+   "url": "https://huggingface.co/papers/2611.40972",
+   "pdf": "https://arxiv.org/pdf/2611.40972",
+   "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a…",
+   "published": "2026-11-29T19:00:00.000Z",
+   "upvotes": 55
+  },
+  {
+   "id": "6a1f2bca41",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "https://huggingface.co/papers/2611.41909",
+   "pdf": "https://arxiv.org/pdf/2611.41909",
+   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning…",
+   "published": "2026-11-29T19:00:00.000Z",
+   "upvotes": 50
+  },
+  {
+   "id": "ba918429b7",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "url": "https://huggingface.co/papers/2611.40926",
+   "pdf": "https://arxiv.org/pdf/2611.40926",
+   "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size…",
+   "published": "2026-11-29T19:00:00.000Z",
+   "upvotes": 35
+  },
+  {
+   "id": "7864b5f1f6",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+   "url": "https://huggingface.co/papers/2611.41506",
+   "pdf": "https://arxiv.org/pdf/2611.41506",
+   "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better…",
+   "published": "2026-11-29T19:00:00.000Z",
+   "upvotes": 29
+  },
+  {
+   "id": "886f21d44e",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+   "url": "https://huggingface.co/papers/2611.41879",
+   "pdf": "https://arxiv.org/pdf/2611.41879",
+   "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and…",
+   "published": "2026-11-29T19:00:00.000Z",
+   "upvotes": 24
+  }
+ ],
+ "terms": [
+  {
+   "term": "AI Agent",
+   "category": "Applications",
+   "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
+   "item_ids": [
+    "87b7d18bd6",
+    "7adef1ab4e",
+    "886f21d44e"
+   ]
+  },
+  {
+   "term": "Transformer",
+   "category": "Architecture",
+   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+   "item_ids": [
+    "ba918429b7",
+    "7864b5f1f6"
+   ]
+  },
+  {
+   "term": "Diffusion Model",
+   "category": "Models",
+   "explainer": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_ids": [
+    "6a1f2bca41",
+    "7864b5f1f6"
+   ]
+  },
+  {
+   "term": "GPU",
+   "category": "Infrastructure",
+   "explainer": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
+   "item_ids": [
+    "a628224de1",
+    "fa03a191c3"
+   ]
+  },
+  {
+   "term": "Mixture of Experts",
+   "category": "Architecture",
+   "explainer": "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them. The model can have a huge total parameter count while using only a fraction per token, which keeps it cheap to run.",
+   "item_ids": [
+    "ba918429b7"
+   ]
+  },
+  {
+   "term": "Tool Use",
+   "category": "Techniques",
+   "explainer": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+   "item_ids": [
+    "886f21d44e"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "question": "Which description best matches “AI Agent”?",
+   "options": [
+    "A system where a language model plans and takes multi-step actions toward a goal.",
+    "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
+    "Automatic this: models that convert spoken audio into text.",
+    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning."
+   ],
+   "answer": 0,
+   "explanation": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
+   "item_id": "87b7d18bd6"
+  },
+  {
+   "type": "mcq",
+   "question": "Which description best matches “Diffusion Model”?",
+   "options": [
+    "Large facilities filled with servers and AI accelerators.",
+    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.",
+    "Laws and policies governing how AI is developed and used.",
+    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them."
+   ],
+   "answer": 1,
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": "6a1f2bca41"
+  },
+  {
+   "type": "tf",
+   "question": "True or false: Tool Use is described as follows. “A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.”",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "Tool Use: A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+   "item_id": null
+  },
+  {
+   "type": "mcq",
+   "question": "Which source published: “My recent talks on the state of post-training & open models”?",
+   "options": [
+    "Hugging Face",
+    "Google Research",
+    "Microsoft Research",
+    "Interconnects"
+   ],
+   "answer": 3,
+   "explanation": "It came from Interconnects. Open it to read the full story.",
+   "item_id": "fc5f805c35"
+  },
+  {
+   "type": "mcq",
+   "question": "Which source published: “Squashfs: Fix a lot of AI issues and AI style issues”?",
+   "options": [
+    "The Decoder",
+    "MIT Technology Review",
+    "Google Research",
+    "Hacker News"
+   ],
+   "answer": 3,
+   "explanation": "It came from Hacker News. Open it to read the full story.",
+   "item_id": "8240c66d18"
+  },
+  {
+   "type": "mcq",
+   "question": "Which term is described here? “Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks.”",
+   "options": [
+    "GPU",
+    "Vector Database",
+    "Quantization",
+    "KV Cache"
+   ],
+   "answer": 0,
+   "explanation": "This describes GPU. Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
+   "item_id": "a628224de1"
+  },
+  {
+   "type": "mcq",
+   "question": "Which term is described here? “An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them.”",
+   "options": [
+    "Attention",
+    "Mixture of Experts",
+    "State Space Model",
+    "Transformer"
+   ],
+   "answer": 1,
+   "explanation": "This describes Mixture of Experts. An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them. The model can have a huge total parameter count while using only a fraction per token, which keeps it cheap to run.",
+   "item_id": "ba918429b7"
+  },
+  {
+   "type": "mcq",
+   "question": "Which description best matches “Transformer”?",
+   "options": [
+    "The neural network architecture behind most modern AI models.",
+    "An alternative sequence architecture to transformers, such as this, that processes sequences in linear time, which makes very long contexts more efficient.",
+    "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks.",
+    "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior."
+   ],
+   "answer": 0,
+   "explanation": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+   "item_id": "ba918429b7"
+  }
+ ],
+ "sources": [
+  {
+   "name": "MIT Technology Review",
+   "section": "news",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "The Verge",
+   "section": "news",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "TechCrunch",
+   "section": "news",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "VentureBeat",
+   "section": "news",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
+  },
+  {
+   "name": "Ars Technica",
+   "section": "news",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "The Decoder",
+   "section": "news",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Hacker News",
+   "section": "news",
+   "ok": true,
+   "count": 14
+  },
+  {
+   "name": "OpenAI",
+   "section": "blogs",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Google DeepMind",
+   "section": "blogs",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Google Research",
+   "section": "blogs",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Hugging Face",
+   "section": "blogs",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Microsoft Research",
+   "section": "blogs",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "BAIR",
+   "section": "blogs",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Simon Willison",
+   "section": "blogs",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "Lilian Weng",
+   "section": "blogs",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Ahead of AI (Raschka)",
+   "section": "blogs",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "Interconnects",
+   "section": "blogs",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "Import AI",
+   "section": "blogs",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "The Gradient",
+   "section": "blogs",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "Latent Space",
+   "section": "podcasts",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Practical AI",
+   "section": "podcasts",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "TWIML AI Podcast",
+   "section": "podcasts",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "section": "podcasts",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Lex Fridman",
+   "section": "podcasts",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "name": "Hard Fork",
+   "section": "podcasts",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "Hugging Face Daily Papers",
+   "section": "papers",
+   "ok": true,
+   "count": 50
+  }
+ ]
+}

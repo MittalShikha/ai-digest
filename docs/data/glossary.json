@@ -1,0 +1,117 @@
+{
+ "ai agent": {
+  "term": "AI Agent",
+  "category": "Applications",
+  "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Securing the enterprise with AI detection and response",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Humans in a Post-Human World",
+    "url": "https://share.transistor.fm/s/45701c1a",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2611.41879",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "diffusion model": {
+  "term": "Diffusion Model",
+  "category": "Models",
+  "definition": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "url": "https://huggingface.co/papers/2611.41909",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "url": "https://huggingface.co/papers/2611.41506",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "gpu": {
+  "term": "GPU",
+  "category": "Infrastructure",
+  "definition": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "mixture of experts": {
+  "term": "Mixture of Experts",
+  "category": "Architecture",
+  "definition": "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them. The model can have a huge total parameter count while using only a fraction per token, which keeps it cheap to run.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+    "url": "https://huggingface.co/papers/2611.40926",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "tool use": {
+  "term": "Tool Use",
+  "category": "Techniques",
+  "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2611.41879",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "transformer": {
+  "term": "Transformer",
+  "category": "Architecture",
+  "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+  "first_seen": "2026-12-01",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+    "url": "https://huggingface.co/papers/2611.40926",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "url": "https://huggingface.co/papers/2611.41506",
+    "date": "2026-12-01"
+   }
+  ],
+  "last_seen": "2026-12-01"
+ }
+}
