@@ -4,30 +4,70 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "url": "https://huggingface.co/papers/2611.41901",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "url": "https://huggingface.co/papers/2612.02356",
+    "date": "2026-12-02"
+   },
    {
     "title": "Netomi unlocks the agentic web for the enterprise",
     "url": "https://openai.com/business/customer-stories/netomi-2026",
     "date": "2026-12-01"
-   },
-   {
-    "title": "Securing the enterprise with AI detection and response",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Humans in a Post-Human World",
-    "url": "https://share.transistor.fm/s/45701c1a",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-    "url": "https://huggingface.co/papers/2611.41879",
-    "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
+ },
+ "benchmark": {
+  "term": "Benchmark",
+  "category": "Research",
+  "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+  "first_seen": "2026-12-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "date": "2026-12-02"
+   }
+  ],
+  "last_seen": "2026-12-02"
+ },
+ "copyright and training data": {
+  "term": "Copyright and Training Data",
+  "category": "Policy",
+  "definition": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
+  "first_seen": "2026-12-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "url": "https://huggingface.co/papers/2611.41901",
+    "date": "2026-12-02"
+   }
+  ],
+  "last_seen": "2026-12-02"
  },
  "diffusion model": {
   "term": "Diffusion Model",
@@ -48,6 +88,21 @@
    }
   ],
   "last_seen": "2026-12-01"
+ },
+ "embedding": {
+  "term": "Embedding",
+  "category": "Fundamentals",
+  "definition": "A dense numeric vector that represents the meaning of text, images or other data. Similar items end up close together, which powers semantic search and RAG.",
+  "first_seen": "2026-12-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "date": "2026-12-02"
+   }
+  ],
+  "last_seen": "2026-12-02"
  },
  "gpu": {
   "term": "GPU",
@@ -84,6 +139,21 @@
   ],
   "last_seen": "2026-12-01"
  },
+ "multimodal": {
+  "term": "Multimodal",
+  "category": "Models",
+  "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+  "first_seen": "2026-12-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "date": "2026-12-02"
+   }
+  ],
+  "last_seen": "2026-12-02"
+ },
  "tool use": {
   "term": "Tool Use",
   "category": "Techniques",
@@ -118,5 +188,20 @@
    }
   ],
   "last_seen": "2026-12-01"
+ },
+ "video generation": {
+  "term": "Video Generation",
+  "category": "Models",
+  "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
+  "first_seen": "2026-12-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "url": "https://huggingface.co/papers/2612.02428",
+    "date": "2026-12-02"
+   }
+  ],
+  "last_seen": "2026-12-02"
  }
 }
