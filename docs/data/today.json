@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:39:37+00:00",
+ "generated_at": "2026-12-03T08:41:29+00:00",
  "date": "2026-12-03",
  "engine": "rule-based",
  "brief": [],
@@ -12,7 +12,7 @@
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
    "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-   "comments": 457,
+   "comments": 458,
    "published": "2026-12-02T20:28:54+00:00",
    "points": 707,
    "also": []
@@ -37,10 +37,10 @@
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "summary": "Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels",
-   "comments": 159,
+   "summary": "If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security.",
+   "comments": 160,
    "published": "2026-12-02T21:26:00+00:00",
-   "points": 739,
+   "points": 741,
    "also": []
   },
   {
@@ -388,7 +388,7 @@
    "pdf": "https://arxiv.org/pdf/2612.04362",
    "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
    "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 15
+   "upvotes": 16
   },
   {
    "id": "f891568617",
