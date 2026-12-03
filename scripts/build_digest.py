@@ -275,7 +275,17 @@ def make_lead(text: str, limit: int = 210) -> str:
 
 def weak_lead(it: dict) -> bool:
     summ = it.get("summary", "")
-    return len(summ) < 90 or summ.lower().startswith(it["title"].lower()[:40])
+    return (len(summ) < 90 or summ.lower().startswith(it["title"].lower()[:40])
+            or bool(GENERIC_DESC.search(summ)) or bool(NAV_JUNK.search(summ)))
+
+
+GENERIC_DESC = re.compile(r"^(a (blog )?post by|read (more|the latest)|subscribe|sign (in|up)|welcome to)", re.I)
+NAV_JUNK = re.compile(r"\b(Ctrl ?K|cookie|sign in|log in|subscribe|newsletter|all rights reserved)\b", re.I)
+
+
+def good_text(txt: str) -> bool:
+    return (len(txt) >= 80 and len(txt.split()) >= 12 and "." in txt
+            and not GENERIC_DESC.search(txt) and not NAV_JUNK.search(txt))
 
 
 def fetch_description(session: requests.Session, url: str) -> str:
@@ -284,11 +294,13 @@ def fetch_description(session: requests.Session, url: str) -> str:
     page = r.text[:400_000]
     for tag in META_DESC.findall(page):
         m = CONTENT_ATTR.search(tag)
-        if m:
+        if m and good_text(strip_html(m.group(1), 600)):
             return strip_html(m.group(1), 600)
-    for p in PARA.findall(page):
+    # Otherwise: the first real paragraph of the article body (after the headline, skipping navigation)
+    start = min([i for i in (page.find("<article"), page.find("<h1")) if i >= 0], default=0)
+    for p in PARA.findall(page[start:]):
         txt = strip_html(p, 600)
-        if len(txt) >= 80:
+        if good_text(txt):
             return txt
     return ""
 
@@ -301,7 +313,7 @@ def enrich_leads(items: list[dict], session: requests.Session) -> None:
     def work(it):
         try:
             desc = fetch_description(session, it["url"])
-            if len(desc) > len(it.get("summary", "")):
+            if desc and (weak_lead({**it, "summary": it.get("summary", "")}) or len(desc) > len(it.get("summary", ""))):
                 it["summary"] = desc
         except Exception:  # noqa: BLE001
             pass
