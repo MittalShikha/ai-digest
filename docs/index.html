@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Daily Digest</title>
   <meta name="description" content="Daily AI news, blogs, podcasts and papers with explainers and a quiz.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='lg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%239333ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23lg)'/%3E%3Cpath d='M16 6C16.9 10.6 19.4 14.1 25 15 19.4 15.9 16.9 19.4 16 24 15.1 19.4 12.6 15.9 7 15 12.6 14.1 15.1 10.6 16 6Z' fill='%23fff'/%3E%3Ccircle cx='24' cy='24.5' r='1.9' fill='%23fff' opacity='.85'/%3E%3Ccircle cx='8.5' cy='8' r='1.4' fill='%23fff' opacity='.7'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap top-inner">
       <div class="brand">
-        <span class="logo" aria-hidden="true">🧠</span>
+        <span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#9333ea"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6C16.9 10.6 19.4 14.1 25 15 19.4 15.9 16.9 19.4 16 24 15.1 19.4 12.6 15.9 7 15 12.6 14.1 15.1 10.6 16 6Z" fill="#fff"/><circle cx="24" cy="24.5" r="1.9" fill="#fff" opacity=".85"/><circle cx="8.5" cy="8" r="1.4" fill="#fff" opacity=".7"/></svg></span>
         <div>
           <h1>AI Daily Digest</h1>
           <p class="sub" id="updated">Loading…</p>
@@ -22,6 +22,7 @@
     </div>
     <nav class="wrap tabs" role="tablist">
       <button role="tab" data-tab="today" aria-selected="true">Today</button>
+      <button role="tab" data-tab="podcasts">Podcasts</button>
       <button role="tab" data-tab="learn">Learn</button>
       <button role="tab" data-tab="quiz">Quiz <span class="pill" id="quiz-pill"></span></button>
       <button role="tab" data-tab="progress">Progress</button>
@@ -30,6 +31,7 @@
 
   <main class="wrap">
     <section id="tab-today" class="tab"></section>
+    <section id="tab-podcasts" class="tab" hidden></section>
     <section id="tab-learn" class="tab" hidden></section>
     <section id="tab-quiz" class="tab" hidden></section>
     <section id="tab-progress" class="tab" hidden></section>

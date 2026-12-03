@@ -74,26 +74,35 @@
   }
 
   // ------------------------------------------------------------ today
+  const FALLBACK_SUMMARY = {
+    news: "Open the article for the full story.",
+    blogs: "Open the post to read it in full.",
+    podcasts: "Open the episode page for show notes.",
+    papers: "Open the paper page for the abstract.",
+  };
   function card(it) {
     const isRead = !!state.read[it.id], isSaved = !!state.saved[it.id];
     const meta = [
       `<span class="src">${esc(it.source)}</span>`,
       `<span>${ago(it.published)}</span>`,
       it.minutes ? `<span>${it.section === "podcasts" ? "🎧" : "📖"} ${it.minutes} min</span>` : "",
+      it.points ? `<span>▲ ${it.points}</span>` : "",
+      it.comments ? `<span>💬 ${it.comments}</span>` : "",
       it.upvotes ? `<span>▲ ${it.upvotes}</span>` : "",
-      it.also?.length ? `<span>also: ${esc(it.also.join(", "))}</span>` : "",
+      it.also?.length ? `<span>+ ${esc(it.also.join(", "))}</span>` : "",
     ].join("");
-    const tags = (termsByItem[it.id] || []).map((t) =>
+    const tags = (termsByItem[it.id] || []).slice(0, 3).map((t) =>
       `<button class="tag" data-term="${esc(t)}">${esc(t)}</button>`).join("");
     const extra = [
       it.discussion ? `<a class="link" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener">discussion</a>` : "",
       it.pdf ? `<a class="link" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener">pdf</a>` : "",
     ].join(" ");
     const verb = it.section === "podcasts" ? "Listened" : "Read";
+    const summary = it.summary && it.summary.toLowerCase() !== it.title.toLowerCase() ? it.summary : FALLBACK_SUMMARY[it.section];
     return `<article class="card${isRead ? " read" : ""}" data-id="${esc(it.id)}">
       <div class="meta">${meta}</div>
-      <h3><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
-      ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
+      <div class="body"><h3 title="${esc(it.title)}"><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
+      <p class="sum" title="Tap to expand">${esc(summary)}</p></div>
       ${it.audio ? `<audio controls preload="none" src="${safeUrl(it.audio)}"></audio>` : ""}
       <div class="row">${tags}<span class="spacer"></span>${extra}
         <button class="act${isSaved ? " saved" : ""}" data-save="${esc(it.id)}">${isSaved ? "★ Saved" : "☆ Save"}</button>
@@ -101,16 +110,25 @@
       </div></article>`;
   }
 
+  const TOP_NEWS = 5;
+  const section = (title, icon, list) => !list?.length ? "" :
+    `<h2>${icon} ${title} <span class="count">${list.filter((i) => state.read[i.id]).length}/${list.length} done</span></h2>
+     <div class="cards">${list.map(card).join("")}</div>`;
+
   function renderToday() {
     const el = $("#tab-today");
-    const sec = (title, icon, list) => !list?.length ? "" :
-      `<h2>${icon} ${title} <span class="count">${list.filter((i) => state.read[i.id]).length}/${list.length} done</span></h2>
-       <div class="cards">${list.map(card).join("")}</div>`;
+    const news = today.news || [];
     const brief = today.brief?.length
       ? `<div class="brief"><b>Today in 30 seconds</b><ul>${today.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></div>` : "";
-    el.innerHTML = brief + sec("Top news", "📰", today.news) + sec("Blogs", "✍️", today.blogs)
-      + sec("Podcasts", "🎙️", today.podcasts) + sec("Research papers", "📄", today.papers)
+    el.innerHTML = (brief + section("Top 5 news", "📰", news.slice(0, TOP_NEWS)) + section("Blogs", "✍️", today.blogs)
+      + section("Research papers", "📄", today.papers) + section("More news", "🗞️", news.slice(TOP_NEWS)))
       || `<div class="empty">No items today. Check the source health panel in Progress.</div>`;
+    renderPodcasts();
+  }
+
+  function renderPodcasts() {
+    $("#tab-podcasts").innerHTML = section("Latest episodes", "🎙️", today.podcasts)
+      || `<div class="empty">No new podcast episodes in the last few days.</div>`;
   }
 
   function toggleRead(id, force) {
@@ -130,6 +148,8 @@
   }
 
   document.addEventListener("click", (e) => {
+    const sum = e.target.closest(".sum");
+    if (sum) { sum.classList.toggle("open"); return; }
     const t = e.target.closest("[data-read],[data-save],[data-term],[data-open]");
     if (!t) return;
     if (t.dataset.read) toggleRead(t.dataset.read);
@@ -332,7 +352,7 @@
     $("#updated").textContent = `${when.toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" })} · updated ${ago(today.generated_at)}`;
     renderAll();
     const hash = location.hash.slice(1);
-    if (["today", "learn", "quiz", "progress"].includes(hash)) showTab(hash, false);
+    if (["today", "podcasts", "learn", "quiz", "progress"].includes(hash)) showTab(hash, false);
   }
   load();
 })();

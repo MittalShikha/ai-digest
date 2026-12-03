@@ -199,7 +199,8 @@ def fetch_hn(f: Fetcher, src: dict, hours: int) -> list[dict]:
             "title": title,
             "url": link,
             "discussion": hn_link,
-            "summary": f"{h.get('points', 0)} points · {h.get('num_comments', 0)} comments on Hacker News",
+            "summary": "Trending with developers on Hacker News. Open the discussion to see what practitioners think.",
+            "comments": h.get("num_comments", 0),
             "published": datetime.fromtimestamp(h["created_at_i"], tz=timezone.utc).isoformat(),
             "points": h.get("points", 0),
         })
@@ -392,16 +393,22 @@ def main() -> int:
     gloss_path = DATA_DIR / "glossary.json"
     glossary = json.loads(gloss_path.read_text()) if gloss_path.exists() else {}
 
+    hist_path = DATA_DIR / "quiz_history.json"
+    history = json.loads(hist_path.read_text()) if hist_path.exists() else {}
+    cutoff = (NOW.date() - timedelta(days=4)).isoformat()
+    today_iso = NOW.date().isoformat()
+    recent = {t for d, ts in history.items() if cutoff <= d < today_iso for t in ts}
+
     result = None
     engine = "rule-based"
     if not args.no_llm and not args.offline and os.environ.get("GITHUB_TOKEN"):
         try:
-            result, model = llm.generate(all_items, detected)
+            result, model = llm.generate(all_items, detected, sorted(recent))
             engine = f"GitHub Models · {model}"
         except Exception as e:  # noqa: BLE001
             print(f"  ! LLM generation failed, using fallback: {e}")
     if result is None:
-        result = fallback.generate(all_items, detected, seed)
+        result = fallback.generate(all_items, detected, seed, glossary, recent)
 
     terms = result["terms"]
     glossary = update_glossary(glossary, terms, items_by_id)
@@ -419,6 +426,9 @@ def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "today.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     gloss_path.write_text(json.dumps(glossary, ensure_ascii=False, indent=1))
+    history[today_iso] = [q["term"] for q in out["quiz"] if q.get("term")]
+    keep = (NOW.date() - timedelta(days=14)).isoformat()
+    hist_path.write_text(json.dumps({d: t for d, t in sorted(history.items()) if d >= keep}, indent=1))
     ok = sum(h["ok"] for h in health)
     print(f"Done: {len(all_items)} items, {len(terms)} terms, {len(out['quiz'])} quiz questions, "
           f"{ok}/{len(health)} sources OK, engine={engine}")

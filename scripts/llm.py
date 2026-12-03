@@ -18,6 +18,10 @@ ENDPOINTS = [
 ]
 
 
+PUBLISHER_Q = re.compile(r"\b(which|what) (outlet|publication|publisher|source|website|site|newspaper|blog)\b"
+                         r"|\bwho (published|reported|wrote)\b", re.I)
+
+
 class EndpointBroken(RuntimeError):
     """The endpoint answered with something that isn't a chat API (try the next endpoint)."""
 CATALOG = "https://models.github.ai/catalog/models"
@@ -33,7 +37,7 @@ Return ONLY a JSON object with this exact shape:
   "brief": [3 strings: the most important takeaways of the day, one sentence each],
   "terms": [5-6 objects: {"term": str, "category": str, "explainer": str, "item_ids": [ids]}],
   "quiz":  [8 objects: {"type": "mcq"|"tf", "question": str, "options": [str], "answer": int,
-                        "explanation": str, "item_id": id or null}]
+                        "explanation": str, "item_id": id or null, "term": str}]
 }
 Rules:
 - terms: pick the AI technologies/concepts most worth learning from today's content (prefer specific
@@ -41,9 +45,16 @@ Rules:
   sentences for a curious professional: what it is, how it works, why it matters today. item_ids = ids
   of the items that mention it.
 - quiz: 6 "mcq" (exactly 4 options, one correct) and 2 "tf" (options exactly ["True","False"]).
-  Mix questions about (a) facts reported in today's items and (b) understanding of the terms.
-  Questions must be answerable from the provided content. answer = 0-based index of the correct option.
-  explanation = 1-2 sentences. item_id = the id the question is based on (null if purely conceptual).
+  The quiz exists to teach AI CONCEPTS: trending terms, precise definitions, how they work, why they
+  matter, and recognizing which concept is behind a story in today's news.
+  NEVER ask about publishers, outlets, authors, dates, prices, company funding amounts, or who said what.
+  Every question must test a DIFFERENT concept, and vary the format, e.g.: definition -> term,
+  term -> definition, what an acronym stands for, how it works, which problem it solves, which
+  concept a headline is about, true/false about a property. Distractors must be plausible
+  (related concepts), never joke answers. Add "term": the concept the question tests.
+  Avoid these concepts, quizzed in the last few days: {recent}.
+  answer = 0-based index of the correct option. explanation = 1-2 sentences teaching the concept.
+  item_id = the id of a related item (null if purely conceptual).
 - Never invent facts not supported by the items."""
 
 
@@ -87,10 +98,10 @@ def _headers() -> dict:
             "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
 
 
-def _call(endpoint: str, model: str, user: str) -> dict:
+def _call(endpoint: str, model: str, user: str, system: str = SYSTEM) -> dict:
     body = {
         "model": model,
-        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         "temperature": 0.4,
         "max_tokens": 3500,
         "response_format": {"type": "json_object"},
@@ -141,7 +152,12 @@ def _validate(data: dict, ids: set[str]) -> dict:
                 ans = opts.index(correct)
             else:
                 continue
-            quiz.append({"type": qtype, "question": str(q["question"]).strip(), "options": opts, "answer": ans,
+            if PUBLISHER_Q.search(str(q["question"])):
+                continue
+            concept = str(q.get("term") or "").strip()
+            if concept and concept.lower() in {x["term"].lower() for x in quiz if x.get("term")}:
+                continue
+            quiz.append({"term": concept or None, "type": qtype, "question": str(q["question"]).strip(), "options": opts, "answer": ans,
                          "explanation": str(q.get("explanation") or "").strip(),
                          "item_id": q.get("item_id") if q.get("item_id") in ids else None})
         except (KeyError, ValueError, TypeError):
@@ -152,7 +168,7 @@ def _validate(data: dict, ids: set[str]) -> dict:
     return {"brief": brief, "terms": terms, "quiz": quiz[:8]}
 
 
-def generate(items: list[dict], detected: list[dict]) -> tuple[dict, str]:
+def generate(items: list[dict], detected: list[dict], recent: list[str] | None = None) -> tuple[dict, str]:
     # Keep the prompt within the free tier's per-request token limit
     trimmed = items[:32]
     user = _prompt(trimmed, detected)
@@ -163,7 +179,7 @@ def generate(items: list[dict], detected: list[dict]) -> tuple[dict, str]:
         for model in models:
             try:
                 print(f"  … asking {endpoint.split('/')[2]} ({name_for(model)})")
-                return _validate(_call(endpoint, name_for(model), user), ids), name_for(model)
+                return _validate(_call(endpoint, name_for(model), user, SYSTEM.replace("{recent}", ", ".join(recent or []) or "none")), ids), name_for(model)
             except EndpointBroken as e:
                 errors.append(f"{endpoint.split('/')[2]}: {str(e)[:300]}")
                 print(f"    ✗ endpoint not usable: {str(e)[:300]}")
