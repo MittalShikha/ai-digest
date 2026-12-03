@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:23:46+00:00",
+ "generated_at": "2026-12-03T08:25:56+00:00",
  "date": "2026-12-03",
  "engine": "rule-based",
  "brief": [],
@@ -14,7 +14,7 @@
    "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
    "comments": 451,
    "published": "2026-12-02T20:28:54+00:00",
-   "points": 704,
+   "points": 705,
    "also": []
   },
   {
@@ -23,7 +23,7 @@
    "source": "Ars Technica",
    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "summary": "Gemini 4 speaks Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost Google’s voice models are finally getting the Gemini 4 treatment.",
    "published": "2026-12-02T19:21:36+00:00",
    "also": [
     "Hacker News"
@@ -53,7 +53,7 @@
    "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
    "comments": 1213,
    "published": "2026-12-02T15:41:51+00:00",
-   "points": 438,
+   "points": 440,
    "also": []
   },
   {
@@ -154,7 +154,7 @@
    "source": "Hugging Face",
    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware…",
+   "summary": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own.",
    "published": "2026-12-02T15:59:23+00:00"
   },
   {
@@ -181,7 +181,7 @@
    "source": "Hugging Face",
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "summary": "A Blog post by Hugging Face on Hugging Face",
+   "summary": "We share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform.",
    "published": "2026-11-30T22:15:02+00:00"
   },
   {
@@ -240,7 +240,7 @@
    "source": "Google Research",
    "title": "Verifiable Social Reasoning for LLM Assistants",
    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "summary": "Explore our many areas of focus Explore all research areas Applied AI & sciences Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information…",
+   "summary": "We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives.",
    "published": "2026-11-25T17:10:27+00:00"
   }
  ],
@@ -311,7 +311,7 @@
    "pdf": "https://arxiv.org/pdf/2612.03216",
    "summary": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models…",
    "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 49
+   "upvotes": 50
   },
   {
    "id": "158da71fcb",
@@ -448,21 +448,22 @@
    ]
   },
   {
+   "term": "Benchmark",
+   "category": "Research",
+   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_ids": [
+    "e2ee4ad335",
+    "6046a83259",
+    "71b44e26c3"
+   ]
+  },
+  {
    "term": "Open-Weight Model",
    "category": "Models",
    "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
    "item_ids": [
     "ca73653109",
     "668ade81c8"
-   ]
-  },
-  {
-   "term": "Benchmark",
-   "category": "Research",
-   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_ids": [
-    "6046a83259",
-    "71b44e26c3"
    ]
   },
   {
@@ -520,40 +521,40 @@
   },
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions”?",
+   "question": "Which AI concept comes up in today's story “Verifiable Social Reasoning for LLM Assistants”?",
    "options": [
-    "Reinforcement Learning",
-    "Open-Weight Model",
-    "Reasoning Model",
-    "Text-to-Speech"
+    "Scaling Laws",
+    "AGI",
+    "Embedding",
+    "Benchmark"
    ],
-   "answer": 1,
-   "explanation": "Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_id": "ca73653109",
-   "term": "Open-Weight Model"
+   "answer": 3,
+   "explanation": "Benchmark: A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_id": "e2ee4ad335",
+   "term": "Benchmark"
   },
   {
    "type": "tf",
-   "question": "True or false? Benchmark: “Empirical relationships showing model performance improves predictably as compute, data and parameters increase.”",
+   "question": "True or false? Open-Weight Model: “A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally.”",
    "options": [
     "True",
     "False"
    ],
-   "answer": 1,
-   "explanation": "That describes Scaling Laws, not Benchmark. Benchmark: A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_id": "6046a83259",
-   "term": "Benchmark"
+   "answer": 0,
+   "explanation": "That's the right definition. Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "item_id": "ca73653109",
+   "term": "Open-Weight Model"
   },
   {
    "type": "mcq",
    "question": "What does “AI Coding Assistant” mean?",
    "options": [
-    "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+    "Large models that connect perception and language to physical actions, letting this generalize across tasks.",
     "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
-    "Training data generated by models or simulations rather than collected from the real world.",
-    "An open protocol that standardizes how AI applications connect to external tools and data sources, so one integration works across many AI assistants."
+    "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+    "Running AI models directly on local devices such as phones, laptops and cars instead of in the cloud."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
    "item_id": "815e8581e9",
    "term": "AI Coding Assistant"
@@ -562,12 +563,12 @@
    "type": "mcq",
    "question": "Which concept is this? “Large facilities filled with servers and AI accelerators.”",
    "options": [
-    "TPU",
+    "Transformer",
     "KV Cache",
-    "Data Center",
-    "Scaling Laws"
+    "Edge AI",
+    "Data Center"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
    "item_id": "9480138cb8",
    "term": "Data Center"
@@ -576,12 +577,12 @@
    "type": "mcq",
    "question": "Which AI concept comes up in today's story “DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models”?",
    "options": [
-    "AI Coding Assistant",
-    "Context Window",
+    "Diffusion Model",
+    "Scaling Laws",
     "Foundation Model",
-    "Diffusion Model"
+    "Video Generation"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Diffusion Model: A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
    "item_id": "96027c9cfc",
    "term": "Diffusion Model"
