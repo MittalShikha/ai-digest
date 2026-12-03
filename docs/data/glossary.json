@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Three LLM inflection points in twelve months",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "date": "2026-12-03"
+   },
    {
     "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
     "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
@@ -25,16 +35,6 @@
     "title": "Humans in a Post-Human World",
     "url": "https://share.transistor.fm/s/45701c1a",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-    "url": "https://huggingface.co/papers/2612.01681",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-    "date": "2026-12-02"
    }
   ],
   "last_seen": "2026-12-03"
@@ -44,8 +44,13 @@
   "category": "Applications",
   "definition": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
   "first_seen": "2026-12-03",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Three LLM inflection points in twelve months",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "date": "2026-12-03"
+   },
    {
     "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
     "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
@@ -64,8 +69,13 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "url": "https://huggingface.co/papers/2612.04362",
+    "date": "2026-12-03"
+   },
    {
     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
     "url": "https://huggingface.co/papers/2612.01413",
@@ -179,7 +189,7 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 3,
+  "count": 4,
   "recent": [
    {
     "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
@@ -209,8 +219,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2612.02557",
+    "date": "2026-12-03"
+   },
    {
     "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
     "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
@@ -264,8 +279,13 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2612.02557",
+    "date": "2026-12-03"
+   },
    {
     "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
     "url": "https://huggingface.co/papers/2612.03900",
