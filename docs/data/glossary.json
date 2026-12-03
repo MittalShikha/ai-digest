@@ -4,8 +4,13 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "recent": [
+   {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "date": "2026-12-03"
+   },
    {
     "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
     "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
@@ -29,11 +34,6 @@
    {
     "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
     "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-    "date": "2026-12-02"
-   },
-   {
-    "title": "Muse Charm launches this week, and it’s going on sale today",
-    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
     "date": "2026-12-02"
    }
   ],
@@ -64,15 +64,20 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "url": "https://huggingface.co/papers/2612.01413",
+    "date": "2026-12-03"
+   },
    {
     "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
     "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "copyright and training data": {
   "term": "Copyright and Training Data",
@@ -94,8 +99,18 @@
   "category": "Models",
   "definition": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
   "first_seen": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "url": "https://huggingface.co/papers/2612.03216",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "url": "https://huggingface.co/papers/2612.03900",
+    "date": "2026-12-03"
+   },
    {
     "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
     "url": "https://huggingface.co/papers/2611.41909",
@@ -107,7 +122,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "embedding": {
   "term": "Embedding",
@@ -164,15 +179,30 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "url": "https://huggingface.co/papers/2612.03216",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "url": "https://huggingface.co/papers/2612.01413",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "url": "https://huggingface.co/papers/2612.04349",
+    "date": "2026-12-03"
+   },
    {
     "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
     "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -194,8 +224,18 @@
   "category": "Training",
   "definition": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
   "first_seen": "2026-12-03",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "url": "https://huggingface.co/papers/2612.03216",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "url": "https://huggingface.co/papers/2612.03900",
+    "date": "2026-12-03"
+   },
    {
     "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
     "url": "https://huggingface.co/papers/2612.01153",
@@ -224,8 +264,13 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "url": "https://huggingface.co/papers/2612.03900",
+    "date": "2026-12-03"
+   },
    {
     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
     "url": "https://huggingface.co/blog/allenai/molmoweb2",

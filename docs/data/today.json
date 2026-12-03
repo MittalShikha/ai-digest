@@ -1,13 +1,35 @@
 {
- "generated_at": "2026-12-03T00:45:52+00:00",
+ "generated_at": "2026-12-03T06:52:48+00:00",
  "date": "2026-12-03",
  "engine": "rule-based",
- "brief": [
-  "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost (Ars Technica)",
-  "Anthropic and OpenAI should release their secret internal models (Hacker News)",
-  "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth (Hacker News)"
- ],
+ "brief": [],
  "news": [
+  {
+   "id": "902bface95",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "discussion": "https://news.ycombinator.com/item?id=50736464",
+   "summary": "Trending with developers on Hacker News. Open the discussion to see what practitioners think.",
+   "comments": 144,
+   "published": "2026-12-02T21:26:00+00:00",
+   "points": 660,
+   "also": []
+  },
+  {
+   "id": "de23576704",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "discussion": "https://news.ycombinator.com/item?id=50735572",
+   "summary": "Trending with developers on Hacker News. Open the discussion to see what practitioners think.",
+   "comments": 429,
+   "published": "2026-12-02T20:28:54+00:00",
+   "points": 679,
+   "also": []
+  },
   {
    "id": "2f48306cef",
    "section": "news",
@@ -22,39 +44,26 @@
    "discussion": "https://news.ycombinator.com/item?id=50732125"
   },
   {
-   "id": "de23576704",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "summary": "481 points · 312 comments on Hacker News",
-   "published": "2026-12-02T20:28:54+00:00",
-   "points": 481,
-   "also": []
-  },
-  {
-   "id": "902bface95",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "summary": "387 points · 90 comments on Hacker News",
-   "published": "2026-12-02T21:26:00+00:00",
-   "points": 387,
-   "also": []
-  },
-  {
    "id": "13a779a921",
    "section": "news",
    "source": "Hacker News",
    "title": "Objections to \"AI\"",
    "url": "https://eugenrochko.com/robots",
    "discussion": "https://news.ycombinator.com/item?id=50729515",
-   "summary": "466 points · 681 comments on Hacker News",
+   "summary": "Trending with developers on Hacker News. Open the discussion to see what practitioners think.",
+   "comments": 694,
    "published": "2026-12-02T14:34:39+00:00",
-   "points": 466,
+   "points": 476,
+   "also": []
+  },
+  {
+   "id": "a2bbe83533",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "published": "2026-12-03T02:10:36+00:00",
    "also": []
   },
   {
@@ -118,16 +127,6 @@
    "also": []
   },
   {
-   "id": "046a8de9f5",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-   "published": "2026-12-02T17:02:00+00:00",
-   "also": []
-  },
-  {
    "id": "d34106b09a",
    "section": "news",
    "source": "The Verge",
@@ -139,6 +138,15 @@
   }
  ],
  "blogs": [
+  {
+   "id": "89c5d2b005",
+   "section": "blogs",
+   "source": "Hugging Face",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "summary": "",
+   "published": "2026-12-03T05:01:31+00:00"
+  },
   {
    "id": "f2921a4160",
    "section": "blogs",
@@ -175,15 +183,6 @@
    "url": "https://huggingface.co/blog/allenai/molmoweb2",
    "summary": "",
    "published": "2026-12-02T15:59:23+00:00"
-  },
-  {
-   "id": "1892b127ca",
-   "section": "blogs",
-   "source": "Hugging Face",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "summary": "",
-   "published": "2026-12-02T15:06:47+00:00"
   },
   {
    "id": "a61fe8a061",
@@ -244,59 +243,59 @@
  ],
  "papers": [
   {
-   "id": "669d1d46ca",
+   "id": "d9464fcdb6",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-   "url": "https://huggingface.co/papers/2612.02442",
-   "pdf": "https://arxiv.org/pdf/2612.02442",
-   "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts…",
-   "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 140
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "url": "https://huggingface.co/papers/2612.03216",
+   "pdf": "https://arxiv.org/pdf/2612.03216",
+   "summary": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE…",
+   "published": "2026-12-01T19:00:00.000Z",
+   "upvotes": 48
   },
   {
-   "id": "60736b18ba",
+   "id": "6046a83259",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-   "url": "https://huggingface.co/papers/2612.02431",
-   "pdf": "https://arxiv.org/pdf/2612.02431",
-   "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those…",
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+   "url": "https://huggingface.co/papers/2612.01413",
+   "pdf": "https://arxiv.org/pdf/2612.01413",
+   "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks…",
    "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 63
+   "upvotes": 37
   },
   {
-   "id": "082deb83e2",
+   "id": "b97397cc40",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-   "url": "https://huggingface.co/papers/2612.02356",
-   "pdf": "https://arxiv.org/pdf/2612.02356",
-   "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open…",
-   "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 57
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "url": "https://huggingface.co/papers/2612.04169",
+   "pdf": "https://arxiv.org/pdf/2612.04169",
+   "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego…",
+   "published": "2026-12-01T19:00:00.000Z",
+   "upvotes": 34
   },
   {
-   "id": "95d3f2eec8",
+   "id": "96027c9cfc",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-   "url": "https://huggingface.co/papers/2612.01681",
-   "pdf": "https://arxiv.org/pdf/2612.01681",
-   "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for…",
-   "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 16
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+   "url": "https://huggingface.co/papers/2612.03900",
+   "pdf": "https://arxiv.org/pdf/2612.03900",
+   "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or…",
+   "published": "2026-12-01T19:00:00.000Z",
+   "upvotes": 31
   },
   {
-   "id": "e2fe537edd",
+   "id": "158da71fcb",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-   "url": "https://huggingface.co/papers/2612.01153",
-   "pdf": "https://arxiv.org/pdf/2612.01153",
-   "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past…",
-   "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 15
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "url": "https://huggingface.co/papers/2612.04349",
+   "pdf": "https://arxiv.org/pdf/2612.04349",
+   "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world…",
+   "published": "2026-12-01T19:00:00.000Z",
+   "upvotes": 28
   }
  ],
  "terms": [
@@ -308,9 +307,17 @@
     "815e8581e9",
     "622a06fa28",
     "a61fe8a061",
-    "7adef1ab4e",
-    "082deb83e2",
-    "95d3f2eec8"
+    "7adef1ab4e"
+   ]
+  },
+  {
+   "term": "Multimodal",
+   "category": "Models",
+   "explainer": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "item_ids": [
+    "d9464fcdb6",
+    "6046a83259",
+    "158da71fcb"
    ]
   },
   {
@@ -319,32 +326,16 @@
    "explainer": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
    "item_ids": [
     "622a06fa28",
-    "e2fe537edd"
+    "96027c9cfc"
    ]
   },
   {
-   "term": "AI Coding Assistant",
-   "category": "Applications",
-   "explainer": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
-   "item_ids": [
-    "815e8581e9",
-    "046a8de9f5"
-   ]
-  },
-  {
-   "term": "Reasoning Model",
+   "term": "Diffusion Model",
    "category": "Models",
-   "explainer": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
+   "explainer": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
    "item_ids": [
-    "f2921a4160"
-   ]
-  },
-  {
-   "term": "Open-Weight Model",
-   "category": "Models",
-   "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_ids": [
-    "ca73653109"
+    "d9464fcdb6",
+    "96027c9cfc"
    ]
   },
   {
@@ -352,112 +343,130 @@
    "category": "Training",
    "explainer": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
    "item_ids": [
-    "e2fe537edd"
+    "d9464fcdb6",
+    "96027c9cfc"
+   ]
+  },
+  {
+   "term": "Benchmark",
+   "category": "Research",
+   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_ids": [
+    "a61fe8a061",
+    "6046a83259"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which description best matches “Reinforcement Learning”?",
+   "question": "Which AI concept comes up in today's story “Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake”?",
    "options": [
-    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks.",
-    "Synthetic media that realistically imitates real people.",
-    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
-    "A learning paradigm where an agent takes actions in an environment and learns from rewards."
+    "Computer Use",
+    "AI Agent",
+    "Model Context Protocol",
+    "Fine-tuning"
    ],
-   "answer": 3,
-   "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
-   "item_id": "622a06fa28"
+   "answer": 1,
+   "explanation": "AI Agent: A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
+   "item_id": "815e8581e9",
+   "term": "AI Agent"
   },
   {
    "type": "mcq",
-   "question": "Which term is described here? “A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.”",
+   "question": "What does “Multimodal” mean?",
    "options": [
-    "Speech Recognition",
-    "Large Language Model",
-    "Diffusion Model",
-    "Reasoning Model"
-   ],
-   "answer": 3,
-   "explanation": "This describes Reasoning Model. A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
-   "item_id": "f2921a4160"
-  },
-  {
-   "type": "mcq",
-   "question": "Which description best matches “AI Coding Assistant”?",
-   "options": [
-    "An open protocol that standardizes how AI applications connect to external tools and data sources, so one integration works across many AI assistants.",
-    "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-    "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories."
-   ],
-   "answer": 3,
-   "explanation": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
-   "item_id": "815e8581e9"
-  },
-  {
-   "type": "mcq",
-   "question": "Which source published: “Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions”?",
-   "options": [
-    "The Decoder",
-    "Hugging Face",
-    "Hacker News",
-    "Interconnects"
-   ],
-   "answer": 3,
-   "explanation": "It came from Interconnects. Open it to read the full story.",
-   "item_id": "ca73653109"
-  },
-  {
-   "type": "mcq",
-   "question": "Which source published: “EVA-Bench Goes Multilingual: What English Scores Don't Tell You”?",
-   "options": [
-    "BAIR",
-    "Ars Technica",
-    "Hacker News",
-    "Hugging Face"
-   ],
-   "answer": 3,
-   "explanation": "It came from Hugging Face. Open it to read the full story.",
-   "item_id": "1892b127ca"
-  },
-  {
-   "type": "mcq",
-   "question": "Which description best matches “AI Agent”?",
-   "options": [
-    "A system where a language model plans and takes multi-step actions toward a goal.",
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
     "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "The maximum number of tokens a model can consider at once, covering both the prompt and the output."
-   ],
-   "answer": 0,
-   "explanation": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
-   "item_id": "815e8581e9"
-  },
-  {
-   "type": "mcq",
-   "question": "Which term is described here? “A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally.”",
-   "options": [
-    "Diffusion Model",
-    "Large Language Model",
-    "Open-Weight Model",
-    "Reasoning Model"
+    "Generative models that create video from text or images.",
+    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+    "An alignment method that trains a model directly on pairs of preferred and rejected responses."
    ],
    "answer": 2,
-   "explanation": "This describes Open-Weight Model. A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_id": "ca73653109"
+   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "item_id": "d9464fcdb6",
+   "term": "Multimodal"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
+   "options": [
+    "Context Window",
+    "Reinforcement Learning",
+    "RLHF",
+    "Direct Preference Optimization"
+   ],
+   "answer": 1,
+   "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
+   "item_id": "622a06fa28",
+   "term": "Reinforcement Learning"
+  },
+  {
+   "type": "mcq",
+   "question": "Which AI concept comes up in today's story “Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model”?",
+   "options": [
+    "Large Language Model",
+    "Small Language Model",
+    "Hallucination",
+    "Diffusion Model"
+   ],
+   "answer": 3,
+   "explanation": "Diffusion Model: A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": "d9464fcdb6",
+   "term": "Diffusion Model"
   },
   {
    "type": "tf",
-   "question": "True or false: Reasoning Model is described as follows. “The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.”",
+   "question": "True or false? Pre-training: “The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.”",
    "options": [
     "True",
     "False"
    ],
-   "answer": 1,
-   "explanation": "Reasoning Model: A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
-   "item_id": null
+   "answer": 0,
+   "explanation": "That's the right definition. Pre-training: The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
+   "item_id": "d9464fcdb6",
+   "term": "Pre-training"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Benchmark” mean?",
+   "options": [
+    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks.",
+    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
+    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning.",
+    "When a model memorizes its training data, noise included, instead of learning general patterns, and so performs poorly on new data."
+   ],
+   "answer": 2,
+   "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_id": "a61fe8a061",
+   "term": "Benchmark"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.”",
+   "options": [
+    "Small Language Model",
+    "Speculative Decoding",
+    "Reasoning Model",
+    "Context Window"
+   ],
+   "answer": 2,
+   "explanation": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
+   "item_id": "f2921a4160",
+   "term": "Reasoning Model"
+  },
+  {
+   "type": "mcq",
+   "question": "Which AI concept comes up in today's story “Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions”?",
+   "options": [
+    "Open-Weight Model",
+    "GPU",
+    "Reasoning Model",
+    "Text-to-Speech"
+   ],
+   "answer": 0,
+   "explanation": "Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "item_id": "ca73653109",
+   "term": "Open-Weight Model"
   }
  ],
  "sources": [
@@ -502,7 +511,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "OpenAI",
