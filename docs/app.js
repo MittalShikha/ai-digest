@@ -86,9 +86,6 @@
       `<span class="src">${esc(it.source)}</span>`,
       `<span>${ago(it.published)}</span>`,
       it.minutes ? `<span>${it.section === "podcasts" ? "🎧" : "📖"} ${it.minutes} min</span>` : "",
-      it.points ? `<span>▲ ${it.points}</span>` : "",
-      it.comments ? `<span>💬 ${it.comments}</span>` : "",
-      it.upvotes ? `<span>▲ ${it.upvotes}</span>` : "",
       it.also?.length ? `<span>+ ${esc(it.also.join(", "))}</span>` : "",
     ].join("");
     const tags = (termsByItem[it.id] || []).slice(0, 3).map((t) =>
