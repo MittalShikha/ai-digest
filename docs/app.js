@@ -77,8 +77,13 @@
   const ICON = {
     save: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
     done: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg>',
-    play: '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
+    play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
+    pause: '<svg viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg>',
+    chat: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+    pdf: '<svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>',
+    close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   };
+  let nowPlaying = null;  // id of the episode in the mini player
   function card(it, rank) {
     const isRead = !!state.read[it.id], isSaved = !!state.saved[it.id];
     const verb = it.section === "podcasts" ? "listened" : "read";
@@ -91,22 +96,24 @@
     const tags = (termsByItem[it.id] || []).slice(0, 2).map((t) =>
       `<button class="tag" data-term="${esc(t)}">${esc(t)}</button>`).join("");
     const links = [
-      it.audio ? `<button class="chip" data-play="${esc(it.id)}">${ICON.play}Play</button>` : "",
-      it.discussion ? `<a class="chip" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener">Discussion</a>` : "",
-      it.pdf ? `<a class="chip" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener">PDF</a>` : "",
+      it.discussion ? `<a class="icon" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener" aria-label="Open the discussion" title="Discussion">${ICON.chat}</a>` : "",
+      it.pdf ? `<a class="icon" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener" aria-label="Open the PDF" title="PDF">${ICON.pdf}</a>` : "",
     ].join("");
+    const playing = nowPlaying === it.id && !$("#mini audio")?.paused;
+    const lead_slot = it.audio
+      ? `<button class="playbtn${playing ? " playing" : ""}" data-play="${esc(it.id)}" aria-label="${playing ? "Pause" : "Play"} episode" title="${playing ? "Pause" : "Play"}">${playing ? ICON.pause : ICON.play}</button>`
+      : rank ? `<span class="rank">${rank}</span>` : "";
     const lead = it.summary && it.summary.toLowerCase() !== it.title.toLowerCase() ? it.summary : "";
     return `<article class="item${isRead ? " read" : ""}" data-id="${esc(it.id)}">
-      ${rank ? `<span class="rank">${rank}</span>` : ""}
+      ${lead_slot}
       <div class="item-main">
-        <div class="item-top"><div class="meta">${meta}</div>
+        <div class="item-top"><div class="meta">${meta}</div>${links}
           <button class="icon${isSaved ? " on-save" : ""}" data-save="${esc(it.id)}" aria-label="${isSaved ? "Saved" : "Save for later"}" title="${isSaved ? "Saved" : "Save for later"}">${ICON.save}</button>
           <button class="icon${isRead ? " on-done" : ""}" data-read="${esc(it.id)}" aria-label="Mark ${verb}" title="${isRead ? `Marked ${verb}` : `Mark ${verb}`}">${ICON.done}</button>
         </div>
         <h3><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
         ${lead ? `<p class="sum">${esc(lead)}</p>` : ""}
-        ${tags || links ? `<div class="item-foot">${tags}${links}</div>` : ""}
-        <div class="player"></div>
+        ${tags ? `<div class="item-foot">${tags}</div>` : ""}
       </div></article>`;
   }
 
@@ -137,6 +144,23 @@
     renderPodcasts();
   }
 
+  // One shared mini player at the bottom of the screen, instead of a player in every row
+  function togglePlay(id) {
+    const it = itemsById[id], audio = $("#mini audio");
+    if (!it?.audio) return;
+    if (nowPlaying === id) { audio.paused ? audio.play() : audio.pause(); return; }
+    nowPlaying = id;
+    audio.src = it.audio.startsWith("https://") || it.audio.startsWith("http://") ? it.audio : "";
+    $("#mini-title").textContent = it.title;
+    $("#mini-src").textContent = it.source;
+    $("#mini").hidden = false;
+    audio.play().catch(() => {});
+  }
+  function hookMini() {
+    const audio = $("#mini audio");
+    ["play", "pause", "ended"].forEach((ev) => audio.addEventListener(ev, renderPodcasts));
+  }
+
   function renderPodcasts() {
     $("#tab-podcasts").innerHTML = section("podcasts", "Latest episodes", today.podcasts)
       || `<div class="empty">No new podcast episodes in the last few days.</div>`;
@@ -162,14 +186,8 @@
     const sum = e.target.closest(".sum");
     if (sum) { sum.classList.toggle("open"); return; }
     const play = e.target.closest("[data-play]");
-    if (play) {
-      const it = itemsById[play.dataset.play], box = play.closest(".item").querySelector(".player");
-      if (it?.audio && !box.firstChild) {
-        box.innerHTML = `<audio controls autoplay preload="none" src="${safeUrl(it.audio)}"></audio>`;
-        play.remove();
-      }
-      return;
-    }
+    if (play) { togglePlay(play.dataset.play); return; }
+    if (e.target.closest("#mini-close")) { const a = $("#mini audio"); a.pause(); a.removeAttribute("src"); nowPlaying = null; $("#mini").hidden = true; renderPodcasts(); return; }
     const t = e.target.closest("[data-read],[data-save],[data-term],[data-open]");
     if (!t) return;
     if (t.dataset.read) toggleRead(t.dataset.read);
@@ -374,5 +392,6 @@
     const hash = location.hash.slice(1);
     if (["today", "podcasts", "learn", "quiz", "progress"].includes(hash)) showTab(hash, false);
   }
+  hookMini();
   load();
 })();

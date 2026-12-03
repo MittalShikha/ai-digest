@@ -288,41 +288,83 @@ def good_text(txt: str) -> bool:
             and not GENERIC_DESC.search(txt) and not NAV_JUNK.search(txt))
 
 
-def fetch_description(session: requests.Session, url: str) -> str:
-    r = session.get(url, timeout=10)
-    r.raise_for_status()
-    page = r.text[:400_000]
+def best_text(page: str) -> str:
+    """Pick the most informative lead from a page: its description, else its first real paragraph.
+    A description shorter than ~90 characters loses to a fuller first paragraph."""
+    candidates = []
     for tag in META_DESC.findall(page):
         m = CONTENT_ATTR.search(tag)
         if m and good_text(strip_html(m.group(1), 600)):
-            return strip_html(m.group(1), 600)
-    # Otherwise: the first real paragraph of the article body (after the headline, skipping navigation)
+            candidates.append(strip_html(m.group(1), 600))
+            break
     start = min([i for i in (page.find("<article"), page.find("<h1")) if i >= 0], default=0)
-    for p in PARA.findall(page[start:]):
+    body = page[start:]
+    paras = PARA.findall(body)
+    if not paras:  # plain-text pages such as mailing-list archives (<pre>)
+        paras = re.split(r"\n\s*\n", re.sub(r"<(script|style)[^>]*>.*?</\1>", "", body, flags=re.S | re.I))
+    for p in paras:
         txt = strip_html(p, 600)
         if good_text(txt):
-            return txt
+            candidates.append(txt)
+            break
+    full = [c for c in candidates if len(c) >= 90]
+    return full[0] if full else max(candidates, key=len, default="")
+
+
+def fetch_description(session: requests.Session, url: str) -> str:
+    r = session.get(url, timeout=10)
+    r.raise_for_status()
+    return best_text(r.text[:400_000])
+
+
+def hn_fallback(session: requests.Session, it: dict) -> str:
+    """For Hacker News links whose page gives no text: the post's own text or the top comment."""
+    m = re.search(r"id=(\d+)", it.get("discussion", ""))
+    if not m:
+        return ""
+    data = session.get(f"https://hn.algolia.com/api/v1/items/{m.group(1)}", timeout=10).json()
+    if data.get("text"):
+        return strip_html(data["text"], 600)
+    for c in data.get("children", []):
+        txt = strip_html(c.get("text") or "", 600)
+        if len(txt) >= 60:
+            return "From the discussion: " + txt
     return ""
+
+
+FINAL_LEAD = {
+    "news": "No preview was available from {source}. Open the story for the full details.",
+    "blogs": "No preview was available from {source}. Open the post to read it.",
+    "podcasts": "New episode from {source}. Open it for the show notes.",
+    "papers": "New paper trending on Hugging Face. Open it for the abstract.",
+}
 
 
 def enrich_leads(items: list[dict], session: requests.Session) -> None:
     from concurrent.futures import ThreadPoolExecutor
-    todo = [i for i in items if i["section"] in ("news", "blogs") and weak_lead(i)
-            and "news.ycombinator.com" not in i["url"]]
+    todo = [i for i in items if weak_lead(i) and "news.ycombinator.com" not in i["url"]]
 
     def work(it):
         try:
             desc = fetch_description(session, it["url"])
-            if desc and (weak_lead({**it, "summary": it.get("summary", "")}) or len(desc) > len(it.get("summary", ""))):
+            if desc and len(desc) > len(it.get("summary", "")):
                 it["summary"] = desc
         except Exception:  # noqa: BLE001
             pass
+        if not it.get("summary") and it["source"] == "Hacker News":
+            try:
+                it["summary"] = hn_fallback(session, it)
+            except Exception:  # noqa: BLE001
+                pass
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=6) as ex:
         list(ex.map(work, todo))
     print(f"  … enriched leads: {sum(not weak_lead(i) for i in todo)}/{len(todo)} weak summaries improved")
     for it in items:
-        it["summary"] = make_lead(it.get("summary", ""))
+        summ = it.get("summary", "")
+        if it["title"] in summ:  # some pages repeat the headline inside the description
+            summ = summ.split(it["title"], 1)[1].strip(" -:—|")
+        it["summary"] = make_lead(summ) or FINAL_LEAD[it["section"]].format(source=it["source"])
 
 
 # ---------------------------------------------------------------- ranking
@@ -481,7 +523,7 @@ def main() -> int:
         enrich_leads(all_items, fetcher.session)
     else:
         for it in all_items:
-            it["summary"] = make_lead(it.get("summary", ""))
+            it["summary"] = make_lead(it.get("summary", "")) or FINAL_LEAD[it["section"]].format(source=it["source"])
     items_by_id = {i["id"]: i for i in all_items}
 
     if not all_items:
