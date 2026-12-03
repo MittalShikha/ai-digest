@@ -280,7 +280,8 @@ def weak_lead(it: dict) -> bool:
 
 
 GENERIC_DESC = re.compile(r"^(a (blog )?post by|read (more|the latest)|subscribe|sign (in|up)|welcome to)", re.I)
-NAV_JUNK = re.compile(r"\b(Ctrl ?K|cookie|sign in|log in|subscribe|newsletter|all rights reserved)\b", re.I)
+NAV_JUNK = re.compile(r"\b(Ctrl ?K|cookie|sign in|log in|subscribe|newsletter|all rights reserved)\b"
+                      r"|Previous message|Next message|Messages sorted by|\b\S+ at [\w-]+\.(com|org|net|io)\b", re.I)
 
 
 def good_text(txt: str) -> bool:
