@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:25:56+00:00",
+ "generated_at": "2026-12-03T08:39:37+00:00",
  "date": "2026-12-03",
  "engine": "rule-based",
  "brief": [],
@@ -12,9 +12,9 @@
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "discussion": "https://news.ycombinator.com/item?id=50735572",
    "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-   "comments": 451,
+   "comments": 457,
    "published": "2026-12-02T20:28:54+00:00",
-   "points": 705,
+   "points": 707,
    "also": []
   },
   {
@@ -23,7 +23,7 @@
    "source": "Ars Technica",
    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "summary": "Gemini 4 speaks Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost Google’s voice models are finally getting the Gemini 4 treatment.",
+   "summary": "Google’s voice models are finally getting the Gemini 4 treatment.",
    "published": "2026-12-02T19:21:36+00:00",
    "also": [
     "Hacker News"
@@ -37,10 +37,10 @@
    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "discussion": "https://news.ycombinator.com/item?id=50736464",
-   "summary": "",
-   "comments": 156,
+   "summary": "Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels",
+   "comments": 159,
    "published": "2026-12-02T21:26:00+00:00",
-   "points": 732,
+   "points": 739,
    "also": []
   },
   {
@@ -51,9 +51,9 @@
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "discussion": "https://news.ycombinator.com/item?id=50730556",
    "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
-   "comments": 1213,
+   "comments": 1218,
    "published": "2026-12-02T15:41:51+00:00",
-   "points": 440,
+   "points": 443,
    "also": []
   },
   {
@@ -200,7 +200,7 @@
    "source": "Interconnects",
    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
    "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-   "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+   "summary": "Listen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here .",
    "published": "2026-12-02T19:56:47+00:00",
    "minutes": 35
   },
@@ -314,17 +314,6 @@
    "upvotes": 50
   },
   {
-   "id": "158da71fcb",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-   "url": "https://huggingface.co/papers/2612.04349",
-   "pdf": "https://arxiv.org/pdf/2612.04349",
-   "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 46
-  },
-  {
    "id": "6046a83259",
    "section": "papers",
    "source": "Hugging Face Papers",
@@ -333,7 +322,18 @@
    "pdf": "https://arxiv.org/pdf/2612.01413",
    "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising.",
    "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 45
+   "upvotes": 49
+  },
+  {
+   "id": "158da71fcb",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "url": "https://huggingface.co/papers/2612.04349",
+   "pdf": "https://arxiv.org/pdf/2612.04349",
+   "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).",
+   "published": "2026-12-01T19:00:00.000Z",
+   "upvotes": 47
   },
   {
    "id": "96027c9cfc",
@@ -355,7 +355,7 @@
    "pdf": "https://arxiv.org/pdf/2612.04169",
    "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts.",
    "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 36
+   "upvotes": 37
   },
   {
    "id": "668ade81c8",
@@ -366,7 +366,7 @@
    "pdf": "https://arxiv.org/pdf/2612.02557",
    "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.",
    "published": "2026-11-30T19:00:00.000Z",
-   "upvotes": 35
+   "upvotes": 37
   },
   {
    "id": "a58433f71d",
@@ -388,7 +388,7 @@
    "pdf": "https://arxiv.org/pdf/2612.04362",
    "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
    "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 13
+   "upvotes": 15
   },
   {
    "id": "f891568617",
@@ -399,7 +399,7 @@
    "pdf": "https://arxiv.org/pdf/2612.04177",
    "summary": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems.",
    "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 13
+   "upvotes": 15
   },
   {
    "id": "3015b9d459",
@@ -443,8 +443,8 @@
    "explainer": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
    "item_ids": [
     "d9464fcdb6",
-    "158da71fcb",
-    "6046a83259"
+    "6046a83259",
+    "158da71fcb"
    ]
   },
   {
