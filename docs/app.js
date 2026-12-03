@@ -74,57 +74,71 @@
   }
 
   // ------------------------------------------------------------ today
-  const FALLBACK_SUMMARY = {
-    news: "Open the article for the full story.",
-    blogs: "Open the post to read it in full.",
-    podcasts: "Open the episode page for show notes.",
-    papers: "Open the paper page for the abstract.",
+  const ICON = {
+    save: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+    done: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg>',
+    play: '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
   };
-  function card(it) {
+  function card(it, rank) {
     const isRead = !!state.read[it.id], isSaved = !!state.saved[it.id];
+    const verb = it.section === "podcasts" ? "listened" : "read";
     const meta = [
       `<span class="src">${esc(it.source)}</span>`,
       `<span>${ago(it.published)}</span>`,
-      it.minutes ? `<span>${it.section === "podcasts" ? "🎧" : "📖"} ${it.minutes} min</span>` : "",
-      it.also?.length ? `<span>+ ${esc(it.also.join(", "))}</span>` : "",
-    ].join("");
-    const tags = (termsByItem[it.id] || []).slice(0, 3).map((t) =>
+      it.minutes ? `<span>${it.minutes} min${it.section === "podcasts" ? "" : " read"}</span>` : "",
+      it.also?.length ? `<span title="${esc(it.also.join(", "))}">+${it.also.length} more outlet${it.also.length > 1 ? "s" : ""}</span>` : "",
+    ].filter(Boolean).join('<i aria-hidden="true">·</i>');
+    const tags = (termsByItem[it.id] || []).slice(0, 2).map((t) =>
       `<button class="tag" data-term="${esc(t)}">${esc(t)}</button>`).join("");
-    const extra = [
-      it.discussion ? `<a class="link" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener">discussion</a>` : "",
-      it.pdf ? `<a class="link" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener">pdf</a>` : "",
-    ].join(" ");
-    const verb = it.section === "podcasts" ? "Listened" : "Read";
-    const summary = it.summary && it.summary.toLowerCase() !== it.title.toLowerCase() ? it.summary : FALLBACK_SUMMARY[it.section];
-    return `<article class="card${isRead ? " read" : ""}" data-id="${esc(it.id)}">
-      <div class="meta">${meta}</div>
-      <div class="body"><h3 title="${esc(it.title)}"><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
-      <p class="sum" title="Tap to expand">${esc(summary)}</p></div>
-      ${it.audio ? `<audio controls preload="none" src="${safeUrl(it.audio)}"></audio>` : ""}
-      <div class="row">${tags}<span class="spacer"></span>${extra}
-        <button class="act${isSaved ? " saved" : ""}" data-save="${esc(it.id)}">${isSaved ? "★ Saved" : "☆ Save"}</button>
-        <button class="act${isRead ? " on" : ""}" data-read="${esc(it.id)}">${isRead ? `✓ ${verb}` : `Mark ${verb.toLowerCase()}`}</button>
+    const links = [
+      it.audio ? `<button class="chip" data-play="${esc(it.id)}">${ICON.play}Play</button>` : "",
+      it.discussion ? `<a class="chip" href="${safeUrl(it.discussion)}" target="_blank" rel="noopener">Discussion</a>` : "",
+      it.pdf ? `<a class="chip" href="${safeUrl(it.pdf)}" target="_blank" rel="noopener">PDF</a>` : "",
+    ].join("");
+    const lead = it.summary && it.summary.toLowerCase() !== it.title.toLowerCase() ? it.summary : "";
+    return `<article class="item${isRead ? " read" : ""}" data-id="${esc(it.id)}">
+      ${rank ? `<span class="rank">${rank}</span>` : ""}
+      <div class="item-main">
+        <div class="item-top"><div class="meta">${meta}</div>
+          <button class="icon${isSaved ? " on-save" : ""}" data-save="${esc(it.id)}" aria-label="${isSaved ? "Saved" : "Save for later"}" title="${isSaved ? "Saved" : "Save for later"}">${ICON.save}</button>
+          <button class="icon${isRead ? " on-done" : ""}" data-read="${esc(it.id)}" aria-label="Mark ${verb}" title="${isRead ? `Marked ${verb}` : `Mark ${verb}`}">${ICON.done}</button>
+        </div>
+        <h3><a href="${safeUrl(it.url)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.title)}</a></h3>
+        ${lead ? `<p class="sum">${esc(lead)}</p>` : ""}
+        ${tags || links ? `<div class="item-foot">${tags}${links}</div>` : ""}
+        <div class="player"></div>
       </div></article>`;
   }
 
-  const TOP_NEWS = 5;
-  const section = (title, icon, list) => !list?.length ? "" :
-    `<h2>${icon} ${title} <span class="count">${list.filter((i) => state.read[i.id]).length}/${list.length} done</span></h2>
-     <div class="cards">${list.map(card).join("")}</div>`;
+  const TOP = 5;
+  const openMore = new Set();  // keep "Show more" panels open across re-renders
+  function section(key, title, list, ranked = false) {
+    if (!list?.length) return "";
+    const done = list.filter((i) => state.read[i.id]).length;
+    const top = list.slice(0, TOP).map((it, k) => card(it, ranked ? k + 1 : 0)).join("");
+    const rest = list.slice(TOP);
+    const more = rest.length ? `<details class="more" data-more="${key}"${openMore.has(key) ? " open" : ""}>
+        <summary><span class="when-closed">Show ${rest.length} more</span><span class="when-open">Show less</span></summary>
+        ${rest.map((it) => card(it, 0)).join("")}</details>` : "";
+    return `<section class="group"><div class="group-head"><h2>${title}</h2><span class="count">${done}/${list.length} done</span></div>
+      <div class="list">${top}${more}</div></section>`;
+  }
+  document.addEventListener("toggle", (e) => {
+    const d = e.target;
+    if (d.matches?.("details.more")) d.open ? openMore.add(d.dataset.more) : openMore.delete(d.dataset.more);
+  }, true);
 
   function renderToday() {
-    const el = $("#tab-today");
-    const news = today.news || [];
     const brief = today.brief?.length
       ? `<div class="brief"><b>Today in 30 seconds</b><ul>${today.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></div>` : "";
-    el.innerHTML = (brief + section("Top 5 news", "📰", news.slice(0, TOP_NEWS)) + section("Blogs", "✍️", today.blogs)
-      + section("Research papers", "📄", today.papers) + section("More news", "🗞️", news.slice(TOP_NEWS)))
+    $("#tab-today").innerHTML = (brief + section("news", "Top news", today.news, true)
+      + section("blogs", "Blogs", today.blogs) + section("papers", "Research papers", today.papers))
       || `<div class="empty">No items today. Check the source health panel in Progress.</div>`;
     renderPodcasts();
   }
 
   function renderPodcasts() {
-    $("#tab-podcasts").innerHTML = section("Latest episodes", "🎙️", today.podcasts)
+    $("#tab-podcasts").innerHTML = section("podcasts", "Latest episodes", today.podcasts)
       || `<div class="empty">No new podcast episodes in the last few days.</div>`;
   }
 
@@ -147,6 +161,15 @@
   document.addEventListener("click", (e) => {
     const sum = e.target.closest(".sum");
     if (sum) { sum.classList.toggle("open"); return; }
+    const play = e.target.closest("[data-play]");
+    if (play) {
+      const it = itemsById[play.dataset.play], box = play.closest(".item").querySelector(".player");
+      if (it?.audio && !box.firstChild) {
+        box.innerHTML = `<audio controls autoplay preload="none" src="${safeUrl(it.audio)}"></audio>`;
+        play.remove();
+      }
+      return;
+    }
     const t = e.target.closest("[data-read],[data-save],[data-term],[data-open]");
     if (!t) return;
     if (t.dataset.read) toggleRead(t.dataset.read);

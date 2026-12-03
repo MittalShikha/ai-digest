@@ -199,7 +199,7 @@ def fetch_hn(f: Fetcher, src: dict, hours: int) -> list[dict]:
             "title": title,
             "url": link,
             "discussion": hn_link,
-            "summary": "Trending with developers on Hacker News. Open the discussion to see what practitioners think.",
+            "summary": "",
             "comments": h.get("num_comments", 0),
             "published": datetime.fromtimestamp(h["created_at_i"], tz=timezone.utc).isoformat(),
             "points": h.get("points", 0),
@@ -228,6 +228,89 @@ def fetch_hf_papers(f: Fetcher, src: dict) -> list[dict]:
             "upvotes": p.get("upvotes", 0),
         })
     return items
+
+
+
+# ---------------------------------------------------------------- relevance & leads
+KEY_PLAYERS = re.compile(
+    r"\b(OpenAI|Anthropic|DeepMind|Gemini|GPT-?\d|ChatGPT|Claude|Llama|Meta AI|Mistral|DeepSeek|Qwen|Nvidia|xAI|Grok|"
+    r"Hugging ?Face|Copilot|Apple Intelligence|frontier model|open[- ]weight)\b", re.I)
+_SEED_RX: list[re.Pattern] | None = None
+
+
+def concept_hits(text: str) -> int:
+    global _SEED_RX
+    if _SEED_RX is None:
+        _SEED_RX = [alias_regex(t["term"], t.get("aliases", [])) for t in json.loads(SEED_PATH.read_text())]
+    return sum(1 for rx in _SEED_RX if rx.search(text))
+
+
+def relevance(it: dict) -> float:
+    """How central the item is to AI: key labs/models in the title, AI concepts mentioned, AI in the headline."""
+    text = f"{it['title']} {it.get('summary', '')}"
+    score = 2.0 if KEY_PLAYERS.search(it["title"]) else 0.0
+    score += min(concept_hits(text), 3)
+    if not AI_RE.search(it["title"]):
+        score -= 2  # AI only mentioned in passing
+    return score
+
+
+META_DESC = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:description|description|twitter:description)["\'][^>]*>', re.I)
+CONTENT_ATTR = re.compile(r'content=["\']([^"\']{40,})["\']', re.I)
+PARA = re.compile(r"<p[^>]*>(.*?)</p>", re.I | re.S)
+
+
+def make_lead(text: str, limit: int = 210) -> str:
+    """1-2 complete sentences, about two lines: enough context to skip the article if you want."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    if end >= 90:
+        return cut[: end + 1]
+    return cut.rsplit(" ", 1)[0].rstrip(",.;:—-") + "…"
+
+
+def weak_lead(it: dict) -> bool:
+    summ = it.get("summary", "")
+    return len(summ) < 90 or summ.lower().startswith(it["title"].lower()[:40])
+
+
+def fetch_description(session: requests.Session, url: str) -> str:
+    r = session.get(url, timeout=10)
+    r.raise_for_status()
+    page = r.text[:400_000]
+    for tag in META_DESC.findall(page):
+        m = CONTENT_ATTR.search(tag)
+        if m:
+            return strip_html(m.group(1), 600)
+    for p in PARA.findall(page):
+        txt = strip_html(p, 600)
+        if len(txt) >= 80:
+            return txt
+    return ""
+
+
+def enrich_leads(items: list[dict], session: requests.Session) -> None:
+    from concurrent.futures import ThreadPoolExecutor
+    todo = [i for i in items if i["section"] in ("news", "blogs") and weak_lead(i)
+            and "news.ycombinator.com" not in i["url"]]
+
+    def work(it):
+        try:
+            desc = fetch_description(session, it["url"])
+            if len(desc) > len(it.get("summary", "")):
+                it["summary"] = desc
+        except Exception:  # noqa: BLE001
+            pass
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        list(ex.map(work, todo))
+    print(f"  … enriched leads: {sum(not weak_lead(i) for i in todo)}/{len(todo)} weak summaries improved")
+    for it in items:
+        it["summary"] = make_lead(it.get("summary", ""))
 
 
 # ---------------------------------------------------------------- ranking
@@ -272,7 +355,8 @@ def rank_news(items: list[dict], window_h: int, limit: int) -> list[dict]:
         hn = max((i.get("points", 0) for i in c), default=0)
         if hn and rep["source"] != "Hacker News":
             rep["discussion"] = next((i.get("discussion") for i in c if i.get("discussion")), None)
-        score = 10 * 0.5 ** (age_hours(rep) / 18) + 3 * (len({i["source"] for i in c}) - 1) + min(hn, 1000) / 150
+        score = (10 * 0.5 ** (age_hours(rep) / 18) + 3 * (len({i["source"] for i in c}) - 1)
+                 + min(hn, 1000) / 150 + relevance(rep))
         scored.append((score, rep))
     scored.sort(key=lambda x: -x[0])
     return pick_diverse([s[1] for s in scored], limit, per_source=3)
@@ -280,7 +364,7 @@ def rank_news(items: list[dict], window_h: int, limit: int) -> list[dict]:
 
 def rank_recent(items: list[dict], window_days: int, limit: int, per_source: int, key=None) -> list[dict]:
     items = [i for i in dedupe(items) if age_hours(i) <= window_days * 24]
-    items.sort(key=key or (lambda i: age_hours(i)))
+    items.sort(key=key or (lambda i: -(6 * 0.5 ** (age_hours(i) / 96) + relevance(i))))
     return pick_diverse(items, limit, per_source)
 
 
@@ -376,11 +460,16 @@ def main() -> int:
     digest = {
         "news": rank_news(raw["news"], st.get("news_window_hours", 36), st.get("news_limit", 12)),
         "blogs": rank_recent(raw["blogs"], st.get("blog_window_days", 10), st.get("blog_limit", 6), 2),
-        "podcasts": rank_recent(raw["podcasts"], st.get("podcast_window_days", 10), st.get("podcast_limit", 4), 1),
+        "podcasts": rank_recent(raw["podcasts"], st.get("podcast_window_days", 10), st.get("podcast_limit", 4), 2),
         "papers": rank_recent(raw["papers"], st.get("paper_window_days", 3), st.get("paper_limit", 5), 99,
                               key=lambda i: -i.get("upvotes", 0)),
     }
     all_items = [i for sec in digest.values() for i in sec]
+    if not args.offline:
+        enrich_leads(all_items, fetcher.session)
+    else:
+        for it in all_items:
+            it["summary"] = make_lead(it.get("summary", ""))
     items_by_id = {i["id"]: i for i in all_items}
 
     if not all_items:

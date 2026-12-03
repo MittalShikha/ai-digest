@@ -7,10 +7,10 @@
 # A source that fails is skipped and reported in the "Source health" panel on the site.
 
 settings:
-  news_limit: 12          # top news cards shown
-  blog_limit: 6
-  podcast_limit: 4
-  paper_limit: 5
+  news_limit: 15          # top 5 shown, the rest under "Show more"
+  blog_limit: 10
+  podcast_limit: 8
+  paper_limit: 10
   news_window_hours: 36   # how fresh news must be
   blog_window_days: 10    # blogs/podcasts publish less often
   podcast_window_days: 10
