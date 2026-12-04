@@ -4,8 +4,13 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+    "url": "https://huggingface.co/papers/2612.03329",
+    "date": "2026-12-04"
+   },
    {
     "title": "OpenAI just dropped the cost of Dots by $80 a month",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
@@ -30,14 +35,9 @@
     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
     "url": "https://huggingface.co/blog/allenai/molmoweb2",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Humans in a Post-Human World",
-    "url": "https://share.transistor.fm/s/45701c1a",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -69,8 +69,13 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+    "url": "https://huggingface.co/papers/2612.03329",
+    "date": "2026-12-04"
+   },
    {
     "title": "Verifiable Social Reasoning for LLM Assistants",
     "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
@@ -92,7 +97,7 @@
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "copyright and training data": {
   "term": "Copyright and Training Data",
@@ -108,6 +113,31 @@
    }
   ],
   "last_seen": "2026-12-02"
+ },
+ "data center": {
+  "term": "Data Center",
+  "category": "Infrastructure",
+  "definition": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
+  "first_seen": "2026-12-04",
+  "count": 1,
+  "recent": [
+   {
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "date": "2026-12-04"
+   }
+  ],
+  "last_seen": "2026-12-04"
  },
  "diffusion model": {
   "term": "Diffusion Model",
@@ -194,8 +224,13 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-04"
+   },
    {
     "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
     "url": "https://huggingface.co/papers/2612.03216",
@@ -217,15 +252,25 @@
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 5,
+  "count": 6,
   "recent": [
+   {
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-04"
+   },
    {
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "url": "https://huggingface.co/papers/2612.02557",
@@ -237,7 +282,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -349,14 +394,24 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "url": "https://huggingface.co/papers/2612.04334",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "url": "https://huggingface.co/papers/2612.04228",
+    "date": "2026-12-04"
+   },
    {
     "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
     "url": "https://huggingface.co/papers/2612.02428",
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-04"
  }
 }

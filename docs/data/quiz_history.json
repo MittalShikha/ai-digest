@@ -8,5 +8,15 @@
   "AI Coding Assistant",
   "Data Center",
   "Diffusion Model"
+ ],
+ "2026-12-04": [
+  "Video Generation",
+  "Transformer",
+  "Tool Use",
+  "Quantization",
+  "Pre-training",
+  "AI Alignment",
+  "Guardrails",
+  "Computer Use"
  ]
 }
