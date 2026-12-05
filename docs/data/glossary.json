@@ -4,8 +4,28 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 12,
+  "count": 13,
   "recent": [
+   {
+    "title": "Humans in a Post-Human World",
+    "url": "https://share.transistor.fm/s/45701c1a",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "Agentic Geometric Perception",
+    "url": "https://huggingface.co/papers/2612.06322",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "url": "https://huggingface.co/papers/2612.05163",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "url": "https://huggingface.co/papers/2612.06137",
+    "date": "2026-12-05"
+   },
    {
     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
     "url": "https://huggingface.co/papers/2612.03329",
@@ -15,29 +35,9 @@
     "title": "OpenAI just dropped the cost of Dots by $80 a month",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Three LLM inflection points in twelve months",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -144,8 +144,18 @@
   "category": "Models",
   "definition": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
   "first_seen": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "recent": [
+   {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "url": "https://huggingface.co/papers/2612.05524",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "url": "https://huggingface.co/papers/2612.06318",
+    "date": "2026-12-05"
+   },
    {
     "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
     "url": "https://huggingface.co/papers/2612.03216",
@@ -167,7 +177,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-05"
  },
  "embedding": {
   "term": "Embedding",
@@ -224,8 +234,13 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 8,
+  "count": 9,
   "recent": [
+   {
+    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+    "url": "https://huggingface.co/papers/2612.05233",
+    "date": "2026-12-05"
+   },
    {
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -252,14 +267,14 @@
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 6,
+  "count": 7,
   "recent": [
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -282,7 +297,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -374,8 +389,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "url": "https://huggingface.co/papers/2612.06318",
+    "date": "2026-12-05"
+   },
    {
     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
     "url": "https://huggingface.co/papers/2611.40926",
@@ -387,15 +407,30 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-05"
  },
  "video generation": {
   "term": "Video Generation",
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 2,
+  "count": 3,
   "recent": [
+   {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "url": "https://huggingface.co/papers/2612.06310",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "url": "https://huggingface.co/papers/2612.05986",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+    "url": "https://huggingface.co/papers/2612.05501",
+    "date": "2026-12-05"
+   },
    {
     "title": "Native Autoregressive Few-step Video Diffusion Model",
     "url": "https://huggingface.co/papers/2612.04334",
@@ -412,6 +447,6 @@
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  }
 }

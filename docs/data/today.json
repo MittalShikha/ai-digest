@@ -1,171 +1,158 @@
 {
- "generated_at": "2026-12-04T03:22:41+00:00",
- "date": "2026-12-04",
+ "generated_at": "2026-12-05T10:57:18+00:00",
+ "date": "2026-12-05",
  "engine": "rule-based",
  "brief": [],
  "news": [
   {
-   "id": "68bf163bba",
+   "id": "2ced144ca3",
    "section": "news",
    "source": "Hacker News",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "discussion": "https://news.ycombinator.com/item?id=50751970",
-   "summary": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
-   "comments": 50,
-   "published": "2026-12-03T20:30:54+00:00",
-   "points": 236,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "discussion": "https://news.ycombinator.com/item?id=50768834",
+   "summary": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent.",
+   "comments": 292,
+   "published": "2026-12-05T00:32:42+00:00",
+   "points": 615,
    "also": []
   },
   {
-   "id": "98d7e4733e",
+   "id": "ac261975db",
    "section": "news",
-   "source": "TechCrunch",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-   "published": "2026-12-04T00:35:52+00:00",
+   "source": "The Decoder",
+   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+   "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+   "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question.",
+   "published": "2026-12-05T10:50:03+00:00",
    "also": []
   },
   {
-   "id": "de23576704",
+   "id": "cbb1a4f081",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+   "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+   "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help.",
+   "published": "2026-12-05T10:29:04+00:00",
+   "also": []
+  },
+  {
+   "id": "4afda85687",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+   "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors.",
+   "published": "2026-12-05T10:12:38+00:00",
+   "also": []
+  },
+  {
+   "id": "28b623dd60",
    "section": "news",
    "source": "Hacker News",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-   "comments": 556,
-   "published": "2026-12-02T20:28:54+00:00",
-   "points": 856,
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "discussion": "https://news.ycombinator.com/item?id=50762585",
+   "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23.",
+   "comments": 620,
+   "published": "2026-12-04T16:00:11+00:00",
+   "points": 905,
    "also": []
   },
   {
-   "id": "868471174b",
-   "section": "news",
-   "source": "The Verge",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-   "published": "2026-12-03T20:22:46+00:00",
-   "also": []
-  },
-  {
-   "id": "13c6b4408f",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO…",
-   "published": "2026-12-03T16:40:08+00:00",
-   "also": []
-  },
-  {
-   "id": "1f43fc29b9",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-   "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-   "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says.",
-   "published": "2026-12-03T19:53:21+00:00",
-   "also": []
-  },
-  {
-   "id": "6adc200fb4",
+   "id": "977b13d55e",
    "section": "news",
    "source": "Hacker News",
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "discussion": "https://news.ycombinator.com/item?id=50754860",
-   "summary": "In April I resigned from a secure product design job in big tech to find out how much useful work a person can actually do with AI.",
-   "comments": 111,
-   "published": "2026-12-04T00:55:48+00:00",
-   "points": 173,
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "discussion": "https://news.ycombinator.com/item?id=50764475",
+   "summary": "Inside the anthropic IPO security debate, hidden AI exploits expose chilling real-world risks for weapons, infrastructure, and enterprise systems.",
+   "comments": 217,
+   "published": "2026-12-04T18:03:19+00:00",
+   "points": 370,
    "also": []
   },
   {
-   "id": "5fd6365f05",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Mistral AI applies language model architecture to vehicle crash physics",
-   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-   "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours.",
-   "published": "2026-12-03T14:00:08+00:00",
-   "also": []
-  },
-  {
-   "id": "58edbbef3d",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-   "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-   "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments.",
-   "published": "2026-12-03T20:52:29+00:00",
-   "also": []
-  },
-  {
-   "id": "28ab320617",
+   "id": "c41741ad76",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "published": "2026-12-03T19:52:11+00:00",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "published": "2026-12-05T00:14:47+00:00",
    "also": []
   },
   {
-   "id": "2f48306cef",
+   "id": "1df613d9bd",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "published": "2026-12-05T01:29:08+00:00",
+   "also": []
+  },
+  {
+   "id": "de80ce686b",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "published": "2026-12-04T21:02:42+00:00",
+   "also": []
+  },
+  {
+   "id": "8a585589d4",
    "section": "news",
    "source": "Ars Technica",
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "summary": "Google’s voice models are finally getting the Gemini 4 treatment.",
-   "published": "2026-12-02T19:21:36+00:00",
-   "also": [
-    "Hacker News"
-   ],
-   "discussion": "https://news.ycombinator.com/item?id=50732125"
-  },
-  {
-   "id": "dd65416516",
-   "section": "news",
-   "source": "The Verge",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-   "published": "2026-12-03T22:59:14+00:00",
-   "also": []
-  },
-  {
-   "id": "1e92f47ed2",
-   "section": "news",
-   "source": "Ars Technica",
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "summary": "Chatbot-powered toys need “pre-approval,” content filtering before being sold.",
-   "published": "2026-12-03T21:38:30+00:00",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "published": "2026-12-04T19:48:39+00:00",
    "minutes": 1,
    "also": []
   },
   {
-   "id": "20e06bbc9f",
+   "id": "3acae8b228",
    "section": "news",
    "source": "The Verge",
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children.",
-   "published": "2026-12-03T16:24:27+00:00",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+   "published": "2026-12-04T13:57:34+00:00",
    "also": []
   },
   {
-   "id": "c5a025eff7",
+   "id": "d344f88211",
+   "section": "news",
+   "source": "The Verge",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?",
+   "published": "2026-12-04T12:00:00+00:00",
+   "minutes": 1,
+   "also": []
+  },
+  {
+   "id": "75242ab176",
    "section": "news",
    "source": "Ars Technica",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-   "published": "2026-12-03T18:39:06+00:00",
-   "minutes": 1,
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "published": "2026-12-04T20:37:49+00:00",
+   "also": []
+  },
+  {
+   "id": "4e02ed2490",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away…",
+   "published": "2026-12-04T18:45:03+00:00",
    "also": []
   }
  ],
@@ -216,43 +203,33 @@
    "published": "2026-12-02T01:05:00+00:00"
   },
   {
-   "id": "a61fe8a061",
+   "id": "44c0526242",
+   "section": "blogs",
+   "source": "BAIR",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
+   "published": "2026-12-05T09:00:00+00:00",
+   "minutes": 12
+  },
+  {
+   "id": "2f4c9c47f4",
+   "section": "blogs",
+   "source": "Google Research",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "summary": "We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood…",
+   "published": "2026-12-04T16:05:12+00:00"
+  },
+  {
+   "id": "e24bba949e",
    "section": "blogs",
    "source": "BAIR",
    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-   "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them.",
-   "published": "2026-12-02T09:00:00+00:00",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
+   "published": "2026-12-03T09:00:00+00:00",
    "minutes": 10
-  },
-  {
-   "id": "6ff348e652",
-   "section": "blogs",
-   "source": "Simon Willison",
-   "title": "Three LLM inflection points in twelve months",
-   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the…",
-   "published": "2026-11-24T23:02:07+00:00",
-   "minutes": 6
-  },
-  {
-   "id": "ca73653109",
-   "section": "blogs",
-   "source": "Interconnects",
-   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-   "summary": "Listen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here .",
-   "published": "2026-12-02T19:56:47+00:00",
-   "minutes": 35
-  },
-  {
-   "id": "e2ee4ad335",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "summary": "We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives.",
-   "published": "2026-11-25T17:10:27+00:00"
   },
   {
    "id": "71c7aad5f1",
@@ -263,6 +240,16 @@
    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
    "published": "2026-11-28T17:45:40+00:00",
    "minutes": 4
+  },
+  {
+   "id": "ca73653109",
+   "section": "blogs",
+   "source": "Interconnects",
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+   "summary": "Listen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here .",
+   "published": "2026-12-02T19:56:47+00:00",
+   "minutes": 35
   }
  ],
  "podcasts": [
@@ -300,15 +287,15 @@
    "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3"
   },
   {
-   "id": "b8b3c3bc0d",
+   "id": "4802e16531",
    "section": "podcasts",
-   "source": "TWIML AI Podcast",
-   "title": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
-   "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
-   "summary": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo.",
-   "published": "2026-11-24T20:15:00+00:00",
-   "minutes": 70,
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN2250038870.mp3"
+   "source": "Hard Fork",
+   "title": "Can A.I. Help You Get a Second Date?",
+   "url": "https://www.nytimes.com/column/hard-fork",
+   "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+   "published": "2026-12-04T11:06:54+00:00",
+   "minutes": 58,
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd"
   },
   {
    "id": "7adef1ab4e",
@@ -320,129 +307,118 @@
    "published": "2026-11-26T10:00:00+00:00",
    "minutes": 56,
    "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/45701c1a/c3f3fb4a.mp3"
-  },
-  {
-   "id": "4802e16531",
-   "section": "podcasts",
-   "source": "Hard Fork",
-   "title": "How A.I. Is Transforming Mathematics",
-   "url": "https://www.nytimes.com/column/hard-fork",
-   "summary": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing.",
-   "published": "2026-11-27T11:00:00+00:00",
-   "minutes": 38,
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/912177c1-4ce9-4a8d-81e7-af816ca8a851/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=912177c1-4ce9-4a8d-81e7-af816ca8a851&feed=l2i9YnTd"
   }
  ],
  "papers": [
   {
-   "id": "71b44e26c3",
+   "id": "984c44d7e4",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-   "url": "https://huggingface.co/papers/2612.04362",
-   "pdf": "https://arxiv.org/pdf/2612.04362",
-   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 199
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "pdf": "https://arxiv.org/pdf/2612.06322",
+   "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 72
   },
   {
-   "id": "158da71fcb",
+   "id": "868c7bbeaa",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-   "url": "https://huggingface.co/papers/2612.04349",
-   "pdf": "https://arxiv.org/pdf/2612.04349",
-   "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs).",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 61
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "pdf": "https://arxiv.org/pdf/2612.05524",
+   "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 45
   },
   {
-   "id": "042dbbda9d",
+   "id": "d89b0219ac",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-   "url": "https://huggingface.co/papers/2612.03329",
-   "pdf": "https://arxiv.org/pdf/2612.03329",
-   "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 25
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://huggingface.co/papers/2612.05163",
+   "pdf": "https://arxiv.org/pdf/2612.05163",
+   "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 39
   },
   {
-   "id": "3be38d8966",
+   "id": "82316a6879",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Native Autoregressive Few-step Video Diffusion Model",
-   "url": "https://huggingface.co/papers/2612.04334",
-   "pdf": "https://arxiv.org/pdf/2612.04334",
-   "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 22
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "pdf": "https://arxiv.org/pdf/2612.06137",
+   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and…",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 34
   },
   {
-   "id": "f891568617",
+   "id": "3ec180fc53",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "JeVLM: System 1.5 Made Easy for VLMs",
-   "url": "https://huggingface.co/papers/2612.04177",
-   "pdf": "https://arxiv.org/pdf/2612.04177",
-   "summary": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems.",
-   "published": "2026-12-01T19:00:00.000Z",
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://huggingface.co/papers/2612.06310",
+   "pdf": "https://arxiv.org/pdf/2612.06310",
+   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 29
+  },
+  {
+   "id": "088d46ea22",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "url": "https://huggingface.co/papers/2612.05986",
+   "pdf": "https://arxiv.org/pdf/2612.05986",
+   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters…",
+   "published": "2026-12-02T19:00:00.000Z",
    "upvotes": 21
   },
   {
-   "id": "2ecfc3a094",
+   "id": "383cbc0d48",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-   "url": "https://huggingface.co/papers/2612.04228",
-   "pdf": "https://arxiv.org/pdf/2612.04228",
-   "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 12
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "url": "https://huggingface.co/papers/2612.05210",
+   "pdf": "https://arxiv.org/pdf/2612.05210",
+   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 17
   },
   {
-   "id": "3015b9d459",
+   "id": "5ca7aa3692",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Rover: Interaction-Preserving Video Reshooting",
-   "url": "https://huggingface.co/papers/2612.04354",
-   "pdf": "https://arxiv.org/pdf/2612.04354",
-   "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 12
+   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+   "url": "https://huggingface.co/papers/2612.05233",
+   "pdf": "https://arxiv.org/pdf/2612.05233",
+   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original…",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 16
   },
   {
-   "id": "7e0ba0ebc3",
+   "id": "a3d1d9ac61",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-   "url": "https://huggingface.co/papers/2612.03411",
-   "pdf": "https://arxiv.org/pdf/2612.03411",
-   "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 9
+   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+   "url": "https://huggingface.co/papers/2612.05501",
+   "pdf": "https://arxiv.org/pdf/2612.05501",
+   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 13
   },
   {
-   "id": "32b0d8686e",
+   "id": "f781187a69",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
-   "url": "https://huggingface.co/papers/2612.04347",
-   "pdf": "https://arxiv.org/pdf/2612.04347",
-   "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 9
-  },
-  {
-   "id": "296e457d11",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
-   "url": "https://huggingface.co/papers/2612.02942",
-   "pdf": "https://arxiv.org/pdf/2612.02942",
-   "summary": "Playable generative worlds must preserve the appearance of previously rendered surfaces across long-horizon revisits during real-time exploration -- a capability we call interactive appearance persistence.",
-   "published": "2026-12-01T19:00:00.000Z",
-   "upvotes": 7
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "url": "https://huggingface.co/papers/2612.06318",
+   "pdf": "https://arxiv.org/pdf/2612.06318",
+   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
+   "published": "2026-12-02T19:00:00.000Z",
+   "upvotes": 11
   }
  ],
  "terms": [
@@ -451,10 +427,10 @@
    "category": "Applications",
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
-    "a61fe8a061",
-    "6ff348e652",
     "7adef1ab4e",
-    "042dbbda9d"
+    "984c44d7e4",
+    "d89b0219ac",
+    "82316a6879"
    ]
   },
   {
@@ -468,23 +444,13 @@
    ]
   },
   {
-   "term": "Benchmark",
-   "category": "Research",
-   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "term": "Video Generation",
+   "category": "Models",
+   "explainer": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
    "item_ids": [
-    "e2ee4ad335",
-    "71b44e26c3",
-    "042dbbda9d"
-   ]
-  },
-  {
-   "term": "Data Center",
-   "category": "Infrastructure",
-   "explainer": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
-   "item_ids": [
-    "868471174b",
-    "13c6b4408f",
-    "c5a025eff7"
+    "3ec180fc53",
+    "088d46ea22",
+    "a3d1d9ac61"
    ]
   },
   {
@@ -493,129 +459,137 @@
    "explainer": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
    "item_ids": [
     "c794660dc5",
-    "158da71fcb"
+    "5ca7aa3692"
    ]
   },
   {
-   "term": "Video Generation",
+   "term": "Diffusion Model",
    "category": "Models",
-   "explainer": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
+   "explainer": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
    "item_ids": [
-    "3be38d8966",
-    "2ecfc3a094"
+    "868c7bbeaa",
+    "f781187a69"
+   ]
+  },
+  {
+   "term": "Transformer",
+   "category": "Architecture",
+   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+   "item_ids": [
+    "f781187a69"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Native Autoregressive Few-step Video Diffusion Model”?",
+   "question": "Which AI concept comes up in today's story “Commitment tuning: Training reasoning models without annotated rationales”?",
    "options": [
     "Reasoning Model",
-    "Video Generation",
-    "Multimodal",
-    "Guardrails"
-   ],
-   "answer": 1,
-   "explanation": "Video Generation: Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
-   "item_id": "3be38d8966",
-   "term": "Video Generation"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Transformer” mean?",
-   "options": [
-    "A model doing a task with no examples (this) or only a few examples in the prompt (this).",
-    "A mechanism that lets a model focus on the most relevant parts of its input when producing each output.",
-    "The neural network architecture behind most modern AI models.",
-    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them."
-   ],
-   "answer": 2,
-   "explanation": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
-   "item_id": "5fd6365f05",
-   "term": "Transformer"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.”",
-   "options": [
-    "Tool Use",
-    "Prompt Engineering",
-    "Retrieval-Augmented Generation",
-    "Open-Weight Model"
+    "Text-to-Speech",
+    "Open-Weight Model",
+    "Tool Use"
    ],
    "answer": 0,
-   "explanation": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
-   "item_id": "9d51c1bcf2",
-   "term": "Tool Use"
+   "explanation": "Reasoning Model: A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
+   "item_id": "2f4c9c47f4",
+   "term": "Reasoning Model"
   },
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party”?",
+   "question": "What does “Foundation Model” mean?",
    "options": [
-    "KV Cache",
-    "Quantization",
-    "Distillation",
-    "Data Center"
+    "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
+    "A large model trained on broad data that can be adapted to many downstream tasks.",
+    "Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
+    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering."
    ],
    "answer": 1,
-   "explanation": "Quantization: Storing and computing model weights at lower numeric precision, for example 4-bit instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
-   "item_id": "080e965a87",
-   "term": "Quantization"
+   "explanation": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
+   "item_id": "c41741ad76",
+   "term": "Foundation Model"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.”",
+   "options": [
+    "Distillation",
+    "Speech Recognition",
+    "LoRA",
+    "Pre-training"
+   ],
+   "answer": 0,
+   "explanation": "Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.",
+   "item_id": "868c7bbeaa",
+   "term": "Distillation"
+  },
+  {
+   "type": "mcq",
+   "question": "Which AI concept comes up in today's story “Claude still falls for old jailbreak exploits”?",
+   "options": [
+    "Interpretability",
+    "Guardrails",
+    "Jailbreak",
+    "Model Context Protocol"
+   ],
+   "answer": 2,
+   "explanation": "Jailbreak: An input crafted to make a model ignore its safety rules. Prompt injection is a related attack where malicious instructions are hidden in content the model reads.",
+   "item_id": "977b13d55e",
+   "term": "Jailbreak"
   },
   {
    "type": "tf",
-   "question": "True or false? Pre-training: “The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.”",
+   "question": "True or false? Robotics Foundation Model: “Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.”",
    "options": [
     "True",
     "False"
    ],
-   "answer": 0,
-   "explanation": "That's the right definition. Pre-training: The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
-   "item_id": "3be38d8966",
-   "term": "Pre-training"
+   "answer": 1,
+   "explanation": "That describes AI Coding Assistant, not Robotics Foundation Model. Robotics Foundation Model: Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
+   "item_id": "e24bba949e",
+   "term": "Robotics Foundation Model"
   },
   {
    "type": "mcq",
-   "question": "What does “AI Alignment” mean?",
+   "question": "What does “Edge AI” mean?",
    "options": [
-    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
-    "Research into understanding what happens inside neural networks, for example which internal features and circuits produce a given behavior, so models can be audited and trusted.",
-    "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
-    "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production."
+    "Running AI models directly on local devices such as phones, laptops and cars instead of in the cloud.",
+    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt.",
+    "Storing and computing model weights at lower numeric precision, for example this instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
+    "Stored attention keys and values from already-processed tokens, reused so the model doesn't recompute them."
+   ],
+   "answer": 0,
+   "explanation": "Running AI models directly on local devices such as phones, laptops and cars instead of in the cloud. This improves privacy and latency, often with dedicated NPUs.",
+   "item_id": "dbb2285f26",
+   "term": "Edge AI"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A neural network, usually a transformer, trained on huge amounts of text to predict the next token.”",
+   "options": [
+    "Small Language Model",
+    "Speech Recognition",
+    "Large Language Model",
+    "Retrieval-Augmented Generation"
    ],
    "answer": 2,
-   "explanation": "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
-   "item_id": "de23576704",
-   "term": "AI Alignment"
+   "explanation": "A neural network, usually a transformer, trained on huge amounts of text to predict the next token. With enough scale it can write, summarize, translate, reason and write code from natural-language instructions.",
+   "item_id": "44c0526242",
+   "term": "Large Language Model"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.”",
+   "question": "What does “Inference” mean?",
    "options": [
-    "Jailbreak",
-    "Guardrails",
-    "AI Regulation",
-    "Hallucination"
+    "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks.",
+    "Storing and computing model weights at lower numeric precision, for example this instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
+    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
+    "Running a trained model to produce outputs, as opposed to training it."
    ],
-   "answer": 1,
-   "explanation": "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.",
-   "item_id": "20e06bbc9f",
-   "term": "Guardrails"
-  },
-  {
-   "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Huang explains why Nvidia banned Megaspeed in June 2025”?",
-   "options": [
-    "AI Coding Assistant",
-    "Computer Use",
-    "Model Context Protocol",
-    "Hallucination"
-   ],
-   "answer": 1,
-   "explanation": "Computer Use: An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
-   "item_id": "13c6b4408f",
-   "term": "Computer Use"
+   "answer": 3,
+   "explanation": "Running a trained model to produce outputs, as opposed to training it. Inference speed and cost largely decide how practical a model is to deploy.",
+   "item_id": "3a43099464",
+   "term": "Inference"
   }
  ],
  "sources": [
@@ -660,7 +634,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 20
+   "count": 14
   },
   {
    "name": "OpenAI",
