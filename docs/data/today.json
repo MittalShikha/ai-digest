@@ -1,76 +1,88 @@
 {
- "generated_at": "2026-12-05T10:57:18+00:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06T10:37:52+00:00",
+ "date": "2026-12-06",
  "engine": "rule-based",
  "brief": [],
  "news": [
   {
-   "id": "2ced144ca3",
+   "id": "819f28e69b",
    "section": "news",
    "source": "Hacker News",
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "discussion": "https://news.ycombinator.com/item?id=50768834",
-   "summary": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent.",
-   "comments": 292,
-   "published": "2026-12-05T00:32:42+00:00",
-   "points": 615,
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "discussion": "https://news.ycombinator.com/item?id=50775658",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "comments": 3,
+   "published": "2026-12-05T17:24:50+00:00",
+   "points": 90,
    "also": []
   },
   {
-   "id": "ac261975db",
+   "id": "9831b2eedd",
    "section": "news",
    "source": "The Decoder",
-   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-   "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-   "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question.",
-   "published": "2026-12-05T10:50:03+00:00",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean.",
+   "published": "2026-12-06T09:57:43+00:00",
    "also": []
   },
   {
-   "id": "cbb1a4f081",
+   "id": "71430ecc64",
    "section": "news",
    "source": "The Decoder",
-   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-   "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-   "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help.",
-   "published": "2026-12-05T10:29:04+00:00",
-   "also": []
+   "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+   "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+   "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption.",
+   "published": "2026-12-05T20:04:56+00:00",
+   "also": [
+    "The Verge"
+   ]
   },
   {
-   "id": "4afda85687",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-   "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-   "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors.",
-   "published": "2026-12-05T10:12:38+00:00",
-   "also": []
-  },
-  {
-   "id": "28b623dd60",
+   "id": "5e0b8e7384",
    "section": "news",
    "source": "Hacker News",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23.",
-   "comments": 620,
-   "published": "2026-12-04T16:00:11+00:00",
-   "points": 905,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "discussion": "https://news.ycombinator.com/item?id=50774578",
+   "summary": "Our document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it.",
+   "comments": 145,
+   "published": "2026-12-05T15:38:36+00:00",
+   "points": 422,
    "also": []
   },
   {
-   "id": "977b13d55e",
+   "id": "e92f171618",
    "section": "news",
    "source": "Hacker News",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "summary": "Inside the anthropic IPO security debate, hidden AI exploits expose chilling real-world risks for weapons, infrastructure, and enterprise systems.",
-   "comments": 217,
-   "published": "2026-12-04T18:03:19+00:00",
-   "points": 370,
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "discussion": "https://news.ycombinator.com/item?id=50777628",
+   "summary": "LessWrong x This website requires javascript to properly function. Consider activating javascript to get access to all site functionality. LESSWRONG LW Login…",
+   "comments": 239,
+   "published": "2026-12-05T20:43:01+00:00",
+   "points": 362,
+   "also": []
+  },
+  {
+   "id": "5b0122c6f8",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API.",
+   "published": "2026-12-06T09:47:05+00:00",
+   "also": []
+  },
+  {
+   "id": "4e3a8ed43e",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "published": "2026-12-05T20:22:40+00:00",
    "also": []
   },
   {
@@ -84,79 +96,47 @@
    "also": []
   },
   {
-   "id": "1df613d9bd",
+   "id": "7a276583ac",
    "section": "news",
    "source": "TechCrunch",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "published": "2026-12-05T01:29:08+00:00",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.",
+   "published": "2026-12-05T18:51:03+00:00",
    "also": []
   },
   {
-   "id": "de80ce686b",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "published": "2026-12-04T21:02:42+00:00",
-   "also": []
-  },
-  {
-   "id": "8a585589d4",
-   "section": "news",
-   "source": "Ars Technica",
-   "title": "Ars Live: How to make sure AI benefits society",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-   "published": "2026-12-04T19:48:39+00:00",
-   "minutes": 1,
-   "also": []
-  },
-  {
-   "id": "3acae8b228",
+   "id": "84099a80f3",
    "section": "news",
    "source": "The Verge",
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
-   "published": "2026-12-04T13:57:34+00:00",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.",
+   "published": "2026-12-05T15:00:00+00:00",
+   "minutes": 42,
    "also": []
   },
   {
-   "id": "d344f88211",
+   "id": "f9c8f6bb2c",
    "section": "news",
    "source": "The Verge",
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?",
-   "published": "2026-12-04T12:00:00+00:00",
-   "minutes": 1,
-   "also": []
-  },
-  {
-   "id": "75242ab176",
-   "section": "news",
-   "source": "Ars Technica",
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-   "published": "2026-12-04T20:37:49+00:00",
-   "also": []
-  },
-  {
-   "id": "4e02ed2490",
-   "section": "news",
-   "source": "The Verge",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away…",
-   "published": "2026-12-04T18:45:03+00:00",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
+   "published": "2026-12-05T22:46:47+00:00",
    "also": []
   }
  ],
  "blogs": [
+  {
+   "id": "819f28e69b",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "published": "2026-12-05T09:00:00+00:00"
+  },
   {
    "id": "dbb2285f26",
    "section": "blogs",
@@ -194,15 +174,6 @@
    "published": "2026-12-03T15:55:32+00:00"
   },
   {
-   "id": "a7ba952ed8",
-   "section": "blogs",
-   "source": "OpenAI",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "published": "2026-12-02T01:05:00+00:00"
-  },
-  {
    "id": "44c0526242",
    "section": "blogs",
    "source": "BAIR",
@@ -211,15 +182,6 @@
    "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
    "published": "2026-12-05T09:00:00+00:00",
    "minutes": 12
-  },
-  {
-   "id": "2f4c9c47f4",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "summary": "We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood…",
-   "published": "2026-12-04T16:05:12+00:00"
   },
   {
    "id": "e24bba949e",
@@ -232,6 +194,15 @@
    "minutes": 10
   },
   {
+   "id": "2f4c9c47f4",
+   "section": "blogs",
+   "source": "Google Research",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "summary": "We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood…",
+   "published": "2026-12-04T16:05:12+00:00"
+  },
+  {
    "id": "71c7aad5f1",
    "section": "blogs",
    "source": "Simon Willison",
@@ -242,14 +213,14 @@
    "minutes": 4
   },
   {
-   "id": "ca73653109",
+   "id": "b9352a7323",
    "section": "blogs",
-   "source": "Interconnects",
-   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-   "summary": "Listen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here .",
-   "published": "2026-12-02T19:56:47+00:00",
-   "minutes": 35
+   "source": "Microsoft Research",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information.",
+   "published": "2026-11-30T17:00:54+00:00",
+   "minutes": 7
   }
  ],
  "podcasts": [
@@ -296,300 +267,171 @@
    "published": "2026-12-04T11:06:54+00:00",
    "minutes": 58,
    "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd"
-  },
-  {
-   "id": "7adef1ab4e",
-   "section": "podcasts",
-   "source": "Practical AI",
-   "title": "Humans in a Post-Human World",
-   "url": "https://share.transistor.fm/s/45701c1a",
-   "summary": "I’ve spent more than forty years writing software. AI agents now write it better than I do. My daughter Athena is fourteen and earns straight A’s in high school.",
-   "published": "2026-11-26T10:00:00+00:00",
-   "minutes": 56,
-   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/45701c1a/c3f3fb4a.mp3"
   }
  ],
- "papers": [
-  {
-   "id": "984c44d7e4",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Agentic Geometric Perception",
-   "url": "https://huggingface.co/papers/2612.06322",
-   "pdf": "https://arxiv.org/pdf/2612.06322",
-   "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 72
-  },
-  {
-   "id": "868c7bbeaa",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-   "url": "https://huggingface.co/papers/2612.05524",
-   "pdf": "https://arxiv.org/pdf/2612.05524",
-   "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 45
-  },
-  {
-   "id": "d89b0219ac",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-   "url": "https://huggingface.co/papers/2612.05163",
-   "pdf": "https://arxiv.org/pdf/2612.05163",
-   "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 39
-  },
-  {
-   "id": "82316a6879",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-   "url": "https://huggingface.co/papers/2612.06137",
-   "pdf": "https://arxiv.org/pdf/2612.06137",
-   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and…",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 34
-  },
-  {
-   "id": "3ec180fc53",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-   "url": "https://huggingface.co/papers/2612.06310",
-   "pdf": "https://arxiv.org/pdf/2612.06310",
-   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 29
-  },
-  {
-   "id": "088d46ea22",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-   "url": "https://huggingface.co/papers/2612.05986",
-   "pdf": "https://arxiv.org/pdf/2612.05986",
-   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters…",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 21
-  },
-  {
-   "id": "383cbc0d48",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-   "url": "https://huggingface.co/papers/2612.05210",
-   "pdf": "https://arxiv.org/pdf/2612.05210",
-   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 17
-  },
-  {
-   "id": "5ca7aa3692",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-   "url": "https://huggingface.co/papers/2612.05233",
-   "pdf": "https://arxiv.org/pdf/2612.05233",
-   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original…",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 16
-  },
-  {
-   "id": "a3d1d9ac61",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-   "url": "https://huggingface.co/papers/2612.05501",
-   "pdf": "https://arxiv.org/pdf/2612.05501",
-   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 13
-  },
-  {
-   "id": "f781187a69",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-   "url": "https://huggingface.co/papers/2612.06318",
-   "pdf": "https://arxiv.org/pdf/2612.06318",
-   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
-   "published": "2026-12-02T19:00:00.000Z",
-   "upvotes": 11
-  }
- ],
+ "papers": [],
  "terms": [
-  {
-   "term": "AI Agent",
-   "category": "Applications",
-   "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
-   "item_ids": [
-    "7adef1ab4e",
-    "984c44d7e4",
-    "d89b0219ac",
-    "82316a6879"
-   ]
-  },
   {
    "term": "Open-Weight Model",
    "category": "Models",
    "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
    "item_ids": [
     "9d51c1bcf2",
-    "c794660dc5",
-    "ca73653109"
+    "c794660dc5"
    ]
   },
   {
-   "term": "Video Generation",
+   "term": "Robotics Foundation Model",
+   "category": "Applications",
+   "explainer": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
+   "item_ids": [
+    "84099a80f3",
+    "e24bba949e"
+   ]
+  },
+  {
+   "term": "Reinforcement Learning",
+   "category": "Training",
+   "explainer": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
+   "item_ids": [
+    "2f4c9c47f4"
+   ]
+  },
+  {
+   "term": "Tool Use",
+   "category": "Techniques",
+   "explainer": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+   "item_ids": [
+    "9d51c1bcf2"
+   ]
+  },
+  {
+   "term": "Reasoning Model",
    "category": "Models",
-   "explainer": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
+   "explainer": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
    "item_ids": [
-    "3ec180fc53",
-    "088d46ea22",
-    "a3d1d9ac61"
+    "2f4c9c47f4"
    ]
   },
   {
-   "term": "Multimodal",
-   "category": "Models",
-   "explainer": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "term": "Prompt Engineering",
+   "category": "Techniques",
+   "explainer": "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
    "item_ids": [
-    "c794660dc5",
-    "5ca7aa3692"
-   ]
-  },
-  {
-   "term": "Diffusion Model",
-   "category": "Models",
-   "explainer": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
-   "item_ids": [
-    "868c7bbeaa",
-    "f781187a69"
-   ]
-  },
-  {
-   "term": "Transformer",
-   "category": "Architecture",
-   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
-   "item_ids": [
-    "f781187a69"
+    "71430ecc64"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Commitment tuning: Training reasoning models without annotated rationales”?",
+   "question": "Which AI concept comes up in today's story “OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade”?",
    "options": [
-    "Reasoning Model",
-    "Text-to-Speech",
-    "Open-Weight Model",
-    "Tool Use"
-   ],
-   "answer": 0,
-   "explanation": "Reasoning Model: A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
-   "item_id": "2f4c9c47f4",
-   "term": "Reasoning Model"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Foundation Model” mean?",
-   "options": [
-    "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
-    "A large model trained on broad data that can be adapted to many downstream tasks.",
-    "Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering."
+    "Semantic Search",
+    "Prompt Engineering",
+    "Chain of Thought",
+    "Edge AI"
    ],
    "answer": 1,
-   "explanation": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
-   "item_id": "c41741ad76",
-   "term": "Foundation Model"
+   "explanation": "Prompt Engineering: Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
+   "item_id": "71430ecc64",
+   "term": "Prompt Engineering"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.”",
+   "question": "What does “Copyright and Training Data” mean?",
    "options": [
-    "Distillation",
-    "Speech Recognition",
-    "LoRA",
-    "Pre-training"
-   ],
-   "answer": 0,
-   "explanation": "Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.",
-   "item_id": "868c7bbeaa",
-   "term": "Distillation"
-  },
-  {
-   "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Claude still falls for old jailbreak exploits”?",
-   "options": [
-    "Interpretability",
-    "Guardrails",
-    "Jailbreak",
-    "Model Context Protocol"
+    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks.",
+    "A database optimized to store embeddings and quickly find the vectors most similar to a query.",
+    "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
+    "Laws and policies governing how AI is developed and used."
    ],
    "answer": 2,
-   "explanation": "Jailbreak: An input crafted to make a model ignore its safety rules. Prompt injection is a related attack where malicious instructions are hidden in content the model reads.",
-   "item_id": "977b13d55e",
-   "term": "Jailbreak"
+   "explanation": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
+   "item_id": null,
+   "term": "Copyright and Training Data"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A dense numeric vector that represents the meaning of text, images or other data.”",
+   "options": [
+    "Quantization",
+    "Embedding",
+    "Token",
+    "Overfitting"
+   ],
+   "answer": 1,
+   "explanation": "A dense numeric vector that represents the meaning of text, images or other data. Similar items end up close together, which powers semantic search and RAG.",
+   "item_id": null,
+   "term": "Embedding"
   },
   {
    "type": "tf",
-   "question": "True or false? Robotics Foundation Model: “Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.”",
+   "question": "True or false? GPU: “An inference speed-up where a small draft model proposes several tokens that the large model verifies in one pass.”",
    "options": [
     "True",
     "False"
    ],
    "answer": 1,
-   "explanation": "That describes AI Coding Assistant, not Robotics Foundation Model. Robotics Foundation Model: Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
-   "item_id": "e24bba949e",
-   "term": "Robotics Foundation Model"
+   "explanation": "That describes Speculative Decoding, not GPU. GPU: Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
+   "item_id": null,
+   "term": "GPU"
   },
   {
    "type": "mcq",
-   "question": "What does “Edge AI” mean?",
+   "question": "What does “Mixture of Experts” mean?",
    "options": [
+    "The neural network architecture behind most modern AI models.",
     "Running AI models directly on local devices such as phones, laptops and cars instead of in the cloud.",
-    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt.",
-    "Storing and computing model weights at lower numeric precision, for example this instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
-    "Stored attention keys and values from already-processed tokens, reused so the model doesn't recompute them."
-   ],
-   "answer": 0,
-   "explanation": "Running AI models directly on local devices such as phones, laptops and cars instead of in the cloud. This improves privacy and latency, often with dedicated NPUs.",
-   "item_id": "dbb2285f26",
-   "term": "Edge AI"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A neural network, usually a transformer, trained on huge amounts of text to predict the next token.”",
-   "options": [
-    "Small Language Model",
-    "Speech Recognition",
-    "Large Language Model",
-    "Retrieval-Augmented Generation"
+    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them.",
+    "A mechanism that lets a model focus on the most relevant parts of its input when producing each output."
    ],
    "answer": 2,
-   "explanation": "A neural network, usually a transformer, trained on huge amounts of text to predict the next token. With enough scale it can write, summarize, translate, reason and write code from natural-language instructions.",
-   "item_id": "44c0526242",
-   "term": "Large Language Model"
+   "explanation": "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them. The model can have a huge total parameter count while using only a fraction per token, which keeps it cheap to run.",
+   "item_id": null,
+   "term": "Mixture of Experts"
   },
   {
    "type": "mcq",
-   "question": "What does “Inference” mean?",
+   "question": "Which concept is this? “An inference speed-up where a small draft model proposes several tokens that the large model verifies in one pass.”",
    "options": [
-    "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks.",
-    "Storing and computing model weights at lower numeric precision, for example this instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "Running a trained model to produce outputs, as opposed to training it."
+    "Guardrails",
+    "Data Center",
+    "Speculative Decoding",
+    "Inference"
    ],
-   "answer": 3,
-   "explanation": "Running a trained model to produce outputs, as opposed to training it. Inference speed and cost largely decide how practical a model is to deploy.",
-   "item_id": "3a43099464",
-   "term": "Inference"
+   "answer": 2,
+   "explanation": "An inference speed-up where a small draft model proposes several tokens that the large model verifies in one pass. This makes generation faster without changing the output.",
+   "item_id": null,
+   "term": "Speculative Decoding"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Hallucination” mean?",
+   "options": [
+    "Synthetic media that realistically imitates real people.",
+    "When a model confidently produces information that is false or not supported by its sources.",
+    "An input crafted to make a model ignore its safety rules.",
+    "A dense numeric vector that represents the meaning of text, images or other data."
+   ],
+   "answer": 1,
+   "explanation": "When a model confidently produces information that is false or not supported by its sources. Reducing it is a major goal of grounding methods like RAG.",
+   "item_id": null,
+   "term": "Hallucination"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “An alternative sequence architecture to transformers, such as this, that processes sequences in linear time, which makes very long contexts more efficient.”",
+   "options": [
+    "Benchmark",
+    "Transformer",
+    "State Space Model",
+    "Attention"
+   ],
+   "answer": 2,
+   "explanation": "An alternative sequence architecture to transformers, such as Mamba, that processes sequences in linear time, which makes very long contexts more efficient.",
+   "item_id": null,
+   "term": "State Space Model"
   }
  ],
  "sources": [
@@ -634,7 +476,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 14
+   "count": 16
   },
   {
    "name": "OpenAI",

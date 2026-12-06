@@ -28,5 +28,15 @@
   "Edge AI",
   "Large Language Model",
   "Inference"
+ ],
+ "2026-12-06": [
+  "Prompt Engineering",
+  "Copyright and Training Data",
+  "Embedding",
+  "GPU",
+  "Mixture of Experts",
+  "Speculative Decoding",
+  "Hallucination",
+  "State Space Model"
  ]
 }

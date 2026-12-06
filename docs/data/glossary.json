@@ -274,7 +274,7 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 7,
+  "count": 8,
   "recent": [
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -297,7 +297,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -324,28 +324,53 @@
   ],
   "last_seen": "2026-12-03"
  },
+ "prompt engineering": {
+  "term": "Prompt Engineering",
+  "category": "Techniques",
+  "definition": "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
+  "first_seen": "2026-12-06",
+  "count": 1,
+  "recent": [
+   {
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "date": "2026-12-06"
+   }
+  ],
+  "last_seen": "2026-12-06"
+ },
  "reasoning model": {
   "term": "Reasoning Model",
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "date": "2026-12-06"
+   },
    {
     "title": "The demand for frontier intelligence",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-06"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "date": "2026-12-06"
+   },
    {
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "url": "https://huggingface.co/papers/2612.02557",
@@ -367,22 +392,47 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-06"
+ },
+ "robotics foundation model": {
+  "term": "Robotics Foundation Model",
+  "category": "Applications",
+  "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
+  "first_seen": "2026-12-06",
+  "count": 1,
+  "recent": [
+   {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "date": "2026-12-06"
+   }
+  ],
+  "last_seen": "2026-12-06"
  },
  "tool use": {
   "term": "Tool Use",
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "date": "2026-12-06"
+   },
    {
     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
     "url": "https://huggingface.co/papers/2611.41879",
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-06"
  },
  "transformer": {
   "term": "Transformer",
