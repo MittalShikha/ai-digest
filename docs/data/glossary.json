@@ -4,8 +4,13 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "date": "2026-12-07"
+   },
    {
     "title": "Humans in a Post-Human World",
     "url": "https://share.transistor.fm/s/45701c1a",
@@ -30,14 +35,9 @@
     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
     "url": "https://huggingface.co/papers/2612.03329",
     "date": "2026-12-04"
-   },
-   {
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -234,7 +234,7 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 9,
+  "count": 10,
   "recent": [
    {
     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
@@ -267,14 +267,14 @@
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 8,
+  "count": 9,
   "recent": [
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -297,7 +297,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -344,7 +344,7 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -357,14 +357,14 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 8,
+  "count": 9,
   "recent": [
    {
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -392,7 +392,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  "robotics foundation model": {
   "term": "Robotics Foundation Model",
@@ -419,7 +419,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 4,
+  "count": 5,
   "recent": [
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -432,7 +432,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  "transformer": {
   "term": "Transformer",

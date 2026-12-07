@@ -38,5 +38,15 @@
   "Speculative Decoding",
   "Hallucination",
   "State Space Model"
+ ],
+ "2026-12-07": [
+  "Token",
+  "Model Context Protocol",
+  "TPU",
+  "Synthetic Data",
+  "Text-to-Speech",
+  "Scaling Laws",
+  "Fine-tuning",
+  "Small Language Model"
  ]
 }
