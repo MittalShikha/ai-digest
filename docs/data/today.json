@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:49:23+00:00",
+ "generated_at": "2026-12-08T15:40:00+00:00",
  "date": "2026-12-08",
  "engine": "rule-based",
  "brief": [],
@@ -30,6 +30,37 @@
    "level": "beginner",
    "concepts": [
     "AI Agent"
+   ]
+  },
+  {
+   "id": "1df6603832",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Local LLM Development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "summary": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+   "comments": 128,
+   "published": "2026-12-08T11:43:29+00:00",
+   "points": 81,
+   "also": [],
+   "level": "intermediate",
+   "concepts": [
+    "Large Language Model"
+   ]
+  },
+  {
+   "id": "c2bbf368ec",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "published": "2026-12-08T15:01:22+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI and Copyright"
    ]
   },
   {
@@ -83,7 +114,7 @@
    "summary": "Jeveration lets a frozen vision-language model return a whole 512 px image as one decision in a single forward pass, in 78 ms on one H200.",
    "comments": 17,
    "published": "2026-12-08T07:54:20+00:00",
-   "points": 108,
+   "points": 122,
    "also": [],
    "level": "intermediate",
    "concepts": [
@@ -113,20 +144,6 @@
    "also": [],
    "level": "beginner",
    "concepts": []
-  },
-  {
-   "id": "efa09eb4f9",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "published": "2026-12-07T21:23:35+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "Large Language Model"
-   ]
   },
   {
    "id": "3f1b15fb07",
@@ -165,22 +182,7 @@
    "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation.",
    "comments": 20,
    "published": "2026-12-08T02:03:23+00:00",
-   "points": 148,
-   "also": [],
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "d4327896f5",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "discussion": "https://news.ycombinator.com/item?id=50796504",
-   "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 383,
-   "published": "2026-12-07T15:39:06+00:00",
-   "points": 429,
+   "points": 152,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -296,21 +298,6 @@
    "concepts": []
   },
   {
-   "id": "44c0526242",
-   "section": "blogs",
-   "source": "BAIR",
-   "title": "Fantastic ML Discoveries and Where to Find Them",
-   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
-   "published": "2026-12-05T09:00:00+00:00",
-   "minutes": 12,
-   "level": "proficient",
-   "concepts": [
-    "Machine Learning",
-    "Large Language Model"
-   ]
-  },
-  {
    "id": "e24bba949e",
    "section": "blogs",
    "source": "BAIR",
@@ -323,6 +310,21 @@
    "concepts": [
     "Machine Learning",
     "Benchmark"
+   ]
+  },
+  {
+   "id": "44c0526242",
+   "section": "blogs",
+   "source": "BAIR",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
+   "published": "2026-12-05T09:00:00+00:00",
+   "minutes": 12,
+   "level": "proficient",
+   "concepts": [
+    "Machine Learning",
+    "Large Language Model"
    ]
   },
   {
@@ -406,7 +408,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11222",
    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 97,
+   "upvotes": 98,
    "level": "proficient",
    "concepts": []
   },
@@ -419,7 +421,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11533",
    "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 48,
+   "upvotes": 55,
    "level": "proficient",
    "concepts": [
     "Transformer",
@@ -493,7 +495,7 @@
    "pdf": "https://arxiv.org/pdf/2612.10884",
    "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 13,
+   "upvotes": 14,
    "level": "proficient",
    "concepts": [
     "AI Agent",
@@ -515,6 +517,21 @@
    "concepts": []
   },
   {
+   "id": "b7b25d6dbe",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+   "url": "https://huggingface.co/papers/2612.10424",
+   "pdf": "https://arxiv.org/pdf/2612.10424",
+   "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant…",
+   "published": "2026-12-06T19:00:00.000Z",
+   "upvotes": 13,
+   "level": "proficient",
+   "concepts": [
+    "Tool Use"
+   ]
+  },
+  {
    "id": "e3bb89076d",
    "section": "papers",
    "source": "Hugging Face Papers",
@@ -528,21 +545,6 @@
    "concepts": [
     "Large Language Model",
     "Mechanistic Interpretability"
-   ]
-  },
-  {
-   "id": "b7b25d6dbe",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
-   "url": "https://huggingface.co/papers/2612.10424",
-   "pdf": "https://arxiv.org/pdf/2612.10424",
-   "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant…",
-   "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 12,
-   "level": "proficient",
-   "concepts": [
-    "Tool Use"
    ]
   }
  ],
