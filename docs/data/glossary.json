@@ -4,7 +4,7 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 15,
+  "count": 16,
   "recent": [
    {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -109,15 +109,25 @@
   "category": "Policy",
   "definition": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
   "first_seen": "2026-12-02",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "url": "https://huggingface.co/papers/2612.11007",
+    "date": "2026-12-08"
+   },
    {
     "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
     "url": "https://huggingface.co/papers/2611.41901",
     "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-08"
  },
  "data center": {
   "term": "Data Center",
@@ -409,8 +419,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 2,
+  "count": 3,
   "recent": [
+   {
+    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+    "url": "https://latent.space/p/multiply",
+    "date": "2026-12-08"
+   },
    {
     "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
     "url": "https://huggingface.co/papers/2612.11007",
@@ -439,7 +459,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 6,
+  "count": 7,
   "recent": [
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -464,7 +484,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "recent": [
    {
     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
@@ -499,8 +519,18 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "url": "https://huggingface.co/papers/2612.11222",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+    "url": "https://huggingface.co/papers/2612.11071",
+    "date": "2026-12-08"
+   },
    {
     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
     "url": "https://huggingface.co/papers/2612.06310",
@@ -520,18 +550,8 @@
     "title": "Native Autoregressive Few-step Video Diffusion Model",
     "url": "https://huggingface.co/papers/2612.04334",
     "date": "2026-12-04"
-   },
-   {
-    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-    "url": "https://huggingface.co/papers/2612.04228",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-    "url": "https://huggingface.co/papers/2612.02428",
-    "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-08"
  }
 }

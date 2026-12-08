@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:58:57+00:00",
+ "generated_at": "2026-12-08T12:09:57+00:00",
  "date": "2026-12-08",
  "engine": "rule-based",
  "brief": [],
@@ -12,7 +12,11 @@
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's…",
    "published": "2026-12-08T11:00:00+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Agent"
+   ]
   },
   {
    "id": "f5057674b7",
@@ -22,7 +26,35 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
    "published": "2026-12-08T11:35:34+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI and Copyright"
+   ]
+  },
+  {
+   "id": "a98f047f19",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "AI systems raise more money and collect more signatures than seasoned pros",
+   "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+   "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants.",
+   "published": "2026-12-08T12:07:50+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "b6266ce931",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+   "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+   "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance.",
+   "published": "2026-12-08T12:00:06+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "5fc49da2a0",
@@ -32,7 +64,9 @@
    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
    "summary": "appeared first on The Decoder .",
    "published": "2026-12-08T08:52:05+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "efa09eb4f9",
@@ -42,17 +76,11 @@
    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
    "published": "2026-12-07T21:23:35+00:00",
-   "also": []
-  },
-  {
-   "id": "6295300764",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-   "summary": "appeared first on The Decoder .",
-   "published": "2026-12-07T18:34:50+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "Large Language Model"
+   ]
   },
   {
    "id": "3f1b15fb07",
@@ -62,7 +90,11 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
    "published": "2026-12-07T18:26:12+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Agent"
+   ]
   },
   {
    "id": "36b582f52c",
@@ -75,7 +107,9 @@
    "comments": 16,
    "published": "2026-12-08T02:03:23+00:00",
    "points": 131,
-   "also": []
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "d4327896f5",
@@ -88,17 +122,9 @@
    "comments": 349,
    "published": "2026-12-07T15:39:06+00:00",
    "points": 384,
-   "also": []
-  },
-  {
-   "id": "0716557ec8",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-   "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-   "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright.",
-   "published": "2026-12-07T16:09:36+00:00",
-   "also": []
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "dde32f4c69",
@@ -108,7 +134,9 @@
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
    "published": "2026-12-07T15:47:33+00:00",
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "a835fb6cc8",
@@ -121,7 +149,9 @@
    "comments": 37,
    "published": "2026-12-07T08:28:33+00:00",
    "points": 109,
-   "also": []
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "779e4d3c7e",
@@ -132,7 +162,9 @@
    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
    "published": "2026-12-07T11:21:08+00:00",
    "minutes": 10,
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "f5e8afd938",
@@ -143,7 +175,9 @@
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
    "published": "2026-12-07T18:28:21+00:00",
    "minutes": 3,
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "1a18577788",
@@ -154,7 +188,9 @@
    "summary": "Admission highlights how Steam’s AI disclosure rules can be insufficient.",
    "published": "2026-12-07T17:52:54+00:00",
    "minutes": 1,
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "8a585589d4",
@@ -165,10 +201,29 @@
    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
    "published": "2026-12-07T16:00:39+00:00",
    "minutes": 1,
-   "also": []
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Regulation"
+   ]
   }
  ],
  "blogs": [
+  {
+   "id": "5a3da60e49",
+   "section": "blogs",
+   "source": "Import AI",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "summary": "New benchmark tests voice cloning in 110 languages: …Phisher’s paradise… How well can AI systems clone voices?",
+   "published": "2026-12-07T14:02:45+00:00",
+   "minutes": 2,
+   "level": "intermediate",
+   "concepts": [
+    "Large Language Model",
+    "Benchmark"
+   ]
+  },
   {
    "id": "dbb2285f26",
    "section": "blogs",
@@ -176,7 +231,9 @@
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "url": "https://huggingface.co/blog/qwen4",
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "published": "2026-12-04T00:00:00+00:00"
+   "published": "2026-12-04T00:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "819f28e69b",
@@ -185,7 +242,9 @@
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "published": "2026-12-05T09:00:00+00:00"
+   "published": "2026-12-05T09:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "9d51c1bcf2",
@@ -194,7 +253,12 @@
    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
    "summary": "Introducing MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and…",
-   "published": "2026-12-03T17:11:00+00:00"
+   "published": "2026-12-03T17:11:00+00:00",
+   "level": "proficient",
+   "concepts": [
+    "Open-weight Model",
+    "Tool Use"
+   ]
   },
   {
    "id": "cf4c73d793",
@@ -203,7 +267,9 @@
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "url": "https://openai.com/business/customer-stories/intuit",
    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "published": "2026-12-03T14:00:00+00:00"
+   "published": "2026-12-03T14:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "ebacc5aff5",
@@ -213,7 +279,9 @@
    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license.",
    "published": "2026-12-07T21:46:56+00:00",
-   "minutes": 1
+   "minutes": 1,
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "e093bb0035",
@@ -222,7 +290,9 @@
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "summary": "We share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform.",
-   "published": "2026-11-30T22:15:02+00:00"
+   "published": "2026-11-30T22:15:02+00:00",
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "a472c2a4d6",
@@ -232,7 +302,21 @@
    "url": "https://www.interconnects.ai/p/rsis-human-factors",
    "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
    "published": "2026-12-07T22:01:39+00:00",
-   "minutes": 6
+   "minutes": 6,
+   "level": "proficient",
+   "concepts": []
+  },
+  {
+   "id": "5cc76b6f65",
+   "section": "blogs",
+   "source": "Import AI",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "summary": "WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics: …Once AI systems are generally good at robots, the singularity will really get going… Researchers with the National…",
+   "published": "2026-11-30T13:31:36+00:00",
+   "minutes": 4,
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "44c0526242",
@@ -242,30 +326,41 @@
    "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
    "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
    "published": "2026-12-05T09:00:00+00:00",
-   "minutes": 12
-  },
-  {
-   "id": "e24bba949e",
-   "section": "blogs",
-   "source": "BAIR",
-   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
-   "published": "2026-12-03T09:00:00+00:00",
-   "minutes": 10
-  },
-  {
-   "id": "71c7aad5f1",
-   "section": "blogs",
-   "source": "Simon Willison",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
-   "published": "2026-11-28T17:45:40+00:00",
-   "minutes": 4
+   "minutes": 12,
+   "level": "proficient",
+   "concepts": [
+    "Machine Learning",
+    "Large Language Model"
+   ]
   }
  ],
  "podcasts": [
+  {
+   "id": "de23576704",
+   "section": "podcasts",
+   "source": "Dwarkesh Podcast",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "summary": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and…",
+   "published": "2026-12-02T19:23:03+00:00",
+   "minutes": 25,
+   "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "02ec769a04",
+   "section": "podcasts",
+   "source": "Latent Space",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+   "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now.",
+   "published": "2026-12-04T19:38:29+00:00",
+   "minutes": 75,
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
+   "level": "proficient",
+   "concepts": []
+  },
   {
    "id": "3a43099464",
    "section": "podcasts",
@@ -275,7 +370,22 @@
    "summary": "In this episode, Richard Ho, VP of Hardware at OpenAI, joins us to discuss Jalapeño, the company’s first inference chip, and its bet that flexibility and better utilization can lower inference costs.",
    "published": "2026-12-01T21:06:00+00:00",
    "minutes": 62,
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3"
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3",
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "4292ab1b15",
+   "section": "podcasts",
+   "source": "Latent Space",
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "url": "https://latent.space/p/multiply",
+   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient.",
+   "published": "2026-12-07T22:44:03+00:00",
+   "minutes": 91,
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
+   "level": "proficient",
+   "concepts": []
   },
   {
    "id": "080e965a87",
@@ -286,7 +396,11 @@
    "summary": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the…",
    "published": "2026-12-03T10:00:00+00:00",
    "minutes": 55,
-   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3"
+   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3",
+   "level": "proficient",
+   "concepts": [
+    "Quantization"
+   ]
   },
   {
    "id": "cfc5d84749",
@@ -297,7 +411,9 @@
    "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could…",
    "published": "2026-12-01T22:43:29+00:00",
    "minutes": 228,
-   "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3"
+   "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
+   "level": "beginner",
+   "concepts": []
   },
   {
    "id": "4802e16531",
@@ -308,7 +424,9 @@
    "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
    "published": "2026-12-04T11:06:54+00:00",
    "minutes": 58,
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd"
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd",
+   "level": "beginner",
+   "concepts": []
   }
  ],
  "papers": [
@@ -321,7 +439,9 @@
    "pdf": "https://arxiv.org/pdf/2612.11222",
    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 91
+   "upvotes": 91,
+   "level": "proficient",
+   "concepts": []
   },
   {
    "id": "65bdf34714",
@@ -332,7 +452,11 @@
    "pdf": "https://arxiv.org/pdf/2612.11007",
    "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 30
+   "upvotes": 30,
+   "level": "proficient",
+   "concepts": [
+    "Training Data"
+   ]
   },
   {
    "id": "9e32ff95a6",
@@ -343,7 +467,9 @@
    "pdf": "https://arxiv.org/pdf/2612.02290",
    "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 27
+   "upvotes": 27,
+   "level": "proficient",
+   "concepts": []
   },
   {
    "id": "193b0984a9",
@@ -354,18 +480,11 @@
    "pdf": "https://arxiv.org/pdf/2612.10531",
    "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 21
-  },
-  {
-   "id": "1a5d355e23",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Nanolize Code with Agents",
-   "url": "https://huggingface.co/papers/2612.10354",
-   "pdf": "https://arxiv.org/pdf/2612.10354",
-   "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
-   "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 14
+   "upvotes": 21,
+   "level": "proficient",
+   "concepts": [
+    "Prompt"
+   ]
   },
   {
    "id": "dcfcaabde7",
@@ -376,7 +495,27 @@
    "pdf": "https://arxiv.org/pdf/2612.11533",
    "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 13
+   "upvotes": 14,
+   "level": "proficient",
+   "concepts": [
+    "Transformer",
+    "Speculative Decoding"
+   ]
+  },
+  {
+   "id": "1a5d355e23",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Nanolize Code with Agents",
+   "url": "https://huggingface.co/papers/2612.10354",
+   "pdf": "https://arxiv.org/pdf/2612.10354",
+   "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
+   "published": "2026-12-06T19:00:00.000Z",
+   "upvotes": 14,
+   "level": "proficient",
+   "concepts": [
+    "AI Agent"
+   ]
   },
   {
    "id": "c7aeeb9ef6",
@@ -387,7 +526,9 @@
    "pdf": "https://arxiv.org/pdf/2612.11709",
    "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 12
+   "upvotes": 12,
+   "level": "proficient",
+   "concepts": []
   },
   {
    "id": "e3bb89076d",
@@ -398,7 +539,12 @@
    "pdf": "https://arxiv.org/pdf/2612.09775",
    "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities.",
    "published": "2026-12-05T19:00:00.000Z",
-   "upvotes": 10
+   "upvotes": 10,
+   "level": "proficient",
+   "concepts": [
+    "Large Language Model",
+    "Mechanistic Interpretability"
+   ]
   },
   {
    "id": "b7b25d6dbe",
@@ -409,7 +555,11 @@
    "pdf": "https://arxiv.org/pdf/2612.10424",
    "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 10
+   "upvotes": 10,
+   "level": "proficient",
+   "concepts": [
+    "Tool Use"
+   ]
   },
   {
    "id": "c7495a0e3d",
@@ -420,7 +570,14 @@
    "pdf": "https://arxiv.org/pdf/2612.11071",
    "summary": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 7
+   "upvotes": 7,
+   "level": "proficient",
+   "concepts": [
+    "Large Language Model",
+    "Multimodal AI",
+    "Transformer",
+    "Agentic Workflow"
+   ]
   }
  ],
  "terms": [
@@ -440,7 +597,8 @@
    "category": "Applications",
    "explainer": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
    "item_ids": [
-    "e24bba949e",
+    "5cc76b6f65",
+    "4292ab1b15",
     "65bdf34714",
     "9e32ff95a6"
    ]
@@ -464,21 +622,21 @@
    ]
   },
   {
-   "term": "Open-Weight Model",
+   "term": "Video Generation",
    "category": "Models",
-   "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "explainer": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
    "item_ids": [
-    "6295300764",
-    "9d51c1bcf2"
+    "9ccc705138",
+    "c7495a0e3d"
    ]
   },
   {
-   "term": "Benchmark",
-   "category": "Research",
-   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "term": "Copyright and Training Data",
+   "category": "Policy",
+   "explainer": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
    "item_ids": [
-    "6295300764",
-    "e24bba949e"
+    "f5057674b7",
+    "65bdf34714"
    ]
   }
  ],
@@ -499,99 +657,99 @@
   },
   {
    "type": "mcq",
-   "question": "What does “Open-Weight Model” mean?",
+   "question": "What does “Multimodal” mean?",
    "options": [
     "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
     "A neural network, usually a transformer, trained on huge amounts of text to predict the next token.",
     "Laws and policies governing how AI is developed and used.",
-    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally."
+    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system."
    ],
    "answer": 3,
-   "explanation": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_id": "6295300764",
-   "term": "Open-Weight Model"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning.”",
-   "options": [
-    "Scaling Laws",
-    "Overfitting",
-    "Benchmark",
-    "AGI"
-   ],
-   "answer": 2,
-   "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_id": "6295300764",
-   "term": "Benchmark"
-  },
-  {
-   "type": "mcq",
-   "question": "In AI, what does “ASR” stand for?",
-   "options": [
-    "Speech Recognition",
-    "Reasoning Model",
-    "Distillation",
-    "Multimodal"
-   ],
-   "answer": 0,
-   "explanation": "ASR = Speech Recognition. Automatic Speech Recognition: models that convert spoken audio into text.",
-   "item_id": "6295300764",
-   "term": "Speech Recognition"
-  },
-  {
-   "type": "mcq",
-   "question": "Which AI concept comes up in today's story “LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction”?",
-   "options": [
-    "Reasoning Model",
-    "Multimodal",
-    "Semantic Search",
-    "Open-Weight Model"
-   ],
-   "answer": 1,
-   "explanation": "Multimodal: A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
    "item_id": "c7495a0e3d",
    "term": "Multimodal"
   },
   {
-   "type": "tf",
-   "question": "True or false? Diffusion Model: “Automatic this: models that convert spoken audio into text.”",
+   "type": "mcq",
+   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
    "options": [
-    "True",
-    "False"
+    "Context Window",
+    "Diffusion Model",
+    "Open-Weight Model",
+    "Attention"
    ],
    "answer": 1,
-   "explanation": "That describes Speech Recognition, not Diffusion Model. Diffusion Model: A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
    "item_id": "c7495a0e3d",
    "term": "Diffusion Model"
   },
   {
    "type": "mcq",
-   "question": "What does “Zero-shot Learning” mean?",
+   "question": "Which AI concept comes up in today's story “Introducing MedGemma 2: Our most capable open model for health AI developers”?",
    "options": [
-    "A model doing a task with no examples (this) or only a few examples in the prompt (this).",
-    "Prompting or training a model to write out intermediate reasoning steps before its final answer.",
-    "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
-    "A neural network, usually a transformer, trained on huge amounts of text to predict the next token."
+    "Open-Weight Model",
+    "Multimodal",
+    "Inference",
+    "Speech Recognition"
    ],
    "answer": 0,
-   "explanation": "A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
-   "item_id": "65bdf34714",
-   "term": "Zero-shot Learning"
+   "explanation": "Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "item_id": "9d51c1bcf2",
+   "term": "Open-Weight Model"
+  },
+  {
+   "type": "tf",
+   "question": "True or false? Benchmark: “A hypothetical AI that matches or exceeds human ability across most cognitive tasks.”",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "That describes AGI, not Benchmark. Benchmark: A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_id": "5a3da60e49",
+   "term": "Benchmark"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
+   "question": "What does “Speech Recognition” mean?",
    "options": [
+    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them.",
+    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
+    "Automatic this: models that convert spoken audio into text.",
+    "A large model trained on broad data that can be adapted to many downstream tasks."
+   ],
+   "answer": 2,
+   "explanation": "Automatic Speech Recognition: models that convert spoken audio into text.",
+   "item_id": "ebacc5aff5",
+   "term": "Speech Recognition"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “Large facilities filled with servers and AI accelerators.”",
+   "options": [
+    "Data Center",
     "Edge AI",
-    "Reinforcement Learning",
-    "RLHF",
-    "Pre-training"
+    "Vector Database",
+    "Large Language Model"
+   ],
+   "answer": 0,
+   "explanation": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
+   "item_id": "5cc76b6f65",
+   "term": "Data Center"
+  },
+  {
+   "type": "mcq",
+   "question": "Which AI concept comes up in today's story “ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer”?",
+   "options": [
+    "Overfitting",
+    "Zero-shot Learning",
+    "Chain of Thought",
+    "Tool Use"
    ],
    "answer": 1,
-   "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
-   "item_id": null,
-   "term": "Reinforcement Learning"
+   "explanation": "Zero-shot Learning: A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
+   "item_id": "65bdf34714",
+   "term": "Zero-shot Learning"
   }
  ],
  "sources": [
@@ -701,9 +859,8 @@
   {
    "name": "Import AI",
    "section": "blogs",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "The Gradient",
@@ -714,9 +871,8 @@
   {
    "name": "Latent Space",
    "section": "podcasts",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/1084089.rss"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Practical AI",
@@ -733,9 +889,8 @@
   {
    "name": "Dwarkesh Podcast",
    "section": "podcasts",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/69345.rss"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Lex Fridman",
