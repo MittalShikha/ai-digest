@@ -51,11 +51,11 @@
  ],
  "2026-12-08": [
   "AI Agent",
-  "Open-Weight Model",
   "Benchmark",
+  "Multimodal",
+  "Open-Weight Model",
   "Speech Recognition",
   "Zero-shot Learning",
-  "Multimodal",
   "Reinforcement Learning",
   "Diffusion Model"
  ]

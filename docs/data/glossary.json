@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 17,
+  "count": 18,
   "recent": [
+   {
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "url": "https://huggingface.co/papers/2612.10884",
+    "date": "2026-12-08"
+   },
    {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
@@ -25,16 +35,6 @@
     "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
     "url": "https://huggingface.co/papers/2612.11071",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Apple could build an App Store for AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "Humans in a Post-Human World",
-    "url": "https://share.transistor.fm/s/45701c1a",
-    "date": "2026-12-05"
    }
   ],
   "last_seen": "2026-12-08"
@@ -69,8 +69,13 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "url": "https://huggingface.co/papers/2612.10884",
+    "date": "2026-12-08"
+   },
    {
     "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
     "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
@@ -95,11 +100,6 @@
     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
     "url": "https://huggingface.co/papers/2612.04362",
     "date": "2026-12-03"
-   },
-   {
-    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-    "url": "https://huggingface.co/papers/2612.01413",
-    "date": "2026-12-03"
    }
   ],
   "last_seen": "2026-12-08"
@@ -109,7 +109,7 @@
   "category": "Policy",
   "definition": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
   "first_seen": "2026-12-02",
-  "count": 3,
+  "count": 4,
   "recent": [
    {
     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -419,7 +419,7 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 4,
+  "count": 5,
   "recent": [
    {
     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
@@ -459,7 +459,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 8,
+  "count": 9,
   "recent": [
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -484,7 +484,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 7,
+  "count": 8,
   "recent": [
    {
     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",

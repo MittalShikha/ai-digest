@@ -1,9 +1,23 @@
 {
- "generated_at": "2026-12-08T13:01:47+00:00",
+ "generated_at": "2026-12-08T13:28:57+00:00",
  "date": "2026-12-08",
  "engine": "rule-based",
  "brief": [],
  "news": [
+  {
+   "id": "c06e0feab8",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+   "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+   "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers.",
+   "published": "2026-12-08T13:11:17+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Agent"
+   ]
+  },
   {
    "id": "0d0d957bf3",
    "section": "news",
@@ -22,7 +36,7 @@
    "id": "f5057674b7",
    "section": "news",
    "source": "The Verge",
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
    "published": "2026-12-08T11:35:34+00:00",
@@ -45,6 +59,23 @@
    "concepts": []
   },
   {
+   "id": "efa3365731",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "discussion": "https://news.ycombinator.com/item?id=50805459",
+   "summary": "Jeveration lets a frozen vision-language model return a whole 512 px image as one decision in a single forward pass, in 78 ms on one H200.",
+   "comments": 14,
+   "published": "2026-12-08T07:54:20+00:00",
+   "points": 86,
+   "also": [],
+   "level": "intermediate",
+   "concepts": [
+    "Multimodal AI"
+   ]
+  },
+  {
    "id": "a98f047f19",
    "section": "news",
    "source": "The Decoder",
@@ -52,18 +83,6 @@
    "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
    "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants.",
    "published": "2026-12-08T12:07:50+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "b6266ce931",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
-   "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
-   "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance.",
-   "published": "2026-12-08T12:00:06+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
@@ -104,9 +123,9 @@
    "url": "https://zhoujingyu.com/nedo/",
    "discussion": "https://news.ycombinator.com/item?id=50803387",
    "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation.",
-   "comments": 18,
+   "comments": 19,
    "published": "2026-12-08T02:03:23+00:00",
-   "points": 134,
+   "points": 138,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -119,9 +138,9 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
    "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 360,
+   "comments": 365,
    "published": "2026-12-07T15:39:06+00:00",
-   "points": 394,
+   "points": 405,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -136,21 +155,6 @@
    "published": "2026-12-07T15:47:33+00:00",
    "also": [],
    "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "a835fb6cc8",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-   "discussion": "https://news.ycombinator.com/item?id=50792703",
-   "summary": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
-   "comments": 38,
-   "published": "2026-12-07T08:28:33+00:00",
-   "points": 109,
-   "also": [],
-   "level": "intermediate",
    "concepts": []
   },
   {
@@ -402,7 +406,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11222",
    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 92,
+   "upvotes": 94,
    "level": "proficient",
    "concepts": []
   },
@@ -430,7 +434,7 @@
    "pdf": "https://arxiv.org/pdf/2612.02290",
    "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 27,
+   "upvotes": 28,
    "level": "proficient",
    "concepts": []
   },
@@ -443,7 +447,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11533",
    "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 22,
+   "upvotes": 28,
    "level": "proficient",
    "concepts": [
     "Transformer",
@@ -474,10 +478,26 @@
    "pdf": "https://arxiv.org/pdf/2612.10354",
    "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 14,
+   "upvotes": 15,
    "level": "proficient",
    "concepts": [
     "AI Agent"
+   ]
+  },
+  {
+   "id": "e3bb89076d",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "url": "https://huggingface.co/papers/2612.09775",
+   "pdf": "https://arxiv.org/pdf/2612.09775",
+   "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities.",
+   "published": "2026-12-05T19:00:00.000Z",
+   "upvotes": 12,
+   "level": "proficient",
+   "concepts": [
+    "Large Language Model",
+    "Mechanistic Interpretability"
    ]
   },
   {
@@ -494,22 +514,6 @@
    "concepts": []
   },
   {
-   "id": "e3bb89076d",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-   "url": "https://huggingface.co/papers/2612.09775",
-   "pdf": "https://arxiv.org/pdf/2612.09775",
-   "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities.",
-   "published": "2026-12-05T19:00:00.000Z",
-   "upvotes": 11,
-   "level": "proficient",
-   "concepts": [
-    "Large Language Model",
-    "Mechanistic Interpretability"
-   ]
-  },
-  {
    "id": "b7b25d6dbe",
    "section": "papers",
    "source": "Hugging Face Papers",
@@ -518,24 +522,28 @@
    "pdf": "https://arxiv.org/pdf/2612.10424",
    "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 11,
+   "upvotes": 12,
    "level": "proficient",
    "concepts": [
     "Tool Use"
    ]
   },
   {
-   "id": "ad98431ea3",
+   "id": "0c68acc743",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
-   "url": "https://huggingface.co/papers/2612.11034",
-   "pdf": "https://arxiv.org/pdf/2612.11034",
-   "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical…",
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "url": "https://huggingface.co/papers/2612.10884",
+   "pdf": "https://arxiv.org/pdf/2612.10884",
+   "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 8,
+   "upvotes": 10,
    "level": "proficient",
-   "concepts": []
+   "concepts": [
+    "AI Agent",
+    "Agentic Workflow",
+    "Benchmark"
+   ]
   }
  ],
  "terms": [
@@ -544,9 +552,11 @@
    "category": "Applications",
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
+    "c06e0feab8",
     "0d0d957bf3",
     "3f1b15fb07",
-    "1a5d355e23"
+    "1a5d355e23",
+    "0c68acc743"
    ]
   },
   {
@@ -569,6 +579,15 @@
    ]
   },
   {
+   "term": "Benchmark",
+   "category": "Research",
+   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_ids": [
+    "e24bba949e",
+    "0c68acc743"
+   ]
+  },
+  {
    "term": "Copyright and Training Data",
    "category": "Policy",
    "explainer": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
@@ -584,20 +603,12 @@
    "item_ids": [
     "dcfcaabde7"
    ]
-  },
-  {
-   "term": "Open-Weight Model",
-   "category": "Models",
-   "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_ids": [
-    "9d51c1bcf2"
-   ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Inco AI wants to speed up AI inference using, you guessed it, AI agents”?",
+   "question": "Which AI concept comes up in today's story “Anthropic tells companies to check whether simple code will do before building an AI agent”?",
    "options": [
     "Attention",
     "AI Coding Assistant",
@@ -606,101 +617,101 @@
    ],
    "answer": 2,
    "explanation": "AI Agent: A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
-   "item_id": "0d0d957bf3",
+   "item_id": "c06e0feab8",
    "term": "AI Agent"
   },
   {
    "type": "mcq",
-   "question": "What does “Open-Weight Model” mean?",
+   "question": "What does “Benchmark” mean?",
    "options": [
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "A neural network, usually a transformer, trained on huge amounts of text to predict the next token.",
-    "Laws and policies governing how AI is developed and used.",
-    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally."
+    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
+    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks.",
+    "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
+    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning."
    ],
    "answer": 3,
-   "explanation": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_id": "9d51c1bcf2",
-   "term": "Open-Weight Model"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning.”",
-   "options": [
-    "Scaling Laws",
-    "Overfitting",
-    "Benchmark",
-    "AGI"
-   ],
-   "answer": 2,
    "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
    "item_id": "e24bba949e",
    "term": "Benchmark"
   },
   {
    "type": "mcq",
-   "question": "In AI, what does “ASR” stand for?",
+   "question": "Which concept is this? “A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.”",
    "options": [
-    "Speech Recognition",
-    "Reasoning Model",
-    "Distillation",
-    "Multimodal"
+    "Context Window",
+    "Multimodal",
+    "Open-Weight Model",
+    "Attention"
+   ],
+   "answer": 1,
+   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "item_id": "efa3365731",
+   "term": "Multimodal"
+  },
+  {
+   "type": "mcq",
+   "question": "Which AI concept comes up in today's story “Introducing MedGemma 2: Our most capable open model for health AI developers”?",
+   "options": [
+    "Open-Weight Model",
+    "Multimodal",
+    "Inference",
+    "Speech Recognition"
    ],
    "answer": 0,
-   "explanation": "ASR = Speech Recognition. Automatic Speech Recognition: models that convert spoken audio into text.",
+   "explanation": "Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "item_id": "9d51c1bcf2",
+   "term": "Open-Weight Model"
+  },
+  {
+   "type": "tf",
+   "question": "True or false? Speech Recognition: “A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.”",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "explanation": "That describes Reasoning Model, not Speech Recognition. Speech Recognition: Automatic Speech Recognition: models that convert spoken audio into text.",
    "item_id": "ebacc5aff5",
    "term": "Speech Recognition"
   },
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer”?",
+   "question": "What does “Zero-shot Learning” mean?",
    "options": [
-    "Zero-shot Learning",
-    "Retrieval-Augmented Generation",
-    "Prompt Engineering",
-    "Text-to-Speech"
+    "A mechanism that lets a model focus on the most relevant parts of its input when producing each output.",
+    "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+    "A model doing a task with no examples (this) or only a few examples in the prompt (this).",
+    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt."
    ],
-   "answer": 0,
-   "explanation": "Zero-shot Learning: A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
+   "answer": 2,
+   "explanation": "A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
    "item_id": "65bdf34714",
    "term": "Zero-shot Learning"
   },
   {
-   "type": "tf",
-   "question": "True or false? Multimodal: “A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.”",
+   "type": "mcq",
+   "question": "Which concept is this? “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
    "options": [
-    "True",
-    "False"
+    "Reinforcement Learning",
+    "Pre-training",
+    "Fine-tuning",
+    "Large Language Model"
    ],
    "answer": 0,
-   "explanation": "That's the right definition. Multimodal: A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-   "item_id": null,
-   "term": "Multimodal"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Reinforcement Learning” mean?",
-   "options": [
-    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt.",
-    "A learning paradigm where an agent takes actions in an environment and learns from rewards.",
-    "Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.",
-    "An alignment method that trains a model directly on pairs of preferred and rejected responses."
-   ],
-   "answer": 1,
    "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
    "item_id": null,
    "term": "Reinforcement Learning"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
+   "question": "What does “Diffusion Model” mean?",
    "options": [
-    "Video Generation",
-    "Computer Use",
-    "Multimodal",
-    "Diffusion Model"
+    "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
+    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.",
+    "Generative models that create video from text or images.",
+    "A neural network, usually a transformer, trained on huge amounts of text to predict the next token."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
    "item_id": null,
    "term": "Diffusion Model"
@@ -748,7 +759,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "OpenAI",
