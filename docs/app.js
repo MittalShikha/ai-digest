@@ -46,6 +46,7 @@
     tabs.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
     document.querySelectorAll(".tab").forEach((s) => (s.hidden = s.id !== `tab-${name}`));
     if (name === "learn") renderLearn();
+    $("#lr-bar").hidden = name !== "learn";
     if (push) history.replaceState(null, "", `#${name}`);
     window.scrollTo({ top: 0 });
   }
@@ -70,8 +71,8 @@
   }
   function renderHeader() {
     $("#streak b").textContent = streak();
-    // a dot on My Learning while today's cards or quiz are still to do
-    const todo = today && (!state.quiz[today.date]?.finished || Object.values(state.learned).filter((d) => d === localDate()).length < 3);
+    // a dot on My Learning while today's quiz is still to do
+    const todo = today && !state.quiz[today.date]?.finished;
     $("#quiz-pill").classList.toggle("dot", !!todo);
   }
 
@@ -202,11 +203,9 @@
   let curriculum = null;
   const conceptItems = {};  // concept -> today's items that mention it
   const LEVEL_IDS = ["beginner", "intermediate", "proficient"];
-  const DAILY_GOAL = 3;     // concept cards per day
   const levelOf = (id) => curriculum.levels.find((l) => l.id === id) || curriculum.levels[0];
   const conceptsOf = (lvl) => lvl.modules.flatMap((m) => m.concepts);
   const moduleOf = (lvl, c) => lvl.modules.findIndex((m) => m.concepts.includes(c));
-  const learnedToday = () => Object.values(state.learned).filter((d) => d === localDate()).length;
   let later = [];       // concepts swiped left during this visit go to the back of the deck
   let undoTerm = null;  // last concept swiped right, so it can be undone
   let quizPos = null;   // index of the quiz question on screen
@@ -234,21 +233,26 @@
   function renderLearn() {
     const el = $("#tab-learn");
     if (!curriculum || !today) { el.innerHTML = `<div class="empty">Loading your learning path…</div>`; return; }
-    el.innerHTML = `<div id="lr-top"></div>
-      <section class="lr-sec" id="cards"></section>
+    el.innerHTML = `<section class="lr-sec" id="cards"></section>
       <section class="lr-sec" id="quiz"></section>
       <div id="lr-more"></div>`;
-    renderTop(); renderDeck(); renderQuizBox(); renderMore();
+    renderDeck(); renderQuizBox(); renderMore(); renderBar();
   }
 
-  // ---- top: level switcher, path progress, today's two goals
-  function renderTop() {
+  // ---- thin sticky bar under the tabs: one segment per section
+  function renderBar() {
+    const bar = $("#lr-bar"); if (!bar || !curriculum || !today) return;
+    const lvl = levelOf(state.level), all = conceptsOf(lvl), done = all.filter((c) => state.learned[c.term]).length;
+    const qs = state.quiz[today.date], n = today.quiz.length;
+    const answered = qs ? today.quiz.filter((_, k) => answeredQ(qs, k)).length : 0;
+    const seg = (id, label, v, total, ok) => `<button class="seg${ok ? " ok" : ""}" data-jump="${id}" aria-label="${label}: ${v} of ${total}">
+      <span class="sl">${label} <b>${v}/${total}</b></span><span class="sbar"><i style="width:${Math.round((100 * v) / total)}%"></i></span></button>`;
+    bar.innerHTML = seg("cards", "Cards", done, all.length, done === all.length) + seg("quiz", "Quiz", answered, n, !!qs?.finished && answered === n);
+  }
+
+  function levelMenu() {
     const lvl = levelOf(state.level), idx = LEVEL_IDS.indexOf(lvl.id);
-    const all = conceptsOf(lvl), done = all.filter((c) => state.learned[c.term]).length;
-    const lt = learnedToday(), qs = state.quiz[today.date];
-    const answered = qs ? qs.answers.filter((a) => a !== undefined && a !== null).length : 0;
-    const n = today.quiz.length;
-    const levelMenu = `<details class="lvlmenu">
+    return `<details class="lvlmenu">
       <summary aria-label="Change level"><span class="lvlnum">${idx + 1}</span>${esc(lvl.name)}<span class="chev" aria-hidden="true"></span></summary>
       <div class="lvlpanel" role="menu">
         <p class="lvlhint">Pick the level that fits you. Progress in every level is kept.</p>
@@ -260,22 +264,6 @@
             <span class="lvlprog">${d}/${cs.length}</span></button>`;
         }).join("")}
       </div></details>`;
-    const dots = Array.from({ length: DAILY_GOAL }, (_, i) => `<i class="${i < lt ? "on" : ""}"></i>`).join("");
-    const qdots = today.quiz.map((_, k) => `<i class="${qs && qs.answers[k] !== undefined && qs.answers[k] !== null ? "on" : ""}"></i>`).join("");
-    const cardsDone = lt >= DAILY_GOAL, quizDone = !!qs?.finished;
-    $("#lr-top").innerHTML = `<div class="lr-head">${levelMenu}
-        <div class="prog" title="${done} of ${all.length} ${esc(lvl.name)} concepts learned"><div class="pbar"><span style="width:${Math.round((100 * done) / all.length)}%"></span></div>
-          <span class="count">${done}/${all.length}</span></div></div>
-      <div class="goals">
-        <button class="goal${cardsDone ? " done" : ""}" data-jump="cards">
-          <span class="gi" aria-hidden="true">${cardsDone ? "✓" : "📚"}</span>
-          <span class="gt"><b>Cards</b><span class="dots">${dots}</span></span>
-          <span class="gv">${Math.min(lt, DAILY_GOAL)}/${DAILY_GOAL}</span></button>
-        <button class="goal${quizDone ? " done" : ""}" data-jump="quiz">
-          <span class="gi" aria-hidden="true">${quizDone ? "✓" : "🧩"}</span>
-          <span class="gt"><b>Quiz</b><span class="dots">${qdots}</span></span>
-          <span class="gv">${quizDone ? `${qs.score}/${qs.total}` : `${answered}/${n}`}</span></button>
-      </div>`;
   }
 
   // ---- swipeable concept cards
@@ -286,10 +274,11 @@
   }
   function cardHtml(c, lvl, k, hint) {
     const m = moduleOf(lvl, c), refs = conceptItems[c.term] || [];
-    return `<article class="scard${hint ? " hint" : ""}" data-card="${esc(c.term)}" style="--k:${k}"${k ? ' aria-hidden="true"' : ""}>
+    return `<article class="scard${hint ? " hint" : ""}" data-deck="cards" data-card="${esc(c.term)}" style="--k:${k}"${k ? ' aria-hidden="true"' : ""}>
       <span class="stamp yes" aria-hidden="true">GOT IT</span><span class="stamp no" aria-hidden="true">LATER</span>
-      <div class="scard-top"><span class="mchip">Module ${m + 1} · ${esc(lvl.modules[m].title)}</span>
-        ${refs.length ? `<span class="innews">in today's news</span>` : ""}</div>
+      <div class="scard-top">${k ? `<span class="mchip">${esc(lvl.name)}</span>` : levelMenu()}
+        <span class="mchip">Module ${m + 1} · ${esc(lvl.modules[m].title)}</span></div>
+      ${refs.length ? `<span class="innews">in today's news</span>` : ""}
       <h3>${esc(c.term)}</h3>
       <p class="ex">${esc(c.explainer)}</p>
       <div class="why"><b>Why it matters</b>${esc(c.why)}</div>
@@ -297,57 +286,60 @@
         `<a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>`).join("")}</div>` : ""}
     </article>`;
   }
+  const NEW_USER_SWIPES = 3; // show the swipe hint until someone has swiped this many times
   function renderDeck() {
     const lvl = levelOf(state.level), all = conceptsOf(lvl), deck = deckOf(lvl);
-    const pct = Math.round((100 * (all.length - deck.length)) / all.length);
     const nextLvl = curriculum.levels[LEVEL_IDS.indexOf(lvl.id) + 1];
-    const head = `<div class="group-head"><h2>Concept cards</h2><span class="count">${deck.length ? `${deck.length} left in ${esc(lvl.name)}` : ""}</span></div>`;
+    const pct = Math.round((100 * (all.length - deck.length)) / all.length);
+    const isNew = (state.swipes || 0) < NEW_USER_SWIPES;
+    const head = `<div class="group-head"><h2>Concept cards</h2>${deck.length && isNew
+      ? `<span class="swipehint" aria-hidden="true"><span class="l">← Later</span><span class="hand">👆</span><span class="r">Got it →</span></span>` : ""}</div>`;
+    const undo = undoTerm ? `<button class="undo" data-undo>↶ Undo “${esc(undoTerm)}”</button>` : "";
     if (!deck.length) {
-      $("#cards").innerHTML = `${head}<div class="deck-done"><div class="big">🏆</div><h3>${esc(lvl.name)} complete</h3>
+      $("#cards").innerHTML = `${head}<div class="deck-done"><div class="scard-top">${levelMenu()}</div><div class="big">🏆</div><h3>${esc(lvl.name)} complete</h3>
         <p class="muted">You've learned all ${all.length} concepts at this level.</p>
         ${nextLvl ? `<button class="btn" data-level="${nextLvl.id}">Start ${esc(nextLvl.name)} →</button>`
           : `<p class="muted">That's the whole path. The daily quiz keeps it fresh.</p>`}
-        ${undoTerm ? `<button class="undo" data-undo>↶ Undo</button>` : ""}</div>`;
+        <div class="under">${undo}</div></div>`;
       return;
     }
-    const hint = !state.swipes;
-    const stack = deck.slice(0, 3).map((c, k) => cardHtml(c, lvl, k, hint && k === 0)).reverse().join("");
+    const stack = deck.slice(0, 3).map((c, k) => cardHtml(c, lvl, k, isNew && k === 0)).reverse().join("");
     $("#cards").innerHTML = `${head}
       <div class="deck">${stack}</div>
-      <div class="deck-actions">
-        <button class="swbtn no" data-swipe="-1" title="Not now (←)"><span aria-hidden="true">←</span> Later</button>
-        <button class="undo" data-undo ${undoTerm ? "" : "hidden"} title="Undo">↶</button>
-        <button class="swbtn yes" data-swipe="1" title="I understand this (→)">Got it <span aria-hidden="true">→</span></button>
-      </div>
+      <div class="under">${undo}</div>
       ${pct >= 80 && nextLvl ? `<div class="nudge"><span>🎉 ${pct}% of ${esc(lvl.name)} done. Ready for more?</span>
         <button class="btn ghost" data-level="${nextLvl.id}">Try ${esc(nextLvl.name)}</button></div>` : ""}`;
   }
 
-  const topCard = () => $("#cards .scard:not([aria-hidden])");
+  // ---- swipe engine shared by the concept cards and the quiz
+  const topOf = (deck) => $(`.scard[data-deck="${deck}"]:not([aria-hidden])`);
   function setCardPos(card, dx) {
-    card.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+    card.style.transform = dx ? `translateX(${dx}px) rotate(${dx / 18}deg)` : "";
     card.style.setProperty("--yes", Math.max(0, Math.min(1, dx / 90)));
     card.style.setProperty("--no", Math.max(0, Math.min(1, -dx / 90)));
   }
+  const canSwipe = (card) => card.dataset.deck === "cards" || card.dataset.ready === "1";
   function flyOut(card, dir) {
     if (card.classList.contains("fly")) return;
-    card.classList.remove("dragging", "hint");
+    if (!canSwipe(card)) { card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake"); return; }
+    card.classList.remove("dragging", "hint", "nudge-next");
     card.classList.add("fly");
     setCardPos(card, dir * (window.innerWidth * 0.9 + 200));
-    setTimeout(() => commitSwipe(card.dataset.card, dir), 260);
+    setTimeout(() => (card.dataset.deck === "cards" ? commitSwipe(card.dataset.card, dir) : nextQuestion()), 260);
   }
   function commitSwipe(term, dir) {
     later = later.filter((t) => t !== term);
     if (dir > 0) { state.learned[term] = localDate(); markActive(); undoTerm = term; }
     else { later.push(term); undoTerm = null; }
     state.swipes = (state.swipes || 0) + 1;
-    save(); renderDeck(); renderTop(); refreshMore(); renderHeader();
+    save(); renderDeck(); renderBar(); refreshMore(); renderHeader();
   }
 
   let drag = null;
   document.addEventListener("pointerdown", (e) => {
     const card = e.target.closest(".scard:not([aria-hidden])");
-    if (!card || card.classList.contains("fly") || e.target.closest("a,button") || e.button > 0) return;
+    if (!card || card.classList.contains("fly") || e.button > 0) return;
+    if (e.target.closest("a, button:not(:disabled), summary, .lvlpanel")) return;
     drag = { card, x: e.clientX, y: e.clientY, dx: 0, id: e.pointerId, live: false };
   });
   document.addEventListener("pointermove", (e) => {
@@ -356,41 +348,59 @@
     if (!drag.live) {
       if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag = null; return; } // a scroll, not a swipe
       if (Math.abs(dx) < 6) return;
-      drag.live = true; drag.card.classList.remove("hint"); drag.card.classList.add("dragging");
+      drag.live = true; drag.card.classList.remove("hint", "nudge-next"); drag.card.classList.add("dragging");
       try { drag.card.setPointerCapture(e.pointerId); } catch (_) {}
     }
-    drag.dx = dx; setCardPos(drag.card, dx);
+    // an unanswered quiz card only budges a little
+    drag.dx = canSwipe(drag.card) ? dx : dx * 0.15;
+    setCardPos(drag.card, drag.dx);
   });
   const endDrag = () => {
     if (!drag) return;
     const { card, dx, live } = drag; drag = null;
     if (!live) return;
-    if (Math.abs(dx) > 90) flyOut(card, Math.sign(dx));
-    else { card.classList.remove("dragging"); setCardPos(card, 0); }
+    if (Math.abs(dx) > 90 && canSwipe(card)) flyOut(card, Math.sign(dx));
+    else {
+      card.classList.remove("dragging"); setCardPos(card, 0);
+      if (!canSwipe(card)) { card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake"); }
+    }
   };
   document.addEventListener("pointerup", endDrag);
   document.addEventListener("pointercancel", endDrag);
+  // Arrow keys swipe whichever stack is nearest the middle of the screen
   document.addEventListener("keydown", (e) => {
     if ($("#tab-learn").hidden || e.target.closest?.("input,textarea,select,summary")) return;
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    const c = topCard(); if (!c) return;
+    const mid = innerHeight / 2;
+    const c = [topOf("cards"), topOf("quiz")].filter(Boolean)
+      .sort((a, b) => Math.abs(a.getBoundingClientRect().top + a.offsetHeight / 2 - mid) - Math.abs(b.getBoundingClientRect().top + b.offsetHeight / 2 - mid))[0];
+    if (!c) return;
     e.preventDefault(); flyOut(c, e.key === "ArrowRight" ? 1 : -1);
   });
 
-  // ---- daily quiz, one question at a time
+  // ---- daily quiz: a stack of question cards; answer, then swipe for the next
   function quizState() {
     return state.quiz[today.date] ||= { answers: [], finished: false, score: 0, total: today.quiz.length, wrongTerms: [] };
   }
   const answeredQ = (qs, k) => qs.answers[k] !== undefined && qs.answers[k] !== null;
-  function renderQuizBox() {
+  function nextQuestion() {
+    const qs = quizState(), n = today.quiz.length;
+    let k = quizPos + 1;
+    while (k < n && answeredQ(qs, k)) k++;
+    if (k >= n) { const first = today.quiz.findIndex((_, j) => !answeredQ(qs, j)); k = first < 0 ? n : first; }
+    quizPos = k;
+    state.qswipes = (state.qswipes || 0) + 1; save();
+    renderQuizBox(); renderBar();
+    if ($("#quiz").getBoundingClientRect().top < 0) $("#quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function renderQuizBox(justAnswered = false) {
     const el = $("#quiz"), qs = quizState(), n = today.quiz.length;
     if (quizPos === null) { quizPos = today.quiz.findIndex((_, k) => !answeredQ(qs, k)); if (quizPos < 0) quizPos = n; }
-    const dots = today.quiz.map((q, k) => `<i class="${answeredQ(qs, k) ? (qs.answers[k] === q.answer ? "ok" : "no") : ""}${k === quizPos ? " cur" : ""}"></i>`).join("");
-    const head = `<div class="group-head"><h2>Daily quiz</h2><span class="qdots" aria-label="Quiz progress">${dots}</span></div>`;
+    const head = (hint) => `<div class="group-head"><h2>Daily quiz</h2>${hint || ""}</div>`;
     if (quizPos >= n) {
       const round = today.quiz.filter((q, k) => qs.answers[k] === q.answer).length;
       const missed = [...new Set(today.quiz.filter((q, k) => answeredQ(qs, k) && qs.answers[k] !== q.answer).map((q) => q.term).filter(Boolean))];
-      el.innerHTML = `${head}<div class="score"><div class="big">${round}/${n}</div>
+      el.innerHTML = `${head()}<div class="score"><div class="big">${round}/${n}</div>
         <p>${round === n ? "Perfect score! 🎉" : round / n >= .6 ? "Nice work. See you tomorrow for a new one." : "Good practice. A new quiz arrives tomorrow."}</p>
         ${qs.practice ? `<p class="muted">First try today: ${qs.score}/${qs.total} (that one counts for your stats)</p>` : ""}
         ${missed.length ? `<p class="lbl">Brush up on</p><div class="row center">${missed.map((t) => `<button class="tag" data-term="${esc(t)}">↺ ${esc(t)}</button>`).join("")}</div>` : ""}
@@ -406,13 +416,19 @@
     }).join("");
     const src = q.item_id && itemsById[q.item_id];
     const last = today.quiz.every((_, k) => k === quizPos || answeredQ(qs, k));
-    el.innerHTML = `${head}<div class="q">
-      <div class="num">${quizPos + 1} of ${n}${q.type === "tf" ? " · true or false" : ""}</div>
-      <h3>${esc(q.question)}</h3><div class="opts">${opts}</div>
-      ${done ? `<div class="explain"><b class="${a === q.answer ? "ok" : "no"}">${a === q.answer ? "Correct!" : "Not quite."}</b>
-        ${esc(q.explanation)} ${src ? `<a href="${safeUrl(src.url)}" target="_blank" rel="noopener">Source →</a>` : ""}</div>
-        <div class="qnext"><button class="btn" data-qnext>${last ? "See my score" : "Next question"} →</button></div>` : ""}
-      </div>`;
+    const left = today.quiz.filter((_, k) => k !== quizPos && !answeredQ(qs, k)).length;
+    const shells = Array.from({ length: Math.min(2, left + 1) }, (_, i) => i + 1).reverse()
+      .map((k) => `<div class="scard shell" style="--k:${k}" aria-hidden="true"></div>`).join("");
+    const isNew = (state.qswipes || 0) < NEW_USER_SWIPES;
+    const hint = done && isNew ? `<span class="swipehint one" aria-hidden="true"><span class="hand">👆</span><span class="r">Swipe for ${last ? "score" : "next"} →</span></span>` : "";
+    el.innerHTML = `${head(hint)}<div class="deck">${shells}
+      <article class="scard qcard${done && justAnswered ? " nudge-next" : ""}" data-deck="quiz" data-ready="${done ? 1 : 0}" style="--k:0">
+        <span class="stamp yes" aria-hidden="true">${last ? "SCORE" : "NEXT"}</span><span class="stamp no" aria-hidden="true">${last ? "SCORE" : "NEXT"}</span>
+        <div class="num">Question ${quizPos + 1} of ${n}${q.type === "tf" ? " · true or false" : ""}</div>
+        <h3>${esc(q.question)}</h3><div class="opts">${opts}</div>
+        ${done ? `<div class="explain"><b class="${a === q.answer ? "ok" : "no"}">${a === q.answer ? "Correct!" : "Not quite."}</b>
+          ${esc(q.explanation)} ${src ? `<a href="${safeUrl(src.url)}" target="_blank" rel="noopener">Source →</a>` : ""}</div>` : ""}
+      </article></div>`;
   }
 
   // ---- everything else, folded away until needed
@@ -520,18 +536,20 @@
     const lv = e.target.closest("[data-level]");
     if (lv) { state.level = lv.dataset.level; later = []; undoTerm = null; save(); renderLearn(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     const jump = e.target.closest("[data-jump]");
-    if (jump) { document.getElementById(jump.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
-    const sw = e.target.closest("[data-swipe]");
-    if (sw) { const c = topCard(); if (c) flyOut(c, +sw.dataset.swipe); return; }
+    if (jump) {
+      if ($("#tab-learn").hidden) showTab("learn");
+      document.getElementById(jump.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
     if (e.target.closest("[data-undo]")) {
-      if (undoTerm) { delete state.learned[undoTerm]; undoTerm = null; save(); renderDeck(); renderTop(); refreshMore(); }
+      if (undoTerm) { delete state.learned[undoTerm]; undoTerm = null; save(); renderDeck(); renderBar(); refreshMore(); }
       return;
     }
     const ln = e.target.closest("[data-learn]");
     if (ln) {
       const term = ln.dataset.learn;
       if (state.learned[term]) delete state.learned[term]; else { state.learned[term] = localDate(); markActive(); }
-      save(); refreshMore(); renderDeck(); renderTop(); renderHeader();
+      save(); refreshMore(); renderDeck(); renderBar(); renderHeader();
       const row = [...document.querySelectorAll("#lr-path [data-concept]")].find((d) => d.dataset.concept === term);
       if (row) row.open = true;
       return;
@@ -550,25 +568,14 @@
           markActive();
         }
       }
-      save(); renderQuizBox(); renderTop(); renderHeader();
+      save(); renderQuizBox(true); renderBar(); renderHeader();
       if (qs.finished && !qs.practice) refreshMore();
       return;
     }
-    if (e.target.closest("[data-qnext]")) {
-      const qs = quizState(), n = today.quiz.length;
-      let k = quizPos + 1;
-      while (k < n && answeredQ(qs, k)) k++;
-      if (k >= n) { const first = today.quiz.findIndex((_, j) => !answeredQ(qs, j)); k = first < 0 ? n : first; }
-      quizPos = k; renderQuizBox();
-      const top = $("#quiz").getBoundingClientRect().top;
-      if (top < 60) $("#quiz").scrollIntoView({ behavior: "smooth", block: "start" });
-      return;
-    }
     if (e.target.closest("[data-retake]")) {
-      const qs = quizState(); qs.practice = true; qs.answers = []; quizPos = 0; save(); renderQuizBox(); renderTop();
+      const qs = quizState(); qs.practice = true; qs.answers = []; quizPos = 0; save(); renderQuizBox(); renderBar();
     }
   });
-
   function renderGlossary(q) {
     q = q.trim().toLowerCase();
     const list = Object.values(glossary)

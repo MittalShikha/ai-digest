@@ -4,10 +4,10 @@ A personal, **free** website that collects the day's AI news, blogs, podcasts an
 
 - **Today**: about 12 top news stories (deduped and ranked; stories covered by several outlets rank higher), the latest blog posts, podcast episodes with an inline player, and Hugging Face trending papers.
 - **My Learning**: one page for learning and progress.
-  - Pick your level: Beginner, Intermediate or Proficient.
-  - Swipe through concept cards, about 17 per level, each explained for that level and linked to today's news. Swipe right (or tap **Got it**) when you understand a card, and left (**Later**) to see it again at the end.
-  - Take the daily quiz right below the cards, one question at a time: 8 questions on today's content, with instant feedback.
-  - Two goal tiles at the top track today's 3 cards and the quiz.
+  - A thin bar under the tabs shows your progress in each section: Cards (concepts learned at your level) and Quiz (today's questions answered).
+  - **Concept cards**: about 17 per level, each explained for that level and linked to today's news. Swipe right when you understand a card, and left to see it again later. The level switcher (Beginner, Intermediate or Proficient) sits on the card itself.
+  - **Daily quiz**: 8 question cards on today's content. Tap an answer to see the explanation, then swipe for the next question.
+  - New visitors see a short swipe hint until they've swiped a few times. On a keyboard, the ← and → arrow keys swipe too.
   - Folded sections hold everything else: all concepts, reading at your level, your activity (streak, 4-week calendar, quiz trend, missed topics), saved items, the glossary, and backup/source health.
 
 See [REQUIREMENTS.md](REQUIREMENTS.md) for the full spec.
