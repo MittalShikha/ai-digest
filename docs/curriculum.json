@@ -1,0 +1,639 @@
+{
+ "levels": [
+  {
+   "id": "beginner",
+   "name": "Beginner",
+   "goal": "Understand what AI is, how chatbots work, and how to use them well.",
+   "modules": [
+    {
+     "title": "AI foundations",
+     "concepts": [
+      {
+       "term": "Artificial Intelligence",
+       "aliases": [],
+       "generic": true,
+       "explainer": "Artificial intelligence is the broad goal of making computers do things that normally need human intelligence, like understanding language, recognising images or making decisions. Today almost all AI you hear about is built with machine learning: instead of being programmed rule by rule, the system learns patterns from examples.",
+       "why": "Every other concept on this path is one piece of how modern AI works."
+      },
+      {
+       "term": "Machine Learning",
+       "aliases": [
+        "ML",
+        "machine-learning"
+       ],
+       "explainer": "Machine learning is a way of building software that learns from data instead of following hand-written rules. You show it many examples, say thousands of emails labelled spam or not spam, and it works out the patterns itself so it can handle new examples it has never seen.",
+       "why": "It's the engine behind spam filters, recommendations, voice assistants and chatbots."
+      },
+      {
+       "term": "Neural Network",
+       "aliases": [
+        "neural networks",
+        "deep learning",
+        "neural net"
+       ],
+       "explainer": "A neural network is a kind of machine-learning model loosely inspired by the brain: layers of simple connected units, each passing numbers to the next. During training, the strengths of those connections are adjusted again and again until the network's outputs become accurate. 'Deep learning' just means neural networks with many layers.",
+       "why": "Nearly every headline-making AI system today is a large neural network."
+      },
+      {
+       "term": "Training vs. Inference",
+       "aliases": [
+        "training run"
+       ],
+       "explainer": "Training is when a model learns: it is shown huge amounts of data and its internal settings are tuned, which can take weeks and cost millions. Inference is when you actually use the finished model, for example when you send ChatGPT a message and it replies.",
+       "why": "News about 'training costs' and 'inference chips' is about these two very different stages."
+      },
+      {
+       "term": "Training Data",
+       "aliases": [
+        "datasets"
+       ],
+       "explainer": "Training data is the collection of examples a model learns from: text from books and websites, images, code, audio and more. A model can only be as good, accurate and fair as the data it was trained on.",
+       "why": "Many debates about AI quality, bias and copyright come back to what was in the training data."
+      }
+     ]
+    },
+    {
+     "title": "How chatbots work",
+     "concepts": [
+      {
+       "term": "Large Language Model",
+       "aliases": [
+        "LLM",
+        "LLMs",
+        "large language models",
+        "language model"
+       ],
+       "explainer": "A large language model (LLM) is a very large neural network trained on enormous amounts of text to predict what word comes next. Doing that well at huge scale turns out to give it broad abilities: answering questions, summarising, translating and writing code. ChatGPT, Claude and Gemini are built on LLMs.",
+       "why": "LLMs are the technology behind almost every AI assistant in the news."
+      },
+      {
+       "term": "Token",
+       "aliases": [
+        "tokens"
+       ],
+       "explainer": "A token is the small chunk of text a language model actually reads and writes, often a word or part of a word. 'Unbelievable' might be split into 'un', 'believ' and 'able'. Models are limited, and priced, by how many tokens they handle.",
+       "why": "Token counts explain AI pricing and why long documents sometimes don't fit."
+      },
+      {
+       "term": "Prompt",
+       "aliases": [
+        "prompts",
+        "prompting",
+        "system prompt",
+        "prompt engineering"
+       ],
+       "explainer": "A prompt is the instruction or question you give an AI model. Clear prompts get better answers: say what you want, give context and examples, and describe the format you expect. Writing good prompts is called prompt engineering.",
+       "why": "Prompting is the everyday skill that makes AI tools genuinely useful."
+      },
+      {
+       "term": "Context Window",
+       "aliases": [
+        "context length",
+        "long context",
+        "long-context"
+       ],
+       "explainer": "The context window is how much text a model can consider at once: your conversation, any documents you pasted and its own reply. Anything beyond the window is effectively forgotten. Newer models have windows big enough to hold whole books.",
+       "why": "It explains why a chatbot can 'forget' the start of a long conversation."
+      },
+      {
+       "term": "Generative AI",
+       "aliases": [
+        "GenAI",
+        "gen AI"
+       ],
+       "explainer": "Generative AI means AI that creates new content, such as text, images, music, video or code, rather than only sorting or predicting from existing data. Chatbots, image generators and AI video tools are all generative AI.",
+       "why": "It's the umbrella term for most AI products launched in the last few years."
+      }
+     ]
+    },
+    {
+     "title": "Using AI well",
+     "concepts": [
+      {
+       "term": "Hallucination",
+       "aliases": [
+        "hallucinations",
+        "hallucinate",
+        "hallucinating"
+       ],
+       "explainer": "A hallucination is when an AI confidently states something false, such as a fake quote, a made-up statistic or a citation that doesn't exist. It happens because models generate plausible-sounding text rather than looking facts up. Always check important facts.",
+       "why": "Knowing about hallucinations is the most important habit for using AI safely."
+      },
+      {
+       "term": "Multimodal AI",
+       "aliases": [
+        "multimodal",
+        "multi-modal",
+        "vision-language"
+       ],
+       "explainer": "Multimodal AI can work with more than one kind of input or output: for example, it can look at a photo and answer questions about it, listen to speech, or produce images as well as text.",
+       "why": "Most new assistants are multimodal, which is why they can 'see' and 'talk'."
+      },
+      {
+       "term": "AI Agent",
+       "aliases": [
+        "agents",
+        "AI agents"
+       ],
+       "explainer": "An AI agent is an AI that doesn't just answer but takes actions to complete a task, such as searching the web, filling in forms, booking something or editing files, step by step until the goal is done.",
+       "why": "Agents are the biggest current push across the industry: AI that does work, not just chats."
+      }
+     ]
+    },
+    {
+     "title": "AI and society",
+     "concepts": [
+      {
+       "term": "Bias in AI",
+       "aliases": [
+        "biased",
+        "fairness",
+        "algorithmic bias",
+        "AI bias",
+        "biased AI",
+        "racial bias",
+        "gender bias"
+       ],
+       "explainer": "AI bias is when a system treats people or groups unfairly, often because its training data reflected existing inequalities. For example, a hiring model trained on past hires may favour the people who were hired before.",
+       "why": "Bias is a key concern wherever AI makes decisions about people."
+      },
+      {
+       "term": "Deepfake",
+       "aliases": [
+        "deepfakes",
+        "AI-generated images",
+        "synthetic media"
+       ],
+       "explainer": "A deepfake is realistic fake media made with AI, such as a video or voice clip of a real person saying something they never said. Watermarks and content labels are being introduced to help people tell real from generated.",
+       "why": "Deepfakes affect trust in news, elections and online identity."
+      },
+      {
+       "term": "AI Regulation",
+       "aliases": [
+        "AI Act",
+        "EU AI Act",
+        "AI policy",
+        "AI governance",
+        "AI law",
+        "AI bill"
+       ],
+       "explainer": "AI regulation is the laws and rules governments set for how AI is built and used. The EU AI Act, for example, sorts AI uses by risk and puts stricter requirements on high-risk ones.",
+       "why": "Regulation decides which AI products can launch and how companies must behave."
+      },
+      {
+       "term": "AI and Copyright",
+       "aliases": [
+        "fair use",
+        "licensing deal",
+        "licensing deals",
+        "copyright lawsuit",
+        "copyright infringement",
+        "copyrighted"
+       ],
+       "explainer": "A major open question is whether AI companies may train models on copyrighted books, articles, art and music without permission. It has led to lawsuits, and to licensing deals in which publishers are paid for their content.",
+       "why": "The outcome will shape which data AI can learn from and who gets paid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intermediate",
+   "name": "Intermediate",
+   "goal": "Understand how AI products are built: models, retrieval, agents and evaluation.",
+   "modules": [
+    {
+     "title": "Inside the model",
+     "concepts": [
+      {
+       "term": "Transformer",
+       "aliases": [
+        "transformers",
+        "transformer architecture"
+       ],
+       "explainer": "The transformer is the neural-network architecture behind almost every modern language model. Its key idea, attention, lets every token look at every other token in the input to decide what's relevant. That makes it very good at understanding context, and fast to train in parallel on GPUs.",
+       "why": "When people say 'GPT' the T stands for transformer; it underpins the whole current wave."
+      },
+      {
+       "term": "Pre-training",
+       "aliases": [
+        "pretraining",
+        "pre-trained",
+        "pretrained"
+       ],
+       "explainer": "Pre-training is the first and most expensive training stage: the model learns general knowledge and language by predicting the next token over trillions of tokens of text. The result is a capable but unpolished 'base model' that later stages turn into a helpful assistant.",
+       "why": "Pre-training is where most compute, data and money goes, and why few labs can do it."
+      },
+      {
+       "term": "Fine-tuning",
+       "aliases": [
+        "fine-tune",
+        "fine-tuned",
+        "finetuning",
+        "fine tuning",
+        "post-training"
+       ],
+       "explainer": "Fine-tuning continues training a pre-trained model on a smaller, focused dataset so it adapts to a task, domain or style, like medical notes, your company's tone or following instructions. It's far cheaper than training from scratch.",
+       "why": "Fine-tuning is how a general model becomes a specialised product."
+      },
+      {
+       "term": "Open-weight Model",
+       "aliases": [
+        "open-weight",
+        "open weights",
+        "open-source model",
+        "open model",
+        "open models"
+       ],
+       "explainer": "An open-weight model is one whose trained parameters are published, so anyone can download it, run it on their own hardware and fine-tune it. Closed models are only available through the company's app or API. Licences differ in how much freedom they give.",
+       "why": "Open models drive local, private and cheaper AI, and shape the open vs. closed debate."
+      },
+      {
+       "term": "Small Language Model",
+       "aliases": [
+        "SLM",
+        "small model",
+        "small models",
+        "on-device model"
+       ],
+       "explainer": "Small language models have a few billion parameters or fewer, so they're cheap and fast enough to run on laptops and phones. Through better data and distillation from bigger models, they keep surprising amounts of capability.",
+       "why": "They make on-device, private and low-cost AI possible."
+      }
+     ]
+    },
+    {
+     "title": "Grounding and memory",
+     "concepts": [
+      {
+       "term": "Embedding",
+       "aliases": [
+        "embeddings",
+        "vector embeddings",
+        "embedding model"
+       ],
+       "explainer": "An embedding turns text (or images) into a list of numbers that captures its meaning, so that similar meanings end up close together. 'Car' and 'automobile' get nearby embeddings even though the words differ.",
+       "why": "Embeddings power semantic search, recommendations and RAG."
+      },
+      {
+       "term": "Vector Database",
+       "aliases": [
+        "vector store",
+        "vector DB",
+        "vector search"
+       ],
+       "explainer": "A vector database stores embeddings and can quickly find the ones closest to a query embedding, among millions. It's how an app finds the passages most related in meaning to your question.",
+       "why": "It's the retrieval backbone of most company chatbots built on private documents."
+      },
+      {
+       "term": "Semantic Search",
+       "aliases": [
+        "semantic retrieval",
+        "reranking",
+        "reranker",
+        "hybrid search"
+       ],
+       "explainer": "Semantic search finds results by meaning rather than exact keywords, usually by comparing embeddings. A reranker then reorders the top candidates for relevance. Many systems combine it with keyword search for the best of both.",
+       "why": "It's why modern search understands what you mean, not just what you typed."
+      },
+      {
+       "term": "Retrieval-Augmented Generation",
+       "aliases": [
+        "RAG",
+        "retrieval augmented generation",
+        "retrieval-augmented"
+       ],
+       "explainer": "RAG first retrieves relevant documents, for example from a vector database, and puts them into the model's prompt before it answers. The model can then answer from current or private information and cite sources, which reduces hallucination.",
+       "why": "RAG is the most common pattern for building AI on your own data."
+      }
+     ]
+    },
+    {
+     "title": "Agents and tools",
+     "concepts": [
+      {
+       "term": "Tool Use",
+       "aliases": [
+        "function calling",
+        "tool calling",
+        "tool-use"
+       ],
+       "explainer": "Tool use lets a model call external functions, such as search, a calculator, a database or any API, by outputting a structured request. The app runs the tool and feeds the result back so the model can continue.",
+       "why": "Tools turn a text generator into something that can look things up and take actions."
+      },
+      {
+       "term": "Model Context Protocol",
+       "aliases": [
+        "MCP"
+       ],
+       "explainer": "The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data sources. A service builds one MCP server, and any MCP-compatible assistant can then use it, instead of every app needing custom integrations.",
+       "why": "MCP is becoming the common plug for connecting assistants to real systems."
+      },
+      {
+       "term": "Agentic Workflow",
+       "aliases": [
+        "agentic",
+        "agentic AI",
+        "multi-agent",
+        "agent loop",
+        "agent harness"
+       ],
+       "explainer": "An agentic workflow runs a model in a loop: plan a step, call a tool, read the result, decide the next step, and repeat until the task is done. Harnesses add memory, permissions and error recovery; multi-agent setups split work between specialised agents.",
+       "why": "Reliability of this loop is what separates demo agents from useful ones."
+      },
+      {
+       "term": "Computer Use",
+       "aliases": [
+        "computer-use",
+        "browser agent",
+        "browser agents",
+        "web agent",
+        "web agents"
+       ],
+       "explainer": "Computer-use agents operate software the way people do: they look at screenshots, then move the mouse, click and type. That lets AI work with apps that have no API.",
+       "why": "It opens up automation of everyday software and websites."
+      },
+      {
+       "term": "AI Coding Assistant",
+       "aliases": [
+        "coding agent",
+        "coding agents",
+        "code generation",
+        "copilot",
+        "vibe coding",
+        "AI coding"
+       ],
+       "explainer": "AI coding assistants use language models to write, explain, review and fix code. They range from autocomplete in the editor to agents that change whole repositories, run tests and open pull requests.",
+       "why": "Coding is one of the areas where AI is changing daily work fastest."
+      }
+     ]
+    },
+    {
+     "title": "Reasoning and quality",
+     "concepts": [
+      {
+       "term": "Reasoning Model",
+       "aliases": [
+        "reasoning models",
+        "thinking model",
+        "thinking models"
+       ],
+       "explainer": "Reasoning models are trained to work through a long internal chain of thought before answering, checking and revising their steps. They're slower and pricier per answer but much stronger at maths, coding and multi-step logic.",
+       "why": "Most frontier launches now compete on reasoning ability."
+      },
+      {
+       "term": "Chain of Thought",
+       "aliases": [
+        "chain-of-thought",
+        "CoT",
+        "step-by-step reasoning"
+       ],
+       "explainer": "Chain of thought means a model writes out intermediate reasoning steps before its final answer. Asking for it, or training for it, often improves accuracy on problems that need several steps.",
+       "why": "It's the basic idea behind reasoning models."
+      },
+      {
+       "term": "Benchmark",
+       "aliases": [
+        "benchmarks",
+        "evals",
+        "eval",
+        "evaluation",
+        "leaderboard",
+        "leaderboards"
+       ],
+       "explainer": "A benchmark is a standard test used to compare models, such as coding tasks, maths problems or expert questions. Scores are useful but imperfect: models can be over-tuned to a benchmark or have seen the answers in training data.",
+       "why": "Every model launch quotes benchmarks, so it pays to read them critically."
+      },
+      {
+       "term": "Prompt Injection",
+       "aliases": [
+        "jailbreak",
+        "jailbreaks",
+        "jailbreaking",
+        "guardrails"
+       ],
+       "explainer": "Prompt injection hides malicious instructions in content an AI reads, like a web page, email or document, to hijack what it does. Jailbreaks are prompts designed to get around a model's safety rules. Guardrails are the checks built to resist both.",
+       "why": "It's the top security risk for agents that read untrusted content."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proficient",
+   "name": "Proficient",
+   "goal": "Understand how frontier models are designed, trained, aligned and served.",
+   "modules": [
+    {
+     "title": "Architectures",
+     "concepts": [
+      {
+       "term": "Self-Attention",
+       "aliases": [
+        "attention mechanism",
+        "multi-head attention",
+        "attention heads",
+        "flash attention",
+        "FlashAttention"
+       ],
+       "explainer": "Self-attention computes, for every token, query, key and value vectors; each token's output is a weighted sum of all values, weighted by query-key similarity. Multiple heads learn different relations in parallel. Its cost grows quadratically with sequence length, which drives work on sparse, linear and memory-efficient (Flash) attention kernels.",
+       "why": "Attention's cost and memory profile shape context length, speed and hardware choices."
+      },
+      {
+       "term": "Mixture of Experts",
+       "aliases": [
+        "MoE",
+        "mixture-of-experts",
+        "sparse model"
+       ],
+       "explainer": "A Mixture-of-Experts layer replaces one feed-forward block with many 'expert' blocks plus a learned router that sends each token to the top few. Total parameters can be huge while active parameters per token stay small. The trade-offs are routing balance, communication overhead and memory to hold all experts.",
+       "why": "Most frontier and leading open models are now MoE: high capacity at lower inference cost."
+      },
+      {
+       "term": "State Space Model",
+       "aliases": [
+        "SSM",
+        "Mamba",
+        "state-space model",
+        "linear attention",
+        "hybrid architecture"
+       ],
+       "explainer": "State space models such as Mamba process sequences with a recurrent state that is updated in linear time, rather than attending over every pair of tokens. Hybrids interleave SSM or linear-attention layers with a few full-attention layers to keep recall while cutting long-context cost.",
+       "why": "They are the main alternative path to cheap very long context."
+      },
+      {
+       "term": "Diffusion Model",
+       "aliases": [
+        "diffusion models",
+        "flow matching",
+        "rectified flow",
+        "diffusion-based",
+        "latent diffusion"
+       ],
+       "explainer": "Diffusion models learn to reverse a gradual noising process: given a noisy sample and a timestep, predict the noise (or velocity) to remove. Generation iteratively denoises from pure noise. Flow-matching variants learn straighter paths for fewer sampling steps; latent diffusion works in a compressed space.",
+       "why": "Diffusion and flow models dominate image, video and increasingly audio generation."
+      },
+      {
+       "term": "Scaling Laws",
+       "aliases": [
+        "scaling law",
+        "compute-optimal",
+        "Chinchilla"
+       ],
+       "explainer": "Scaling laws are empirical power-law fits showing loss falls predictably with model size, data and compute. Compute-optimal results suggest growing parameters and tokens together; current practice often over-trains smaller models for cheaper inference, and adds scaling of inference-time compute.",
+       "why": "They guide multi-billion-dollar decisions about model size, data and clusters."
+      }
+     ]
+    },
+    {
+     "title": "Training and alignment",
+     "concepts": [
+      {
+       "term": "RLHF",
+       "aliases": [
+        "reinforcement learning from human feedback",
+        "reward model",
+        "reward models",
+        "PPO"
+       ],
+       "explainer": "RLHF trains a reward model on human preference comparisons between responses, then optimises the policy (the LLM) against that reward with RL, typically PPO with a KL penalty to stay close to the original model. Risks include reward hacking and over-optimisation.",
+       "why": "It's the classic recipe that turned base models into helpful assistants."
+      },
+      {
+       "term": "Direct Preference Optimization",
+       "aliases": [
+        "DPO",
+        "preference optimization",
+        "preference tuning"
+       ],
+       "explainer": "DPO skips the explicit reward model and RL loop: it uses a closed-form objective that raises the likelihood of preferred responses relative to rejected ones, anchored to a reference model. It's simpler and more stable than PPO-based RLHF, with variants such as IPO, KTO and ORPO.",
+       "why": "It's a default choice for preference tuning, especially for open models."
+      },
+      {
+       "term": "RL with Verifiable Rewards",
+       "aliases": [
+        "RLVR",
+        "verifiable rewards",
+        "GRPO",
+        "reinforcement learning",
+        "RL"
+       ],
+       "explainer": "RL with verifiable rewards trains on tasks whose answers can be checked automatically, such as unit tests passing or a maths answer matching. Policy-gradient methods like GRPO compare groups of sampled solutions to estimate advantages without a value network. It's the core of modern reasoning-model training.",
+       "why": "It's how reasoning models learn long, self-correcting chains of thought."
+      },
+      {
+       "term": "Synthetic Data",
+       "aliases": [
+        "synthetic data generation",
+        "synthetic dataset",
+        "self-play"
+       ],
+       "explainer": "Synthetic data is training data generated by models or simulators: rewritten web text, generated problems with verified solutions, agent trajectories. Quality filtering and diversity are critical to avoid collapse and contamination.",
+       "why": "As high-quality human data runs short, synthetic data is a main lever for progress."
+      },
+      {
+       "term": "Distillation",
+       "aliases": [
+        "knowledge distillation",
+        "distilled",
+        "distill"
+       ],
+       "explainer": "Distillation trains a smaller student to match a larger teacher, either on the teacher's output distributions (logits) or on its generated outputs and reasoning traces. It transfers much of the teacher's capability at a fraction of the inference cost.",
+       "why": "It's how strong small and 'mini' models are made, and a frequent licensing flashpoint."
+      },
+      {
+       "term": "LoRA",
+       "aliases": [
+        "low-rank adaptation",
+        "QLoRA",
+        "PEFT",
+        "adapters"
+       ],
+       "explainer": "LoRA freezes the base weights and learns a low-rank update (two small matrices) for selected layers, cutting trainable parameters by orders of magnitude. QLoRA does this on a 4-bit quantised base model so large models can be fine-tuned on a single GPU.",
+       "why": "It's the standard way to fine-tune big models cheaply and swap adapters per task."
+      }
+     ]
+    },
+    {
+     "title": "Efficient inference",
+     "concepts": [
+      {
+       "term": "Quantization",
+       "aliases": [
+        "quantized",
+        "quantised",
+        "4-bit",
+        "8-bit",
+        "INT4",
+        "INT8",
+        "FP8",
+        "FP4"
+       ],
+       "explainer": "Quantization stores weights (and sometimes activations or the KV cache) in lower precision such as INT8, FP8 or 4-bit formats. It cuts memory and bandwidth, the real bottleneck of decoding. Calibration (GPTQ, AWQ) or quantization-aware training limits quality loss.",
+       "why": "It decides what fits on a given GPU or device and what serving costs."
+      },
+      {
+       "term": "KV Cache",
+       "aliases": [
+        "key-value cache",
+        "prompt caching",
+        "paged attention",
+        "PagedAttention"
+       ],
+       "explainer": "During generation, the keys and values of past tokens are cached so each new token only computes attention against them. The cache grows with context length and batch size, often dominating memory; paging, compression, sharing across requests and prompt caching manage it.",
+       "why": "KV-cache memory is the main limit on long context and serving throughput."
+      },
+      {
+       "term": "Speculative Decoding",
+       "aliases": [
+        "speculative sampling",
+        "draft model",
+        "multi-token prediction"
+       ],
+       "explainer": "A cheap draft model (or extra prediction heads) proposes several tokens, and the large model verifies them in one forward pass, accepting the matching prefix. With the right acceptance rule the output distribution is unchanged, while latency drops two to three times.",
+       "why": "It's a widely deployed trick for faster responses at no quality cost."
+      },
+      {
+       "term": "Test-time Compute",
+       "aliases": [
+        "test-time compute",
+        "inference-time compute",
+        "inference scaling",
+        "best-of-n"
+       ],
+       "explainer": "Test-time compute scaling spends more computation per query: longer reasoning, sampling many candidates and selecting with a verifier, or search. Performance keeps improving with this budget, adding a second scaling axis next to training compute.",
+       "why": "It changes the economics of AI: smarter answers cost more per query."
+      }
+     ]
+    },
+    {
+     "title": "Safety and science",
+     "concepts": [
+      {
+       "term": "Mechanistic Interpretability",
+       "aliases": [
+        "interpretability",
+        "sparse autoencoder",
+        "sparse autoencoders",
+        "SAE",
+        "circuits"
+       ],
+       "explainer": "Mechanistic interpretability reverse-engineers networks into human-understandable features and circuits. Sparse autoencoders decompose activations into many interpretable features; circuit analysis traces how features combine to produce a behaviour, and steering edits them.",
+       "why": "It's a leading bet for auditing what models know and why they act as they do."
+      },
+      {
+       "term": "AI Alignment",
+       "aliases": [
+        "misalignment",
+        "scheming",
+        "reward hacking",
+        "AI safety"
+       ],
+       "explainer": "Alignment research aims to make systems reliably pursue intended goals. Open problems include reward hacking, deceptive or sycophantic behaviour, robustness to manipulation, and scalable oversight: supervising models on tasks humans can't easily check.",
+       "why": "As models get more capable and autonomous, alignment failures get more costly."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

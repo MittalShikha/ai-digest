@@ -5,7 +5,7 @@
 
   // ------------------------------------------------------------ storage
   const KEY = "aidigest:v1";
-  const blank = () => ({ read: {}, saved: {}, quiz: {}, days: [] });
+  const blank = () => ({ read: {}, saved: {}, quiz: {}, days: [], level: "beginner", learned: {} });
   let state = blank();
   try { state = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {} };
@@ -197,8 +197,51 @@
   });
 
   // ------------------------------------------------------------ learn
+  // ------------------------------------------------------------ learn: levelled learning path
+  let curriculum = null;
+  const conceptItems = {};  // concept -> today's items that mention it
+  const LEVEL_IDS = ["beginner", "intermediate", "proficient"];
+  const levelOf = (id) => curriculum.levels.find((l) => l.id === id) || curriculum.levels[0];
+  const conceptsOf = (lvl) => lvl.modules.flatMap((m) => m.concepts);
+
+  function conceptRow(c, open) {
+    const learned = !!state.learned[c.term];
+    const refs = (conceptItems[c.term] || []).slice(0, 3).map((i) =>
+      `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="muted">· ${esc(i.source)}</span></li>`).join("");
+    return `<details class="concept${learned ? " learned" : ""}" data-concept="${esc(c.term)}"${open ? " open" : ""}>
+      <summary><span class="check" aria-hidden="true">${ICON.done}</span><span class="cname">${esc(c.term)}</span>
+        ${conceptItems[c.term]?.length ? `<span class="innews" title="Mentioned in today's content">in today's news</span>` : ""}</summary>
+      <div class="cbody"><p>${esc(c.explainer)}</p><p class="why"><b>Why it matters:</b> ${esc(c.why)}</p>
+        ${refs ? `<p class="reflabel">In today's reading</p><ul>${refs}</ul>` : ""}
+        <button class="btn${learned ? " ghost" : ""}" data-learn="${esc(c.term)}">${learned ? "Mark as not learned" : "✓ Mark as learned"}</button></div>
+    </details>`;
+  }
+
   function renderLearn() {
     const el = $("#tab-learn");
+    if (!curriculum) { el.innerHTML = `<div class="empty">Loading your learning path…</div>`; return; }
+    const lvl = levelOf(state.level);
+    const all = conceptsOf(lvl);
+    const done = all.filter((c) => state.learned[c.term]).length;
+    const pct = Math.round((100 * done) / all.length);
+    const idx = LEVEL_IDS.indexOf(lvl.id);
+    const nextLvl = curriculum.levels[idx + 1];
+    const next = all.find((c) => !state.learned[c.term]);
+
+    const picker = `<div class="seg" role="radiogroup" aria-label="Your level">${curriculum.levels.map((l, i) =>
+      `<button role="radio" aria-checked="${l.id === lvl.id}" data-level="${l.id}"><b>${i + 1}</b> ${esc(l.name)}</button>`).join("")}</div>`;
+    const nudge = pct >= 80 && nextLvl
+      ? `<div class="nudge"><span>🎉 You've learned ${pct}% of ${esc(lvl.name)}. Ready for ${esc(nextLvl.name)}?</span>
+         <button class="btn" data-level="${nextLvl.id}">Move up to ${esc(nextLvl.name)}</button></div>`
+      : pct === 100 ? `<div class="nudge"><span>🏆 You've completed the whole learning path. Keep up with the daily quiz!</span></div>` : "";
+    const path = lvl.modules.map((m, k) => {
+      const md = m.concepts.filter((c) => state.learned[c.term]).length;
+      return `<div class="module"><div class="mhead"><span>Module ${k + 1} · ${esc(m.title)}</span><span class="count">${md}/${m.concepts.length}</span></div>
+        <div class="list">${m.concepts.map((c) => conceptRow(c, false)).join("")}</div></div>`;
+    }).join("");
+    const reading = [...(today.news || []), ...(today.blogs || []), ...(today.podcasts || []), ...(today.papers || [])]
+      .filter((i) => i.level === lvl.id);
+
     const terms = today.terms.map((t) => {
       const refs = (t.item_ids || []).map((id) => itemsById[id]).filter(Boolean)
         .map((i) => `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="muted">· ${esc(i.source)}</span></li>`).join("");
@@ -206,13 +249,35 @@
         <div class="cat">${esc(t.category)}</div><h3>${esc(t.term)}</h3><p>${esc(t.explainer)}</p>
         ${refs ? `<ul>${refs}</ul>` : ""}</div>`;
     }).join("");
-    el.innerHTML = `<h2>💡 Technologies in today's content</h2><div class="cards">${terms}</div>
-      <h2>📚 Your glossary <span class="count">${Object.keys(glossary).length} terms seen so far</span></h2>
-      <input class="search" id="gl-search" type="search" placeholder="Search terms…" aria-label="Search glossary">
-      <div class="cards" id="gl-list" style="margin-top:10px"></div>`;
+
+    el.innerHTML = `<section class="levelbox">
+        <div class="group-head"><h2>Your level</h2></div>${picker}
+        <p class="goal">${esc(lvl.goal)}</p>
+        <div class="prog"><div class="pbar"><span style="width:${pct}%"></span></div><span class="count">${done}/${all.length} concepts learned</span></div>
+        ${nudge}</section>
+      ${next ? `<div class="group"><div class="group-head"><h2>Up next</h2></div><div class="list upnext">${conceptRow(next, true)}</div></div>` : ""}
+      <div class="group"><div class="group-head"><h2>Your learning path</h2><span class="count">${esc(lvl.name)}</span></div>${path}</div>
+      ${section("reading-" + lvl.id, `Reading at your level`, reading)
+        || `<div class="group"><div class="group-head"><h2>Reading at your level</h2></div><p class="muted">No ${esc(lvl.name.toLowerCase())} items today. Check back tomorrow, or try another level.</p></div>`}
+      <div class="group"><div class="group-head"><h2>Concepts in today's content</h2></div><div class="cards">${terms}</div></div>
+      <details class="group glossary-box"><summary><h2>Glossary</h2><span class="count">${Object.keys(glossary).length} terms seen so far</span></summary>
+        <input class="search" id="gl-search" type="search" placeholder="Search terms…" aria-label="Search glossary">
+        <div class="cards" id="gl-list" style="margin-top:10px"></div></details>`;
     renderGlossary("");
     $("#gl-search").addEventListener("input", (e) => renderGlossary(e.target.value));
   }
+
+  document.addEventListener("click", (e) => {
+    const lv = e.target.closest("[data-level]");
+    if (lv) { state.level = lv.dataset.level; save(); renderLearn(); $("#tab-learn").scrollIntoView({ block: "start" }); window.scrollTo({ top: 0 }); return; }
+    const ln = e.target.closest("[data-learn]");
+    if (ln) {
+      const term = ln.dataset.learn;
+      if (state.learned[term]) delete state.learned[term]; else { state.learned[term] = localDate(); markActive(); }
+      save(); renderLearn(); renderHeader();
+    }
+  });
+
   function renderGlossary(q) {
     q = q.trim().toLowerCase();
     const list = Object.values(glossary)
@@ -228,6 +293,7 @@
     const key = name.toLowerCase();
     let el = document.querySelector(`[data-termcard="${CSS.escape(key)}"]`);
     if (!el) {
+      const box = $(".glossary-box"); if (box) box.open = true;
       $("#gl-search").value = name; renderGlossary(name);
       el = $("#gl-list details"); if (el) el.open = true;
     }
@@ -357,6 +423,7 @@
         state.saved = { ...incoming.saved, ...state.saved };
         state.quiz = { ...incoming.quiz, ...state.quiz };
         state.days = [...new Set([...(incoming.days || []), ...state.days])].sort();
+        state.learned = { ...incoming.learned, ...state.learned };
         save(); renderAll(); alert("Progress imported and merged.");
       } catch (err) { alert("That file doesn't look like an AI Digest export."); }
     });
@@ -376,7 +443,8 @@
       const [t, g] = await Promise.all([
         fetch(`data/today.json?v=${v}`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
         fetch(`data/glossary.json?v=${v}`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-      ]);
+        fetch(`curriculum.json?v=${v}`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      ]).then(([t, g, c]) => { curriculum = c; return [t, g]; });
       today = t; glossary = g;
     } catch (e) {
       $("#updated").textContent = "No digest yet";
@@ -386,6 +454,7 @@
     }
     for (const sec of ["news", "blogs", "podcasts", "papers"]) (today[sec] ||= []).forEach((i) => (itemsById[i.id] = i));
     today.terms.forEach((t) => (t.item_ids || []).forEach((id) => (termsByItem[id] ||= []).push(t.term)));
+    Object.values(itemsById).forEach((i) => (i.concepts || []).forEach((c) => (conceptItems[c] ||= []).push(i)));
     const when = new Date(today.generated_at);
     $("#updated").textContent = `${when.toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" })} · updated ${ago(today.generated_at)}`;
     renderAll();

@@ -368,6 +368,30 @@ def enrich_leads(items: list[dict], session: requests.Session) -> None:
         it["summary"] = make_lead(summ) or FINAL_LEAD[it["section"]].format(source=it["source"])
 
 
+# ---------------------------------------------------------------- learning levels
+LEVELS = ["beginner", "intermediate", "proficient"]
+DEFAULT_LEVEL = {"news": 0, "blogs": 1, "podcasts": 1, "papers": 2}
+CURRICULUM_PATH = ROOT / "docs" / "curriculum.json"
+
+
+def tag_levels(items: list[dict]) -> None:
+    """Tag each item with the curriculum concepts it mentions and a difficulty level.
+    Level = the source's usual level, raised by at most one step if the item mentions harder concepts."""
+    cur = json.loads(CURRICULUM_PATH.read_text())
+    concepts = [(alias_regex(k["term"], k.get("aliases", [])), k["term"], li)
+                for li, lvl in enumerate(cur["levels"]) for m in lvl["modules"] for k in m["concepts"]
+                if not k.get("generic")]
+    for it in items:
+        text = f"{it['title']} {it.get('summary', '')}"
+        hits = [(term, li) for rx, term, li in concepts if rx.search(text)]
+        src = LEVELS.index(it["_src_level"]) if it.get("_src_level") in LEVELS else DEFAULT_LEVEL[it["section"]]
+        conc = max((li for _, li in hits), default=None)
+        level = src if conc is None else max(src, min(conc, src + 1))
+        it["level"] = LEVELS[level]
+        it["concepts"] = [t for t, _ in hits][:6]
+        it.pop("_src_level", None)
+
+
 # ---------------------------------------------------------------- ranking
 def age_hours(item) -> float:
     try:
@@ -504,6 +528,8 @@ def main() -> int:
                     got = fetch_hf_papers(fetcher, src)
                 else:
                     raise ValueError(f"unknown type {src['type']}")
+                for it in got:
+                    it["_src_level"] = src.get("level")
                 raw[section].extend(got)
                 health.append({"name": src["name"], "section": section, "ok": True, "count": len(got)})
                 print(f"  ✓ {section:8} {src['name']}: {len(got)} items")
@@ -525,6 +551,7 @@ def main() -> int:
     else:
         for it in all_items:
             it["summary"] = make_lead(it.get("summary", "")) or FINAL_LEAD[it["section"]].format(source=it["source"])
+    tag_levels(all_items)
     items_by_id = {i["id"]: i for i in all_items}
 
     if not all_items:

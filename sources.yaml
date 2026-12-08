@@ -4,6 +4,9 @@
 #   type: hn       -> Hacker News (Algolia API), filtered to AI stories
 #   type: hf_papers -> Hugging Face Daily Papers API
 #   ai_filter: true -> keep only items that mention AI topics (for general feeds)
+#   level: beginner|intermediate|proficient -> how technical the source usually is (defaults:
+#          news=beginner, blogs/podcasts=intermediate, papers=proficient). Concepts an item
+#          mentions can raise its level by one step.
 # A source that fails is skipped and reported in the "Source health" panel on the site.
 
 settings:
@@ -23,29 +26,29 @@ news:
   - { name: VentureBeat,           type: rss, url: "https://venturebeat.com/category/ai/feed/" }
   - { name: Ars Technica,          type: rss, url: "https://arstechnica.com/ai/feed/" }
   - { name: The Decoder,           type: rss, url: "https://the-decoder.com/feed/" }
-  - { name: Hacker News,           type: hn,  min_points: 80 }
+  - { name: Hacker News,           type: hn,  min_points: 80, level: intermediate }
 
 blogs:
   - { name: OpenAI,               type: rss, url: "https://openai.com/news/rss.xml" }
   - { name: Google DeepMind,      type: rss, url: "https://deepmind.google/blog/rss.xml" }
-  - { name: Google Research,      type: rss, url: "https://research.google/blog/rss/" }
+  - { name: Google Research,      type: rss, url: "https://research.google/blog/rss/", level: proficient }
   - { name: Hugging Face,         type: rss, url: "https://huggingface.co/blog/feed.xml" }
-  - { name: Microsoft Research,   type: rss, url: "https://www.microsoft.com/en-us/research/feed/", ai_filter: true }
-  - { name: BAIR,                 type: rss, url: "https://bair.berkeley.edu/blog/feed.xml" }
+  - { name: Microsoft Research,   type: rss, url: "https://www.microsoft.com/en-us/research/feed/", ai_filter: true, level: proficient }
+  - { name: BAIR,                 type: rss, url: "https://bair.berkeley.edu/blog/feed.xml", level: proficient }
   - { name: Simon Willison,       type: rss, url: "https://simonwillison.net/atom/entries/" }
-  - { name: Lilian Weng,          type: rss, url: "https://lilianweng.github.io/index.xml" }
-  - { name: Ahead of AI (Raschka), type: rss, url: "https://magazine.sebastianraschka.com/feed" }
-  - { name: Interconnects,        type: rss, url: "https://www.interconnects.ai/feed" }
+  - { name: Lilian Weng,          type: rss, url: "https://lilianweng.github.io/index.xml", level: proficient }
+  - { name: Ahead of AI (Raschka), type: rss, url: "https://magazine.sebastianraschka.com/feed", level: proficient }
+  - { name: Interconnects,        type: rss, url: "https://www.interconnects.ai/feed", level: proficient }
   - { name: Import AI,            type: rss, url: "https://importai.substack.com/feed" }
-  - { name: The Gradient,         type: rss, url: "https://thegradient.pub/rss/" }
+  - { name: The Gradient,         type: rss, url: "https://thegradient.pub/rss/", level: proficient }
 
 podcasts:
-  - { name: Latent Space,      type: rss, url: "https://api.substack.com/feed/podcast/1084089.rss" }
+  - { name: Latent Space,      type: rss, url: "https://api.substack.com/feed/podcast/1084089.rss", level: proficient }
   - { name: Practical AI,      type: rss, url: "https://changelog.com/practicalai/feed" }
   - { name: TWIML AI Podcast,  type: rss, url: "https://feeds.megaphone.fm/MLN2155636147" }
   - { name: Dwarkesh Podcast,  type: rss, url: "https://api.substack.com/feed/podcast/69345.rss" }
-  - { name: Lex Fridman,       type: rss, url: "https://lexfridman.com/feed/podcast/", ai_filter: true }
-  - { name: Hard Fork,         type: rss, url: "https://feeds.simplecast.com/l2i9YnTd", ai_filter: true }
+  - { name: Lex Fridman,       type: rss, url: "https://lexfridman.com/feed/podcast/", ai_filter: true, level: beginner }
+  - { name: Hard Fork,         type: rss, url: "https://feeds.simplecast.com/l2i9YnTd", ai_filter: true, level: beginner }
 
 papers:
   - { name: Hugging Face Daily Papers, type: hf_papers, url: "https://huggingface.co/api/daily_papers" }

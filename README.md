@@ -3,7 +3,7 @@
 A personal, **free** website that collects the day's AI news, blogs, podcasts and research papers in one place. It explains the technologies they mention and gives you a daily quiz to build a long-term learning habit.
 
 - **Today**: about 12 top news stories (deduped and ranked; stories covered by several outlets rank higher), the latest blog posts, podcast episodes with an inline player, and Hugging Face trending papers.
-- **Learn**: short explainers for the AI technologies that appear in today's content, plus a searchable glossary that grows every day.
+- **Learn**: pick your level (Beginner, Intermediate or Proficient) and follow a learning path of about 17 concepts per level, each explained for that level and linked to today's news. Every article, podcast and paper gets a difficulty level, so you see the reading that suits you. A nudge suggests moving up once you've learned 80% of a level. Also includes today's concepts and a growing glossary.
 - **Quiz**: 8 questions on today's content, with instant feedback and links to the source.
 - **Progress**: daily streak, a 4-week calendar, quiz score trend, "review these topics", saved items, export/import of your progress, and a health check for every source.
 
