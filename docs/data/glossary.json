@@ -4,8 +4,28 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Nanolize Code with Agents",
+    "url": "https://huggingface.co/papers/2612.10354",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+    "url": "https://huggingface.co/papers/2612.11071",
+    "date": "2026-12-08"
+   },
    {
     "title": "Apple could build an App Store for AI agents",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
@@ -15,29 +35,9 @@
     "title": "Humans in a Post-Human World",
     "url": "https://share.transistor.fm/s/45701c1a",
     "date": "2026-12-05"
-   },
-   {
-    "title": "Agentic Geometric Perception",
-    "url": "https://huggingface.co/papers/2612.06322",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-    "url": "https://huggingface.co/papers/2612.05163",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-    "url": "https://huggingface.co/papers/2612.06137",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-    "url": "https://huggingface.co/papers/2612.03329",
-    "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -69,8 +69,18 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 8,
+  "count": 9,
   "recent": [
+   {
+    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "date": "2026-12-08"
+   },
    {
     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
     "url": "https://huggingface.co/papers/2612.03329",
@@ -90,14 +100,9 @@
     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
     "url": "https://huggingface.co/papers/2612.01413",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-    "date": "2026-12-02"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-08"
  },
  "copyright and training data": {
   "term": "Copyright and Training Data",
@@ -274,8 +279,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+    "date": "2026-12-08"
+   },
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -297,7 +307,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -399,8 +409,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "url": "https://huggingface.co/papers/2612.11007",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+    "url": "https://huggingface.co/papers/2612.02290",
+    "date": "2026-12-08"
+   },
    {
     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -412,15 +432,20 @@
     "date": "2026-12-06"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "tool use": {
   "term": "Tool Use",
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "recent": [
+   {
+    "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+    "url": "https://huggingface.co/papers/2612.10424",
+    "date": "2026-12-08"
+   },
    {
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -432,15 +457,25 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "transformer": {
   "term": "Transformer",
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 4,
+  "count": 5,
   "recent": [
+   {
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "url": "https://huggingface.co/papers/2612.11533",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+    "url": "https://huggingface.co/papers/2612.11071",
+    "date": "2026-12-08"
+   },
    {
     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
     "url": "https://huggingface.co/papers/2612.06318",
@@ -457,7 +492,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-08"
  },
  "video generation": {
   "term": "Video Generation",
