@@ -4,7 +4,7 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 16,
+  "count": 17,
   "recent": [
    {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -109,7 +109,7 @@
   "category": "Policy",
   "definition": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
   "first_seen": "2026-12-02",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -289,7 +289,7 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 10,
+  "count": 11,
   "recent": [
    {
     "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
@@ -419,7 +419,7 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 3,
+  "count": 4,
   "recent": [
    {
     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
@@ -459,7 +459,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 7,
+  "count": 8,
   "recent": [
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -484,7 +484,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 6,
+  "count": 7,
   "recent": [
    {
     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",

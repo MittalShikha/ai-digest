@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:09:57+00:00",
+ "generated_at": "2026-12-08T13:01:47+00:00",
  "date": "2026-12-08",
  "engine": "rule-based",
  "brief": [],
@@ -33,6 +33,18 @@
    ]
   },
   {
+   "id": "60abed1305",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+   "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+   "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160…",
+   "published": "2026-12-08T12:59:58+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
    "id": "a98f047f19",
    "section": "news",
    "source": "The Decoder",
@@ -52,18 +64,6 @@
    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
    "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance.",
    "published": "2026-12-08T12:00:06+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "5fc49da2a0",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-   "summary": "appeared first on The Decoder .",
-   "published": "2026-12-08T08:52:05+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
@@ -104,9 +104,9 @@
    "url": "https://zhoujingyu.com/nedo/",
    "discussion": "https://news.ycombinator.com/item?id=50803387",
    "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation.",
-   "comments": 16,
+   "comments": 18,
    "published": "2026-12-08T02:03:23+00:00",
-   "points": 131,
+   "points": 134,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -119,9 +119,9 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
    "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 349,
+   "comments": 360,
    "published": "2026-12-07T15:39:06+00:00",
-   "points": 384,
+   "points": 394,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -146,7 +146,7 @@
    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
    "discussion": "https://news.ycombinator.com/item?id=50792703",
    "summary": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
-   "comments": 37,
+   "comments": 38,
    "published": "2026-12-07T08:28:33+00:00",
    "points": 109,
    "also": [],
@@ -209,21 +209,6 @@
   }
  ],
  "blogs": [
-  {
-   "id": "5a3da60e49",
-   "section": "blogs",
-   "source": "Import AI",
-   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-   "summary": "New benchmark tests voice cloning in 110 languages: …Phisher’s paradise… How well can AI systems clone voices?",
-   "published": "2026-12-07T14:02:45+00:00",
-   "minutes": 2,
-   "level": "intermediate",
-   "concepts": [
-    "Large Language Model",
-    "Benchmark"
-   ]
-  },
   {
    "id": "dbb2285f26",
    "section": "blogs",
@@ -307,18 +292,6 @@
    "concepts": []
   },
   {
-   "id": "5cc76b6f65",
-   "section": "blogs",
-   "source": "Import AI",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "summary": "WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics: …Once AI systems are generally good at robots, the singularity will really get going… Researchers with the National…",
-   "published": "2026-11-30T13:31:36+00:00",
-   "minutes": 4,
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
    "id": "44c0526242",
    "section": "blogs",
    "source": "BAIR",
@@ -332,35 +305,38 @@
     "Machine Learning",
     "Large Language Model"
    ]
+  },
+  {
+   "id": "e24bba949e",
+   "section": "blogs",
+   "source": "BAIR",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
+   "published": "2026-12-03T09:00:00+00:00",
+   "minutes": 10,
+   "level": "proficient",
+   "concepts": [
+    "Machine Learning",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "71c7aad5f1",
+   "section": "blogs",
+   "source": "Simon Willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+   "published": "2026-11-28T17:45:40+00:00",
+   "minutes": 4,
+   "level": "intermediate",
+   "concepts": [
+    "Large Language Model"
+   ]
   }
  ],
  "podcasts": [
-  {
-   "id": "de23576704",
-   "section": "podcasts",
-   "source": "Dwarkesh Podcast",
-   "title": "Anthropic & OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "summary": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and…",
-   "published": "2026-12-02T19:23:03+00:00",
-   "minutes": 25,
-   "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "02ec769a04",
-   "section": "podcasts",
-   "source": "Latent Space",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
-   "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now.",
-   "published": "2026-12-04T19:38:29+00:00",
-   "minutes": 75,
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
-   "level": "proficient",
-   "concepts": []
-  },
   {
    "id": "3a43099464",
    "section": "podcasts",
@@ -372,19 +348,6 @@
    "minutes": 62,
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3",
    "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "4292ab1b15",
-   "section": "podcasts",
-   "source": "Latent Space",
-   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "url": "https://latent.space/p/multiply",
-   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient.",
-   "published": "2026-12-07T22:44:03+00:00",
-   "minutes": 91,
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
-   "level": "proficient",
    "concepts": []
   },
   {
@@ -439,7 +402,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11222",
    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 91,
+   "upvotes": 92,
    "level": "proficient",
    "concepts": []
   },
@@ -472,6 +435,22 @@
    "concepts": []
   },
   {
+   "id": "dcfcaabde7",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://huggingface.co/papers/2612.11533",
+   "pdf": "https://arxiv.org/pdf/2612.11533",
+   "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
+   "published": "2026-12-06T19:00:00.000Z",
+   "upvotes": 22,
+   "level": "proficient",
+   "concepts": [
+    "Transformer",
+    "Speculative Decoding"
+   ]
+  },
+  {
    "id": "193b0984a9",
    "section": "papers",
    "source": "Hugging Face Papers",
@@ -484,22 +463,6 @@
    "level": "proficient",
    "concepts": [
     "Prompt"
-   ]
-  },
-  {
-   "id": "dcfcaabde7",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-   "url": "https://huggingface.co/papers/2612.11533",
-   "pdf": "https://arxiv.org/pdf/2612.11533",
-   "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
-   "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 14,
-   "level": "proficient",
-   "concepts": [
-    "Transformer",
-    "Speculative Decoding"
    ]
   },
   {
@@ -539,7 +502,7 @@
    "pdf": "https://arxiv.org/pdf/2612.09775",
    "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities.",
    "published": "2026-12-05T19:00:00.000Z",
-   "upvotes": 10,
+   "upvotes": 11,
    "level": "proficient",
    "concepts": [
     "Large Language Model",
@@ -555,29 +518,24 @@
    "pdf": "https://arxiv.org/pdf/2612.10424",
    "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 10,
+   "upvotes": 11,
    "level": "proficient",
    "concepts": [
     "Tool Use"
    ]
   },
   {
-   "id": "c7495a0e3d",
+   "id": "ad98431ea3",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
-   "url": "https://huggingface.co/papers/2612.11071",
-   "pdf": "https://arxiv.org/pdf/2612.11071",
-   "summary": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone.",
+   "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+   "url": "https://huggingface.co/papers/2612.11034",
+   "pdf": "https://arxiv.org/pdf/2612.11034",
+   "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical…",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 7,
+   "upvotes": 8,
    "level": "proficient",
-   "concepts": [
-    "Large Language Model",
-    "Multimodal AI",
-    "Transformer",
-    "Agentic Workflow"
-   ]
+   "concepts": []
   }
  ],
  "terms": [
@@ -588,8 +546,7 @@
    "item_ids": [
     "0d0d957bf3",
     "3f1b15fb07",
-    "1a5d355e23",
-    "c7495a0e3d"
+    "1a5d355e23"
    ]
   },
   {
@@ -597,19 +554,9 @@
    "category": "Applications",
    "explainer": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
    "item_ids": [
-    "5cc76b6f65",
-    "4292ab1b15",
+    "e24bba949e",
     "65bdf34714",
     "9e32ff95a6"
-   ]
-  },
-  {
-   "term": "Transformer",
-   "category": "Architecture",
-   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
-   "item_ids": [
-    "dcfcaabde7",
-    "c7495a0e3d"
    ]
   },
   {
@@ -622,21 +569,28 @@
    ]
   },
   {
-   "term": "Video Generation",
-   "category": "Models",
-   "explainer": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
-   "item_ids": [
-    "9ccc705138",
-    "c7495a0e3d"
-   ]
-  },
-  {
    "term": "Copyright and Training Data",
    "category": "Policy",
    "explainer": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
    "item_ids": [
     "f5057674b7",
     "65bdf34714"
+   ]
+  },
+  {
+   "term": "Transformer",
+   "category": "Architecture",
+   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+   "item_ids": [
+    "dcfcaabde7"
+   ]
+  },
+  {
+   "term": "Open-Weight Model",
+   "category": "Models",
+   "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "item_ids": [
+    "9d51c1bcf2"
    ]
   }
  ],
@@ -657,99 +611,99 @@
   },
   {
    "type": "mcq",
-   "question": "What does “Multimodal” mean?",
+   "question": "What does “Open-Weight Model” mean?",
    "options": [
     "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
     "A neural network, usually a transformer, trained on huge amounts of text to predict the next token.",
     "Laws and policies governing how AI is developed and used.",
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system."
+    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally."
    ],
    "answer": 3,
-   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-   "item_id": "c7495a0e3d",
-   "term": "Multimodal"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
-   "options": [
-    "Context Window",
-    "Diffusion Model",
-    "Open-Weight Model",
-    "Attention"
-   ],
-   "answer": 1,
-   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
-   "item_id": "c7495a0e3d",
-   "term": "Diffusion Model"
-  },
-  {
-   "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Introducing MedGemma 2: Our most capable open model for health AI developers”?",
-   "options": [
-    "Open-Weight Model",
-    "Multimodal",
-    "Inference",
-    "Speech Recognition"
-   ],
-   "answer": 0,
-   "explanation": "Open-Weight Model: A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "explanation": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
    "item_id": "9d51c1bcf2",
    "term": "Open-Weight Model"
   },
   {
-   "type": "tf",
-   "question": "True or false? Benchmark: “A hypothetical AI that matches or exceeds human ability across most cognitive tasks.”",
+   "type": "mcq",
+   "question": "Which concept is this? “A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning.”",
    "options": [
-    "True",
-    "False"
+    "Scaling Laws",
+    "Overfitting",
+    "Benchmark",
+    "AGI"
    ],
-   "answer": 1,
-   "explanation": "That describes AGI, not Benchmark. Benchmark: A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_id": "5a3da60e49",
+   "answer": 2,
+   "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_id": "e24bba949e",
    "term": "Benchmark"
   },
   {
    "type": "mcq",
-   "question": "What does “Speech Recognition” mean?",
+   "question": "In AI, what does “ASR” stand for?",
    "options": [
-    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "Automatic this: models that convert spoken audio into text.",
-    "A large model trained on broad data that can be adapted to many downstream tasks."
+    "Speech Recognition",
+    "Reasoning Model",
+    "Distillation",
+    "Multimodal"
    ],
-   "answer": 2,
-   "explanation": "Automatic Speech Recognition: models that convert spoken audio into text.",
+   "answer": 0,
+   "explanation": "ASR = Speech Recognition. Automatic Speech Recognition: models that convert spoken audio into text.",
    "item_id": "ebacc5aff5",
    "term": "Speech Recognition"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “Large facilities filled with servers and AI accelerators.”",
-   "options": [
-    "Data Center",
-    "Edge AI",
-    "Vector Database",
-    "Large Language Model"
-   ],
-   "answer": 0,
-   "explanation": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
-   "item_id": "5cc76b6f65",
-   "term": "Data Center"
-  },
-  {
-   "type": "mcq",
    "question": "Which AI concept comes up in today's story “ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer”?",
    "options": [
-    "Overfitting",
     "Zero-shot Learning",
-    "Chain of Thought",
-    "Tool Use"
+    "Retrieval-Augmented Generation",
+    "Prompt Engineering",
+    "Text-to-Speech"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Zero-shot Learning: A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
    "item_id": "65bdf34714",
    "term": "Zero-shot Learning"
+  },
+  {
+   "type": "tf",
+   "question": "True or false? Multimodal: “A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.”",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "explanation": "That's the right definition. Multimodal: A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "item_id": null,
+   "term": "Multimodal"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Reinforcement Learning” mean?",
+   "options": [
+    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt.",
+    "A learning paradigm where an agent takes actions in an environment and learns from rewards.",
+    "Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.",
+    "An alignment method that trains a model directly on pairs of preferred and rejected responses."
+   ],
+   "answer": 1,
+   "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
+   "item_id": null,
+   "term": "Reinforcement Learning"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
+   "options": [
+    "Video Generation",
+    "Computer Use",
+    "Multimodal",
+    "Diffusion Model"
+   ],
+   "answer": 3,
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": null,
+   "term": "Diffusion Model"
   }
  ],
  "sources": [
@@ -859,8 +813,9 @@
   {
    "name": "Import AI",
    "section": "blogs",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
   },
   {
    "name": "The Gradient",
@@ -871,8 +826,9 @@
   {
    "name": "Latent Space",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/1084089.rss"
   },
   {
    "name": "Practical AI",
@@ -889,8 +845,9 @@
   {
    "name": "Dwarkesh Podcast",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/69345.rss"
   },
   {
    "name": "Lex Fridman",
