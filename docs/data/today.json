@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:38:03+00:00",
+ "generated_at": "2026-12-08T14:49:23+00:00",
  "date": "2026-12-08",
  "engine": "rule-based",
  "brief": [],
@@ -83,7 +83,7 @@
    "summary": "Jeveration lets a frozen vision-language model return a whole 512 px image as one decision in a single forward pass, in 78 ms on one H200.",
    "comments": 17,
    "published": "2026-12-08T07:54:20+00:00",
-   "points": 106,
+   "points": 108,
    "also": [],
    "level": "intermediate",
    "concepts": [
@@ -129,19 +129,6 @@
    ]
   },
   {
-   "id": "1d57f0c6bd",
-   "section": "news",
-   "source": "The Verge",
-   "title": "The Verge’s 2026 in review",
-   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
-   "published": "2026-12-08T13:35:49+00:00",
-   "minutes": 1,
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
    "id": "3f1b15fb07",
    "section": "news",
    "source": "The Verge",
@@ -156,6 +143,19 @@
    ]
   },
   {
+   "id": "1d57f0c6bd",
+   "section": "news",
+   "source": "The Verge",
+   "title": "The Verge’s 2026 in review",
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends.",
+   "published": "2026-12-08T13:35:49+00:00",
+   "minutes": 1,
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
    "id": "36b582f52c",
    "section": "news",
    "source": "Hacker News",
@@ -165,7 +165,7 @@
    "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation.",
    "comments": 20,
    "published": "2026-12-08T02:03:23+00:00",
-   "points": 146,
+   "points": 148,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -178,9 +178,9 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "discussion": "https://news.ycombinator.com/item?id=50796504",
    "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 381,
+   "comments": 383,
    "published": "2026-12-07T15:39:06+00:00",
-   "points": 426,
+   "points": 429,
    "also": [],
    "level": "intermediate",
    "concepts": []
@@ -223,21 +223,6 @@
    "published": "2026-12-08T05:00:00+00:00",
    "level": "intermediate",
    "concepts": []
-  },
-  {
-   "id": "5a3da60e49",
-   "section": "blogs",
-   "source": "Import AI",
-   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-   "summary": "New benchmark tests voice cloning in 110 languages: …Phisher’s paradise… How well can AI systems clone voices?",
-   "published": "2026-12-07T14:02:45+00:00",
-   "minutes": 2,
-   "level": "intermediate",
-   "concepts": [
-    "Large Language Model",
-    "Benchmark"
-   ]
   },
   {
    "id": "dbb2285f26",
@@ -311,18 +296,6 @@
    "concepts": []
   },
   {
-   "id": "5cc76b6f65",
-   "section": "blogs",
-   "source": "Import AI",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "summary": "WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics: …Once AI systems are generally good at robots, the singularity will really get going… Researchers with the National…",
-   "published": "2026-11-30T13:31:36+00:00",
-   "minutes": 4,
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
    "id": "44c0526242",
    "section": "blogs",
    "source": "BAIR",
@@ -336,35 +309,38 @@
     "Machine Learning",
     "Large Language Model"
    ]
+  },
+  {
+   "id": "e24bba949e",
+   "section": "blogs",
+   "source": "BAIR",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
+   "published": "2026-12-03T09:00:00+00:00",
+   "minutes": 10,
+   "level": "proficient",
+   "concepts": [
+    "Machine Learning",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "71c7aad5f1",
+   "section": "blogs",
+   "source": "Simon Willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+   "published": "2026-11-28T17:45:40+00:00",
+   "minutes": 4,
+   "level": "intermediate",
+   "concepts": [
+    "Large Language Model"
+   ]
   }
  ],
  "podcasts": [
-  {
-   "id": "de23576704",
-   "section": "podcasts",
-   "source": "Dwarkesh Podcast",
-   "title": "Anthropic & OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "summary": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and…",
-   "published": "2026-12-02T19:23:03+00:00",
-   "minutes": 25,
-   "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "02ec769a04",
-   "section": "podcasts",
-   "source": "Latent Space",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
-   "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now.",
-   "published": "2026-12-04T19:38:29+00:00",
-   "minutes": 75,
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
-   "level": "proficient",
-   "concepts": []
-  },
   {
    "id": "3a43099464",
    "section": "podcasts",
@@ -376,19 +352,6 @@
    "minutes": 62,
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3",
    "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "4292ab1b15",
-   "section": "podcasts",
-   "source": "Latent Space",
-   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "url": "https://latent.space/p/multiply",
-   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient.",
-   "published": "2026-12-07T22:44:03+00:00",
-   "minutes": 91,
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
-   "level": "proficient",
    "concepts": []
   },
   {
@@ -443,7 +406,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11222",
    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 96,
+   "upvotes": 97,
    "level": "proficient",
    "concepts": []
   },
@@ -456,7 +419,7 @@
    "pdf": "https://arxiv.org/pdf/2612.11533",
    "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
    "published": "2026-12-06T19:00:00.000Z",
-   "upvotes": 46,
+   "upvotes": 48,
    "level": "proficient",
    "concepts": [
     "Transformer",
@@ -601,8 +564,7 @@
    "category": "Applications",
    "explainer": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
    "item_ids": [
-    "5cc76b6f65",
-    "4292ab1b15",
+    "e24bba949e",
     "65bdf34714",
     "9e32ff95a6"
    ]
@@ -621,7 +583,7 @@
    "category": "Research",
    "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
    "item_ids": [
-    "5a3da60e49",
+    "e24bba949e",
     "0c68acc743"
    ]
   },
@@ -669,7 +631,7 @@
    ],
    "answer": 3,
    "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_id": "5a3da60e49",
+   "item_id": "e24bba949e",
    "term": "Benchmark"
   },
   {
@@ -714,45 +676,45 @@
   },
   {
    "type": "mcq",
-   "question": "What does “Data Center” mean?",
+   "question": "What does “Zero-shot Learning” mean?",
    "options": [
     "A mechanism that lets a model focus on the most relevant parts of its input when producing each output.",
-    "Running a trained model to produce outputs, as opposed to training it.",
-    "Large facilities filled with servers and AI accelerators.",
-    "A database optimized to store embeddings and quickly find the vectors most similar to a query."
+    "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+    "A model doing a task with no examples (this) or only a few examples in the prompt (this).",
+    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt."
    ],
    "answer": 2,
-   "explanation": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
-   "item_id": "5cc76b6f65",
-   "term": "Data Center"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A model doing a task with no examples (this) or only a few examples in the prompt (this).”",
-   "options": [
-    "Large Language Model",
-    "Zero-shot Learning",
-    "Tool Use",
-    "Semantic Search"
-   ],
-   "answer": 1,
    "explanation": "A model doing a task with no examples (zero-shot) or only a few examples in the prompt (few-shot). This 'in-context learning' needs no weight updates.",
    "item_id": "65bdf34714",
    "term": "Zero-shot Learning"
   },
   {
    "type": "mcq",
-   "question": "What does “Reinforcement Learning” mean?",
+   "question": "Which concept is this? “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
    "options": [
-    "Research into understanding what happens inside neural networks, for example which internal features and circuits produce a given behavior, so models can be audited and trusted.",
-    "Training data generated by models or simulations rather than collected from the real world.",
-    "Humans rank model outputs, a reward model learns those preferences, and the language model is then optimized with RL to produce outputs people prefer.",
-    "A learning paradigm where an agent takes actions in an environment and learns from rewards."
+    "Reinforcement Learning",
+    "Pre-training",
+    "Fine-tuning",
+    "Large Language Model"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
    "item_id": null,
    "term": "Reinforcement Learning"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Diffusion Model” mean?",
+   "options": [
+    "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
+    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.",
+    "Generative models that create video from text or images.",
+    "A neural network, usually a transformer, trained on huge amounts of text to predict the next token."
+   ],
+   "answer": 1,
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": null,
+   "term": "Diffusion Model"
   }
  ],
  "sources": [
@@ -862,8 +824,9 @@
   {
    "name": "Import AI",
    "section": "blogs",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
   },
   {
    "name": "The Gradient",
@@ -874,8 +837,9 @@
   {
    "name": "Latent Space",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/1084089.rss"
   },
   {
    "name": "Practical AI",
@@ -892,8 +856,9 @@
   {
    "name": "Dwarkesh Podcast",
    "section": "podcasts",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/69345.rss"
   },
   {
    "name": "Lex Fridman",

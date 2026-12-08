@@ -4,7 +4,7 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 19,
+  "count": 20,
   "recent": [
    {
     "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
@@ -69,7 +69,7 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 11,
+  "count": 12,
   "recent": [
    {
     "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -109,7 +109,7 @@
   "category": "Policy",
   "definition": "The legal and ethical questions about using copyrighted works to train AI models, which have led to lawsuits and content licensing deals between publishers and AI labs.",
   "first_seen": "2026-12-02",
-  "count": 5,
+  "count": 6,
   "recent": [
    {
     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -419,7 +419,7 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 6,
+  "count": 7,
   "recent": [
    {
     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
@@ -459,7 +459,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 10,
+  "count": 11,
   "recent": [
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -484,7 +484,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 9,
+  "count": 10,
   "recent": [
    {
     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
