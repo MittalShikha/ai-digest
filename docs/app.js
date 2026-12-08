@@ -42,9 +42,10 @@
   // ------------------------------------------------------------ tabs
   const tabs = document.querySelectorAll(".tabs button");
   function showTab(name, push = true) {
+    if (name === "quiz" || name === "progress") name = "learn"; // old links
     tabs.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
     document.querySelectorAll(".tab").forEach((s) => (s.hidden = s.id !== `tab-${name}`));
-    if (name === "progress") renderProgress();
+    if (name === "learn") renderLearn();
     if (push) history.replaceState(null, "", `#${name}`);
     window.scrollTo({ top: 0 });
   }
@@ -69,8 +70,9 @@
   }
   function renderHeader() {
     $("#streak b").textContent = streak();
-    const done = state.quiz[today?.date];
-    $("#quiz-pill").textContent = today && !done?.finished ? today.quiz.length : "";
+    // a dot on My Learning while today's cards or quiz are still to do
+    const todo = today && (!state.quiz[today.date]?.finished || Object.values(state.learned).filter((d) => d === localDate()).length < 3);
+    $("#quiz-pill").classList.toggle("dot", !!todo);
   }
 
   // ------------------------------------------------------------ today
@@ -196,19 +198,31 @@
     else if (t.dataset.open && !state.read[t.dataset.open]) setTimeout(() => toggleRead(t.dataset.open, true), 300);
   });
 
-  // ------------------------------------------------------------ learn
-  // ------------------------------------------------------------ learn: levelled learning path
+  // ------------------------------------------------------------ my learning: cards, quiz and progress on one page
   let curriculum = null;
   const conceptItems = {};  // concept -> today's items that mention it
   const LEVEL_IDS = ["beginner", "intermediate", "proficient"];
+  const DAILY_GOAL = 3;     // concept cards per day
   const levelOf = (id) => curriculum.levels.find((l) => l.id === id) || curriculum.levels[0];
   const conceptsOf = (lvl) => lvl.modules.flatMap((m) => m.concepts);
+  const moduleOf = (lvl, c) => lvl.modules.findIndex((m) => m.concepts.includes(c));
+  const learnedToday = () => Object.values(state.learned).filter((d) => d === localDate()).length;
+  let later = [];       // concepts swiped left during this visit go to the back of the deck
+  let undoTerm = null;  // last concept swiped right, so it can be undone
+  let quizPos = null;   // index of the quiz question on screen
 
-  function conceptRow(c, open) {
+  function quizStats() {
+    const quizzes = Object.entries(state.quiz).filter(([, q]) => q.finished).sort(([a], [b]) => a.localeCompare(b));
+    const total = quizzes.reduce((s, [, q]) => s + q.total, 0);
+    const right = quizzes.reduce((s, [, q]) => s + q.score, 0);
+    return { quizzes, acc: total ? Math.round((100 * right) / total) + "%" : "–" };
+  }
+
+  function conceptRow(c) {
     const learned = !!state.learned[c.term];
     const refs = (conceptItems[c.term] || []).slice(0, 3).map((i) =>
       `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="muted">· ${esc(i.source)}</span></li>`).join("");
-    return `<details class="concept${learned ? " learned" : ""}" data-concept="${esc(c.term)}"${open ? " open" : ""}>
+    return `<details class="concept${learned ? " learned" : ""}" data-concept="${esc(c.term)}">
       <summary><span class="check" aria-hidden="true">${ICON.done}</span><span class="cname">${esc(c.term)}</span>
         ${conceptItems[c.term]?.length ? `<span class="innews" title="Mentioned in today's content">in today's news</span>` : ""}</summary>
       <div class="cbody"><p>${esc(c.explainer)}</p><p class="why"><b>Why it matters:</b> ${esc(c.why)}</p>
@@ -219,20 +233,25 @@
 
   function renderLearn() {
     const el = $("#tab-learn");
-    if (!curriculum) { el.innerHTML = `<div class="empty">Loading your learning path…</div>`; return; }
-    const lvl = levelOf(state.level);
-    const all = conceptsOf(lvl);
-    const done = all.filter((c) => state.learned[c.term]).length;
-    const pct = Math.round((100 * done) / all.length);
-    const idx = LEVEL_IDS.indexOf(lvl.id);
-    const nextLvl = curriculum.levels[idx + 1];
-    const next = all.find((c) => !state.learned[c.term]);
+    if (!curriculum || !today) { el.innerHTML = `<div class="empty">Loading your learning path…</div>`; return; }
+    el.innerHTML = `<div id="lr-top"></div>
+      <section class="lr-sec" id="cards"></section>
+      <section class="lr-sec" id="quiz"></section>
+      <div id="lr-more"></div>`;
+    renderTop(); renderDeck(); renderQuizBox(); renderMore();
+  }
 
-    // Level switcher: a compact button that opens a menu explaining each level
+  // ---- top: level switcher, path progress, today's two goals
+  function renderTop() {
+    const lvl = levelOf(state.level), idx = LEVEL_IDS.indexOf(lvl.id);
+    const all = conceptsOf(lvl), done = all.filter((c) => state.learned[c.term]).length;
+    const lt = learnedToday(), qs = state.quiz[today.date];
+    const answered = qs ? qs.answers.filter((a) => a !== undefined && a !== null).length : 0;
+    const n = today.quiz.length;
     const levelMenu = `<details class="lvlmenu">
       <summary aria-label="Change level"><span class="lvlnum">${idx + 1}</span>${esc(lvl.name)}<span class="chev" aria-hidden="true"></span></summary>
       <div class="lvlpanel" role="menu">
-        <p class="lvlhint">Choose the level that fits you. You can switch anytime; progress in every level is kept.</p>
+        <p class="lvlhint">Pick the level that fits you. Progress in every level is kept.</p>
         ${curriculum.levels.map((l, i) => {
           const cs = conceptsOf(l), d = cs.filter((c) => state.learned[c.term]).length;
           return `<button role="menuitemradio" aria-checked="${l.id === lvl.id}" class="lvlopt" data-level="${l.id}">
@@ -241,74 +260,312 @@
             <span class="lvlprog">${d}/${cs.length}</span></button>`;
         }).join("")}
       </div></details>`;
+    const dots = Array.from({ length: DAILY_GOAL }, (_, i) => `<i class="${i < lt ? "on" : ""}"></i>`).join("");
+    const qdots = today.quiz.map((_, k) => `<i class="${qs && qs.answers[k] !== undefined && qs.answers[k] !== null ? "on" : ""}"></i>`).join("");
+    const cardsDone = lt >= DAILY_GOAL, quizDone = !!qs?.finished;
+    $("#lr-top").innerHTML = `<div class="lr-head">${levelMenu}
+        <div class="prog" title="${done} of ${all.length} ${esc(lvl.name)} concepts learned"><div class="pbar"><span style="width:${Math.round((100 * done) / all.length)}%"></span></div>
+          <span class="count">${done}/${all.length}</span></div></div>
+      <div class="goals">
+        <button class="goal${cardsDone ? " done" : ""}" data-jump="cards">
+          <span class="gi" aria-hidden="true">${cardsDone ? "✓" : "📚"}</span>
+          <span class="gt"><b>Cards</b><span class="dots">${dots}</span></span>
+          <span class="gv">${Math.min(lt, DAILY_GOAL)}/${DAILY_GOAL}</span></button>
+        <button class="goal${quizDone ? " done" : ""}" data-jump="quiz">
+          <span class="gi" aria-hidden="true">${quizDone ? "✓" : "🧩"}</span>
+          <span class="gt"><b>Quiz</b><span class="dots">${qdots}</span></span>
+          <span class="gv">${quizDone ? `${qs.score}/${qs.total}` : `${answered}/${n}`}</span></button>
+      </div>`;
+  }
 
-    // Greeting that tells you where you stand today
-    const hr = new Date().getHours();
-    const hello = hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening";
-    const learnedToday = all.filter((c) => state.learned[c.term] === localDate()).length;
-    const inNewsTodo = all.filter((c) => !state.learned[c.term] && conceptItems[c.term]?.length).length;
-    const st = streak();
-    const status = [
-      done === 0
-        ? `You're starting the <b>${esc(lvl.name)}</b> path: ${all.length} concepts, one at a time.`
-        : done === all.length
-          ? `You've learned all ${all.length} <b>${esc(lvl.name)}</b> concepts.`
-          : `You've learned <b>${done} of ${all.length}</b> ${esc(lvl.name)} concepts${learnedToday ? `, ${learnedToday} of them today` : ""}.`,
-      inNewsTodo ? `${inNewsTodo} concept${inNewsTodo > 1 ? "s" : ""} still ahead on your path ${inNewsTodo > 1 ? "are" : "is"} in today's news.` : "",
-    ].filter(Boolean).join(" ");
-    const nudge = pct >= 80 && nextLvl
-      ? `<div class="nudge"><span>🎉 You've learned ${pct}% of ${esc(lvl.name)}. Ready for ${esc(nextLvl.name)}?</span>
-         <button class="btn" data-level="${nextLvl.id}">Move up to ${esc(nextLvl.name)}</button></div>`
-      : pct === 100 ? `<div class="nudge"><span>🏆 You've completed the whole learning path. Keep up with the daily quiz!</span></div>` : "";
-    const path = lvl.modules.map((m, k) => {
+  // ---- swipeable concept cards
+  function deckOf(lvl) {
+    const todo = conceptsOf(lvl).filter((c) => !state.learned[c.term]);
+    const back = later.map((t) => todo.find((c) => c.term === t)).filter(Boolean);
+    return [...todo.filter((c) => !later.includes(c.term)), ...back];
+  }
+  function cardHtml(c, lvl, k, hint) {
+    const m = moduleOf(lvl, c), refs = conceptItems[c.term] || [];
+    return `<article class="scard${hint ? " hint" : ""}" data-card="${esc(c.term)}" style="--k:${k}"${k ? ' aria-hidden="true"' : ""}>
+      <span class="stamp yes" aria-hidden="true">GOT IT</span><span class="stamp no" aria-hidden="true">LATER</span>
+      <div class="scard-top"><span class="mchip">Module ${m + 1} · ${esc(lvl.modules[m].title)}</span>
+        ${refs.length ? `<span class="innews">in today's news</span>` : ""}</div>
+      <h3>${esc(c.term)}</h3>
+      <p class="ex">${esc(c.explainer)}</p>
+      <div class="why"><b>Why it matters</b>${esc(c.why)}</div>
+      ${refs.length ? `<div class="refs"><b>Spotted today</b>${refs.slice(0, 2).map((i) =>
+        `<a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>`).join("")}</div>` : ""}
+    </article>`;
+  }
+  function renderDeck() {
+    const lvl = levelOf(state.level), all = conceptsOf(lvl), deck = deckOf(lvl);
+    const pct = Math.round((100 * (all.length - deck.length)) / all.length);
+    const nextLvl = curriculum.levels[LEVEL_IDS.indexOf(lvl.id) + 1];
+    const head = `<div class="group-head"><h2>Concept cards</h2><span class="count">${deck.length ? `${deck.length} left in ${esc(lvl.name)}` : ""}</span></div>`;
+    if (!deck.length) {
+      $("#cards").innerHTML = `${head}<div class="deck-done"><div class="big">🏆</div><h3>${esc(lvl.name)} complete</h3>
+        <p class="muted">You've learned all ${all.length} concepts at this level.</p>
+        ${nextLvl ? `<button class="btn" data-level="${nextLvl.id}">Start ${esc(nextLvl.name)} →</button>`
+          : `<p class="muted">That's the whole path. The daily quiz keeps it fresh.</p>`}
+        ${undoTerm ? `<button class="undo" data-undo>↶ Undo</button>` : ""}</div>`;
+      return;
+    }
+    const hint = !state.swipes;
+    const stack = deck.slice(0, 3).map((c, k) => cardHtml(c, lvl, k, hint && k === 0)).reverse().join("");
+    $("#cards").innerHTML = `${head}
+      <div class="deck">${stack}</div>
+      <div class="deck-actions">
+        <button class="swbtn no" data-swipe="-1" title="Not now (←)"><span aria-hidden="true">←</span> Later</button>
+        <button class="undo" data-undo ${undoTerm ? "" : "hidden"} title="Undo">↶</button>
+        <button class="swbtn yes" data-swipe="1" title="I understand this (→)">Got it <span aria-hidden="true">→</span></button>
+      </div>
+      ${pct >= 80 && nextLvl ? `<div class="nudge"><span>🎉 ${pct}% of ${esc(lvl.name)} done. Ready for more?</span>
+        <button class="btn ghost" data-level="${nextLvl.id}">Try ${esc(nextLvl.name)}</button></div>` : ""}`;
+  }
+
+  const topCard = () => $("#cards .scard:not([aria-hidden])");
+  function setCardPos(card, dx) {
+    card.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+    card.style.setProperty("--yes", Math.max(0, Math.min(1, dx / 90)));
+    card.style.setProperty("--no", Math.max(0, Math.min(1, -dx / 90)));
+  }
+  function flyOut(card, dir) {
+    if (card.classList.contains("fly")) return;
+    card.classList.remove("dragging", "hint");
+    card.classList.add("fly");
+    setCardPos(card, dir * (window.innerWidth * 0.9 + 200));
+    setTimeout(() => commitSwipe(card.dataset.card, dir), 260);
+  }
+  function commitSwipe(term, dir) {
+    later = later.filter((t) => t !== term);
+    if (dir > 0) { state.learned[term] = localDate(); markActive(); undoTerm = term; }
+    else { later.push(term); undoTerm = null; }
+    state.swipes = (state.swipes || 0) + 1;
+    save(); renderDeck(); renderTop(); refreshMore(); renderHeader();
+  }
+
+  let drag = null;
+  document.addEventListener("pointerdown", (e) => {
+    const card = e.target.closest(".scard:not([aria-hidden])");
+    if (!card || card.classList.contains("fly") || e.target.closest("a,button") || e.button > 0) return;
+    drag = { card, x: e.clientX, y: e.clientY, dx: 0, id: e.pointerId, live: false };
+  });
+  document.addEventListener("pointermove", (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.live) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag = null; return; } // a scroll, not a swipe
+      if (Math.abs(dx) < 6) return;
+      drag.live = true; drag.card.classList.remove("hint"); drag.card.classList.add("dragging");
+      try { drag.card.setPointerCapture(e.pointerId); } catch (_) {}
+    }
+    drag.dx = dx; setCardPos(drag.card, dx);
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    const { card, dx, live } = drag; drag = null;
+    if (!live) return;
+    if (Math.abs(dx) > 90) flyOut(card, Math.sign(dx));
+    else { card.classList.remove("dragging"); setCardPos(card, 0); }
+  };
+  document.addEventListener("pointerup", endDrag);
+  document.addEventListener("pointercancel", endDrag);
+  document.addEventListener("keydown", (e) => {
+    if ($("#tab-learn").hidden || e.target.closest?.("input,textarea,select,summary")) return;
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const c = topCard(); if (!c) return;
+    e.preventDefault(); flyOut(c, e.key === "ArrowRight" ? 1 : -1);
+  });
+
+  // ---- daily quiz, one question at a time
+  function quizState() {
+    return state.quiz[today.date] ||= { answers: [], finished: false, score: 0, total: today.quiz.length, wrongTerms: [] };
+  }
+  const answeredQ = (qs, k) => qs.answers[k] !== undefined && qs.answers[k] !== null;
+  function renderQuizBox() {
+    const el = $("#quiz"), qs = quizState(), n = today.quiz.length;
+    if (quizPos === null) { quizPos = today.quiz.findIndex((_, k) => !answeredQ(qs, k)); if (quizPos < 0) quizPos = n; }
+    const dots = today.quiz.map((q, k) => `<i class="${answeredQ(qs, k) ? (qs.answers[k] === q.answer ? "ok" : "no") : ""}${k === quizPos ? " cur" : ""}"></i>`).join("");
+    const head = `<div class="group-head"><h2>Daily quiz</h2><span class="qdots" aria-label="Quiz progress">${dots}</span></div>`;
+    if (quizPos >= n) {
+      const round = today.quiz.filter((q, k) => qs.answers[k] === q.answer).length;
+      const missed = [...new Set(today.quiz.filter((q, k) => answeredQ(qs, k) && qs.answers[k] !== q.answer).map((q) => q.term).filter(Boolean))];
+      el.innerHTML = `${head}<div class="score"><div class="big">${round}/${n}</div>
+        <p>${round === n ? "Perfect score! 🎉" : round / n >= .6 ? "Nice work. See you tomorrow for a new one." : "Good practice. A new quiz arrives tomorrow."}</p>
+        ${qs.practice ? `<p class="muted">First try today: ${qs.score}/${qs.total} (that one counts for your stats)</p>` : ""}
+        ${missed.length ? `<p class="lbl">Brush up on</p><div class="row center">${missed.map((t) => `<button class="tag" data-term="${esc(t)}">↺ ${esc(t)}</button>`).join("")}</div>` : ""}
+        <button class="btn ghost" data-retake>Practice again</button></div>`;
+      return;
+    }
+    const q = today.quiz[quizPos], a = qs.answers[quizPos], done = answeredQ(qs, quizPos);
+    const opts = q.options.map((o, j) => {
+      let cls = "opt";
+      if (done && j === q.answer) cls += " correct";
+      else if (done && j === a) cls += " wrong";
+      return `<button class="${cls}" data-q="${quizPos}" data-a="${j}" ${done ? "disabled" : ""}>${esc(o)}</button>`;
+    }).join("");
+    const src = q.item_id && itemsById[q.item_id];
+    const last = today.quiz.every((_, k) => k === quizPos || answeredQ(qs, k));
+    el.innerHTML = `${head}<div class="q">
+      <div class="num">${quizPos + 1} of ${n}${q.type === "tf" ? " · true or false" : ""}</div>
+      <h3>${esc(q.question)}</h3><div class="opts">${opts}</div>
+      ${done ? `<div class="explain"><b class="${a === q.answer ? "ok" : "no"}">${a === q.answer ? "Correct!" : "Not quite."}</b>
+        ${esc(q.explanation)} ${src ? `<a href="${safeUrl(src.url)}" target="_blank" rel="noopener">Source →</a>` : ""}</div>
+        <div class="qnext"><button class="btn" data-qnext>${last ? "See my score" : "Next question"} →</button></div>` : ""}
+      </div>`;
+  }
+
+  // ---- everything else, folded away until needed
+  function renderPath() {
+    const box = $("#lr-path"); if (!box) return;
+    const lvl = levelOf(state.level);
+    box.innerHTML = lvl.modules.map((m, k) => {
       const md = m.concepts.filter((c) => state.learned[c.term]).length;
       return `<div class="module"><div class="mhead"><span>Module ${k + 1} · ${esc(m.title)}</span><span class="count">${md}/${m.concepts.length}</span></div>
-        <div class="list">${m.concepts.map((c) => conceptRow(c, false)).join("")}</div></div>`;
+        <div class="list">${m.concepts.map((c) => conceptRow(c)).join("")}</div></div>`;
     }).join("");
-    const reading = [...(today.news || []), ...(today.blogs || []), ...(today.podcasts || []), ...(today.papers || [])]
-      .filter((i) => i.level === lvl.id);
+    const all = conceptsOf(lvl);
+    const c = $("#lr-path-count"); if (c) c.textContent = `${all.filter((x) => state.learned[x.term]).length}/${all.length}`;
+  }
 
-    const terms = today.terms.map((t) => {
-      const refs = (t.item_ids || []).map((id) => itemsById[id]).filter(Boolean)
-        .map((i) => `<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="muted">· ${esc(i.source)}</span></li>`).join("");
-      return `<div class="term" data-termcard="${esc(t.term.toLowerCase())}">
-        <div class="cat">${esc(t.category)}</div><h3>${esc(t.term)}</h3><p>${esc(t.explainer)}</p>
-        ${refs ? `<ul>${refs}</ul>` : ""}</div>`;
+  function renderMore() {
+    const lvl = levelOf(state.level);
+    const reading = [...today.news, ...today.blogs, ...today.podcasts, ...today.papers].filter((i) => i.level === lvl.id);
+    const { quizzes, acc } = quizStats();
+    const weekAgo = shiftDay(localDate(), -6);
+    const thisWeek = Object.values(state.read).filter((r) => r.date >= weekAgo).length;
+    const days = new Set(state.days), t = localDate();
+    const cal = Array.from({ length: 28 }, (_, i) => {
+      const d = shiftDay(t, i - 27);
+      return `<div class="${days.has(d) ? "on" : ""}${d === t ? " today" : ""}" title="${d}"></div>`;
     }).join("");
+    const last = quizzes.slice(-14);
+    const bars = last.length ? `<div class="bars">${last.map(([d, q]) =>
+      `<div class="bar" style="height:${Math.max(3, (100 * q.score) / q.total)}%" title="${d}: ${q.score}/${q.total}"><span>${d.slice(8)}</span></div>`).join("")}</div>` : "";
+    const weak = {};
+    quizzes.forEach(([, q]) => (q.wrongTerms || []).forEach((w) => (weak[w] = (weak[w] || 0) + 1)));
+    const weakList = Object.entries(weak).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    const saved = Object.entries(state.saved).sort(([, a], [, b]) => b.date.localeCompare(a.date));
+    const health = today.sources || [], bad = health.filter((h) => !h.ok);
+    const chev = `<span class="chev" aria-hidden="true"></span>`;
 
-    const nextMod = next ? lvl.modules.findIndex((m) => m.concepts.includes(next)) : -1;
-    el.innerHTML = `<section class="hero">
-        <div class="hero-top"><h2>${hello} 👋</h2>${levelMenu}</div>
-        ${st ? `<span class="streakchip">🔥 ${st}-day streak</span>` : ""}
-        <p class="status">${status}</p>
-        <div class="prog"><div class="pbar"><span style="width:${pct}%"></span></div><span class="count">${pct}%</span></div>
-        ${nudge}</section>
-      ${next ? `<div class="group"><div class="group-head"><h2>Your next concept</h2></div>
-        <p class="nexthint">Concept ${all.indexOf(next) + 1} of ${all.length} · Module ${nextMod + 1}: ${esc(lvl.modules[nextMod].title)}${conceptItems[next.term]?.length ? ` · <span class="innews">in today's news</span>` : ""}<br>
-        Read it, then mark it as learned to move on to the next one.</p>
-        <div class="list upnext">${conceptRow(next, true)}</div></div>` : ""}
-      <div class="group"><div class="group-head"><h2>Your learning path</h2><span class="count">${esc(lvl.name)}</span></div>${path}</div>
-      ${section("reading-" + lvl.id, `Reading at your level`, reading)
-        || `<div class="group"><div class="group-head"><h2>Reading at your level</h2></div><p class="muted">No ${esc(lvl.name.toLowerCase())} items today. Check back tomorrow, or try another level.</p></div>`}
-      <div class="group"><div class="group-head"><h2>Concepts in today's content</h2></div><div class="cards">${terms}</div></div>
-      <details class="group glossary-box"><summary><h2>Glossary</h2><span class="count">${Object.keys(glossary).length} terms seen so far</span></summary>
-        <input class="search" id="gl-search" type="search" placeholder="Search terms…" aria-label="Search glossary">
-        <div class="cards" id="gl-list" style="margin-top:10px"></div></details>`;
+    $("#lr-more").innerHTML = `
+      <details class="fold"><summary><span>📚 All ${esc(lvl.name)} concepts</span><span class="count" id="lr-path-count"></span>${chev}</summary>
+        <div id="lr-path" class="fold-body"></div></details>
+      <details class="fold"><summary><span>📖 Today's reading at your level</span><span class="count">${reading.length}</span>${chev}</summary>
+        <div class="fold-body">${section("reading-" + lvl.id, "Reading", reading)
+          || `<p class="muted">No ${esc(lvl.name.toLowerCase())} items today. Check back tomorrow, or try another level.</p>`}</div></details>
+      <details class="fold"><summary><span>📈 Your activity</span><span class="count">🔥 ${streak()} · best ${longestStreak()}</span>${chev}</summary>
+        <div class="fold-body">
+          <div class="minis"><div><b>${thisWeek}</b><span>read this week</span></div><div><b>${acc}</b><span>quiz accuracy</span></div>
+            <div><b>${Object.keys(state.learned).length}</b><span>concepts learned</span></div></div>
+          <div class="activity"><div><p class="lbl">Last 4 weeks</p><div class="cal">${cal}</div></div>
+            ${bars ? `<div class="grow"><p class="lbl">Quiz scores</p>${bars}</div>` : ""}</div>
+          ${weakList.length ? `<p class="lbl">Missed in quizzes</p><div class="row">${weakList.map(([w, k]) =>
+            `<button class="tag" data-term="${esc(w)}">${esc(w)} · ${k}×</button>`).join("")}</div>` : ""}
+        </div></details>
+      <details class="fold"><summary><span>★ Saved for later</span><span class="count">${saved.length}</span>${chev}</summary>
+        <div class="fold-body">${saved.length ? `<ul class="saved">${saved.map(([id, s]) => `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+          <span class="muted">· ${esc(s.source)}</span> <button class="act" data-unsave="${esc(id)}">remove</button></li>`).join("")}</ul>`
+          : `<p class="muted">Tap the bookmark on any story to keep it here.</p>`}</div></details>
+      <details class="fold glossary-box"><summary><span>🔤 Glossary</span><span class="count">${Object.keys(glossary).length}</span>${chev}</summary>
+        <div class="fold-body"><input class="search" id="gl-search" type="search" placeholder="Search terms…" aria-label="Search glossary">
+        <div class="cards" id="gl-list" style="margin-top:10px"></div></div></details>
+      <details class="fold"><summary><span>⚙️ Backup &amp; sources</span><span class="count">${health.length - bad.length}/${health.length} sources OK</span>${chev}</summary>
+        <div class="fold-body"><p class="muted" style="margin-top:0">Your progress lives only in this browser. Export it to keep a copy or move it to another device.</p>
+          <div class="tools"><button class="btn ghost" id="export">Export progress</button>
+            <label class="btn ghost">Import progress<input type="file" id="import" accept="application/json" hidden></label></div>
+          <p class="lbl">Sources · updated ${esc(ago(today.generated_at))}</p>
+          <ul class="health">${health.map((h) => `<li class="${h.ok ? "" : "bad"}" title="${esc(h.error || "")}">${h.ok ? "✓" : "✗"} ${esc(h.name)} <span class="muted">${h.ok ? h.count : esc((h.error || "").slice(0, 40))}</span></li>`).join("")}</ul>
+        </div></details>`;
+
+    renderPath();
     renderGlossary("");
     $("#gl-search").addEventListener("input", (e) => renderGlossary(e.target.value));
+    $("#lr-more").querySelectorAll("[data-unsave]").forEach((b) => b.addEventListener("click", () => {
+      delete state.saved[b.dataset.unsave]; save(); refreshMore(); renderToday();
+    }));
+    $("#export").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `ai-digest-progress-${localDate()}.json` });
+      a.click(); URL.revokeObjectURL(a.href);
+    });
+    $("#import").addEventListener("change", async (e) => {
+      try {
+        const incoming = JSON.parse(await e.target.files[0].text());
+        state.read = { ...incoming.read, ...state.read };
+        state.saved = { ...incoming.saved, ...state.saved };
+        state.quiz = { ...incoming.quiz, ...state.quiz };
+        state.days = [...new Set([...(incoming.days || []), ...state.days])].sort();
+        state.learned = { ...incoming.learned, ...state.learned };
+        save(); renderAll(); alert("Progress imported and merged.");
+      } catch (err) { alert("That file doesn't look like an AI Digest export."); }
+    });
+  }
+
+  // re-render the folded sections but keep the ones you opened open
+  function refreshMore() {
+    const folds = [...document.querySelectorAll("#lr-more > .fold")];
+    const open = folds.map((d) => d.open);
+    const rows = [...document.querySelectorAll("#lr-path details[open]")].map((d) => d.dataset.concept);
+    const q = $("#gl-search")?.value || "";
+    renderMore();
+    document.querySelectorAll("#lr-more > .fold").forEach((d, i) => (d.open = !!open[i]));
+    document.querySelectorAll("#lr-path [data-concept]").forEach((d) => { if (rows.includes(d.dataset.concept)) d.open = true; });
+    if (q) { $("#gl-search").value = q; renderGlossary(q); }
   }
 
   document.addEventListener("click", (e) => {
     document.querySelectorAll("details.lvlmenu[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
     const lv = e.target.closest("[data-level]");
-    if (lv) { state.level = lv.dataset.level; save(); renderLearn(); $("#tab-learn").scrollIntoView({ block: "start" }); window.scrollTo({ top: 0 }); return; }
+    if (lv) { state.level = lv.dataset.level; later = []; undoTerm = null; save(); renderLearn(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    const jump = e.target.closest("[data-jump]");
+    if (jump) { document.getElementById(jump.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    const sw = e.target.closest("[data-swipe]");
+    if (sw) { const c = topCard(); if (c) flyOut(c, +sw.dataset.swipe); return; }
+    if (e.target.closest("[data-undo]")) {
+      if (undoTerm) { delete state.learned[undoTerm]; undoTerm = null; save(); renderDeck(); renderTop(); refreshMore(); }
+      return;
+    }
     const ln = e.target.closest("[data-learn]");
     if (ln) {
       const term = ln.dataset.learn;
-      const fromNext = !!ln.closest(".upnext");
       if (state.learned[term]) delete state.learned[term]; else { state.learned[term] = localDate(); markActive(); }
-      save(); renderLearn(); renderHeader();
-      if (fromNext) $(".upnext")?.closest(".group")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      save(); refreshMore(); renderDeck(); renderTop(); renderHeader();
+      const row = [...document.querySelectorAll("#lr-path [data-concept]")].find((d) => d.dataset.concept === term);
+      if (row) row.open = true;
+      return;
+    }
+    const b = e.target.closest("[data-q]");
+    if (b && !b.disabled) {
+      const qs = quizState(), i = +b.dataset.q, a = +b.dataset.a;
+      qs.answers[i] = a;
+      if (!qs.practice) {
+        const q = today.quiz[i];
+        if (a !== q.answer && q.term && !qs.wrongTerms.includes(q.term)) qs.wrongTerms.push(q.term);
+        if (today.quiz.every((_, k) => answeredQ(qs, k))) {
+          qs.finished = true;
+          qs.score = today.quiz.filter((q, k) => qs.answers[k] === q.answer).length;
+          qs.total = today.quiz.length;
+          markActive();
+        }
+      }
+      save(); renderQuizBox(); renderTop(); renderHeader();
+      if (qs.finished && !qs.practice) refreshMore();
+      return;
+    }
+    if (e.target.closest("[data-qnext]")) {
+      const qs = quizState(), n = today.quiz.length;
+      let k = quizPos + 1;
+      while (k < n && answeredQ(qs, k)) k++;
+      if (k >= n) { const first = today.quiz.findIndex((_, j) => !answeredQ(qs, j)); k = first < 0 ? n : first; }
+      quizPos = k; renderQuizBox();
+      const top = $("#quiz").getBoundingClientRect().top;
+      if (top < 60) $("#quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    if (e.target.closest("[data-retake]")) {
+      const qs = quizState(); qs.practice = true; qs.answers = []; quizPos = 0; save(); renderQuizBox(); renderTop();
     }
   });
 
@@ -323,10 +580,12 @@
       ${g.recent?.length ? `<ul>${g.recent.map((r) => `<li><a href="${safeUrl(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="muted">${esc(r.date)}</span></li>`).join("")}</ul>` : ""}
       </details>`).join("") || `<p class="muted">No matching terms.</p>`;
   }
+  // Open a term: the concept in your path if it's there, otherwise its glossary entry.
   function focusTerm(name) {
     const key = name.toLowerCase();
-    let el = document.querySelector(`[data-termcard="${CSS.escape(key)}"]`);
-    if (!el) {
+    let el = [...document.querySelectorAll("#lr-path [data-concept]")].find((d) => d.dataset.concept.toLowerCase() === key);
+    if (el) { el.closest("details.fold").open = true; el.open = true; }
+    else {
       const box = $(".glossary-box"); if (box) box.open = true;
       $("#gl-search").value = name; renderGlossary(name);
       el = $("#gl-list details"); if (el) el.open = true;
@@ -334,139 +593,9 @@
     if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
   }
 
-  // ------------------------------------------------------------ quiz
-  function quizState() {
-    return state.quiz[today.date] ||= { answers: [], finished: false, score: 0, total: today.quiz.length, wrongTerms: [] };
-  }
-  function renderQuiz() {
-    const el = $("#tab-quiz");
-    const qs = quizState();
-    const qHtml = today.quiz.map((q, i) => {
-      const a = qs.answers[i];
-      const answered = a !== undefined && a !== null;
-      const opts = q.options.map((o, j) => {
-        let cls = "opt";
-        if (answered && j === q.answer) cls += " correct";
-        else if (answered && j === a) cls += " wrong";
-        return `<button class="${cls}" data-q="${i}" data-a="${j}" ${answered ? "disabled" : ""}>${esc(o)}</button>`;
-      }).join("");
-      const src = q.item_id && itemsById[q.item_id];
-      const exp = answered ? `<div class="explain"><b class="${a === q.answer ? "ok" : "no"}">${a === q.answer ? "Correct!" : "Not quite."}</b>
-        ${esc(q.explanation)} ${src ? `<a href="${safeUrl(src.url)}" target="_blank" rel="noopener">Source →</a>` : ""}</div>` : "";
-      return `<div class="q"><div class="num">Question ${i + 1} of ${today.quiz.length}${q.type === "tf" ? " · true / false" : ""}</div>
-        <h3>${esc(q.question)}</h3><div class="opts">${opts}</div>${exp}</div>`;
-    }).join("");
-    const score = qs.finished
-      ? `<div class="score"><div class="big">${qs.score}/${qs.total}</div>
-         <p>${qs.score === qs.total ? "Perfect score! 🎉" : qs.score / qs.total >= .6 ? "Nice work — keep the streak going." : "Good practice. Review the Learn tab and try again tomorrow."}</p>
-         <button class="btn ghost" id="retake">Practice again (first score is kept)</button></div>` : "";
-    el.innerHTML = `<h2>🧩 Daily quiz <span class="count">${esc(today.date)} · ${esc(today.engine)}</span></h2>
-      ${score}<div class="cards" style="margin-top:10px">${qHtml}</div>`;
-    $("#retake")?.addEventListener("click", () => { qs.practice = true; qs.answers = []; save(); renderQuiz(); });
-  }
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-q]");
-    if (!b || b.disabled) return;
-    const qs = quizState(), i = +b.dataset.q, a = +b.dataset.a;
-    qs.answers[i] = a;
-    if (!qs.practice) {
-      const q = today.quiz[i];
-      if (a !== q.answer) {
-        const text = (q.question + " " + q.options.join(" ")).toLowerCase();
-        today.terms.forEach((t) => { if (text.includes(t.term.toLowerCase()) && !qs.wrongTerms.includes(t.term)) qs.wrongTerms.push(t.term); });
-      }
-      if (today.quiz.every((_, k) => qs.answers[k] !== undefined && qs.answers[k] !== null)) {
-        qs.finished = true;
-        qs.score = today.quiz.filter((q, k) => qs.answers[k] === q.answer).length;
-        qs.total = today.quiz.length;
-        markActive();
-      }
-    }
-    save(); renderQuiz(); renderHeader();
-    if (qs.finished && !qs.practice) $("#tab-quiz .score")?.scrollIntoView({ behavior: "smooth" });
-  });
-
-  // ------------------------------------------------------------ progress
-  function renderProgress() {
-    if (!today) return;
-    const el = $("#tab-progress");
-    const reads = Object.values(state.read);
-    const weekAgo = shiftDay(localDate(), -6);
-    const thisWeek = reads.filter((r) => r.date >= weekAgo).length;
-    const quizzes = Object.entries(state.quiz).filter(([, q]) => q.finished).sort(([a], [b]) => a.localeCompare(b));
-    const totalQ = quizzes.reduce((s, [, q]) => s + q.total, 0);
-    const right = quizzes.reduce((s, [, q]) => s + q.score, 0);
-    const acc = totalQ ? Math.round((100 * right) / totalQ) + "%" : "–";
-
-    // last 28 days calendar, aligned so each row is a week ending today
-    const days = new Set(state.days), t = localDate();
-    const cal = Array.from({ length: 28 }, (_, i) => {
-      const d = shiftDay(t, i - 27);
-      return `<div class="${days.has(d) ? "on" : ""}${d === t ? " today" : ""}" title="${d}"></div>`;
-    }).join("");
-
-    const last = quizzes.slice(-14);
-    const bars = last.length ? `<div class="bars">${last.map(([d, q]) =>
-      `<div class="bar" style="height:${Math.max(3, (100 * q.score) / q.total)}%" title="${d}: ${q.score}/${q.total}"><span>${d.slice(8)}</span></div>`).join("")}</div>`
-      : `<p class="muted">Finish a daily quiz to see your accuracy trend.</p>`;
-
-    const weak = {};
-    quizzes.forEach(([, q]) => (q.wrongTerms || []).forEach((w) => (weak[w] = (weak[w] || 0) + 1)));
-    const weakList = Object.entries(weak).sort((a, b) => b[1] - a[1]).slice(0, 8);
-
-    const saved = Object.entries(state.saved).sort(([, a], [, b]) => b.date.localeCompare(a.date));
-    const health = today.sources || [];
-    const bad = health.filter((h) => !h.ok);
-
-    el.innerHTML = `<h2>📈 Your habit</h2>
-      <div class="stats">
-        <div class="stat"><div class="v">🔥 ${streak()}</div><div class="l">current streak</div></div>
-        <div class="stat"><div class="v">${longestStreak()}</div><div class="l">longest streak</div></div>
-        <div class="stat"><div class="v">${thisWeek}</div><div class="l">read / listened this week</div></div>
-        <div class="stat"><div class="v">${acc}</div><div class="l">quiz accuracy (${quizzes.length} quizzes)</div></div>
-      </div>
-      <h2>🗓️ Last 4 weeks</h2><div class="cal">${cal}</div>
-      <h2>🎯 Quiz scores</h2>${bars}
-      <h2>🔁 Review these topics</h2>
-      ${weakList.length ? `<div class="row">${weakList.map(([w, n]) => `<button class="tag" data-term="${esc(w)}">${esc(w)} · missed ${n}×</button>`).join("")}</div>`
-        : `<p class="muted">Topics you miss in quizzes will show up here.</p>`}
-      <h2>★ Saved for later <span class="count">${saved.length}</span></h2>
-      ${saved.length ? `<ul class="list">${saved.map(([id, s]) => `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
-        <span class="muted">· ${esc(s.source)}</span> <button class="act" data-unsave="${esc(id)}">remove</button></li>`).join("")}</ul>`
-        : `<p class="muted">Tap ☆ Save on any card to keep it here.</p>`}
-      <h2>💾 Your data</h2>
-      <p class="muted" style="margin-top:0">Progress is stored only in this browser. Export it to back it up or move it to another device.</p>
-      <div class="tools"><button class="btn ghost" id="export">Export progress</button>
-        <label class="btn ghost">Import progress<input type="file" id="import" accept="application/json" hidden></label></div>
-      <h2>🩺 Source health <span class="count">${health.length - bad.length}/${health.length} OK · updated ${esc(ago(today.generated_at))}</span></h2>
-      <ul class="health">${health.map((h) => `<li class="${h.ok ? "" : "bad"}" title="${esc(h.error || "")}">${h.ok ? "✓" : "✗"} ${esc(h.name)} <span class="muted">${h.ok ? h.count : esc((h.error || "").slice(0, 40))}</span></li>`).join("")}</ul>`;
-
-    el.querySelectorAll("[data-unsave]").forEach((b) => b.addEventListener("click", () => {
-      delete state.saved[b.dataset.unsave]; save(); renderProgress(); renderToday();
-    }));
-    $("#export").addEventListener("click", () => {
-      const blob = new Blob([JSON.stringify(state, null, 1)], { type: "application/json" });
-      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `ai-digest-progress-${localDate()}.json` });
-      a.click(); URL.revokeObjectURL(a.href);
-    });
-    $("#import").addEventListener("change", async (e) => {
-      try {
-        const incoming = JSON.parse(await e.target.files[0].text());
-        // merge rather than overwrite
-        state.read = { ...incoming.read, ...state.read };
-        state.saved = { ...incoming.saved, ...state.saved };
-        state.quiz = { ...incoming.quiz, ...state.quiz };
-        state.days = [...new Set([...(incoming.days || []), ...state.days])].sort();
-        state.learned = { ...incoming.learned, ...state.learned };
-        save(); renderAll(); alert("Progress imported and merged.");
-      } catch (err) { alert("That file doesn't look like an AI Digest export."); }
-    });
-  }
-
   // ------------------------------------------------------------ boot
   function renderAll() {
-    renderToday(); renderLearn(); renderQuiz(); renderHeader();
-    if (!$("#tab-progress").hidden) renderProgress();
+    renderToday(); renderLearn(); renderHeader();
   }
 
   async function load() {
@@ -494,6 +623,7 @@
     renderAll();
     const hash = location.hash.slice(1);
     if (["today", "podcasts", "learn", "quiz", "progress"].includes(hash)) showTab(hash, false);
+    if (hash === "quiz") $("#quiz")?.scrollIntoView();
   }
   hookMini();
   load();
