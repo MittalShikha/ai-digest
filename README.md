@@ -52,6 +52,16 @@ cd docs && python -m http.server 8000
 
 To test without network access: `python tests/make_fixtures.py fixtures && python scripts/build_digest.py --offline fixtures`.
 
+## Storage
+
+The repo stays small (about 4–5 MB of Git history a year):
+- `docs/data/today.json` is replaced every day.
+- `quiz_history.json` keeps 14 days and `seen.json` keeps 7 days.
+- `glossary.json` grows only by new terms, with at most 6 links each.
+- `seen.json` records which stories were already shown, so repeats from earlier days drop to the bottom of the ranking.
+- Reading progress lives in each visitor's browser, never in the repo.
+- Keep binary files (like `docs/og.png`) small and rarely changed, because Git keeps every version.
+
 ## Notes
 
 - Only titles, short summaries and links are shown. Full content stays on the publishers' sites.

@@ -392,6 +392,35 @@ def tag_levels(items: list[dict]) -> None:
         it.pop("_src_level", None)
 
 
+# ---------------------------------------------------------------- repeats across days
+SEEN_DAYS = 7
+REPEAT_PENALTY = 8.0   # enough to push a repeat below fresh stories, not enough to hide a huge one
+SEEN: dict = {}        # item id -> {"date": first shown, "title": ...}; loaded in main()
+
+
+def load_seen(path: Path) -> dict:
+    data = json.loads(path.read_text()) if path.exists() else {}
+    cutoff = (NOW.date() - timedelta(days=SEEN_DAYS)).isoformat()
+    return {k: v for k, v in data.items() if v.get("date", "") >= cutoff}
+
+
+def is_repeat(it: dict) -> bool:
+    """Shown on an earlier day: same link, or a headline that is nearly the same."""
+    today = NOW.date().isoformat()
+    prev = SEEN.get(it["id"])
+    if prev and prev["date"] < today:
+        return True
+    toks = title_tokens(it["title"])
+    return any(v["date"] < today and similar(toks, title_tokens(v["title"])) for v in SEEN.values())
+
+
+def remember(items: list[dict], path: Path) -> None:
+    today = NOW.date().isoformat()
+    for it in items:
+        SEEN.setdefault(it["id"], {"date": today, "title": it["title"]})
+    path.write_text(json.dumps(dict(sorted(SEEN.items(), key=lambda kv: kv[1]["date"])), ensure_ascii=False, indent=0))
+
+
 # ---------------------------------------------------------------- ranking
 def age_hours(item) -> float:
     try:
@@ -435,7 +464,7 @@ def rank_news(items: list[dict], window_h: int, limit: int) -> list[dict]:
         if hn and rep["source"] != "Hacker News":
             rep["discussion"] = next((i.get("discussion") for i in c if i.get("discussion")), None)
         score = (10 * 0.5 ** (age_hours(rep) / 18) + 3 * (len({i["source"] for i in c}) - 1)
-                 + min(hn, 1000) / 150 + relevance(rep))
+                 + min(hn, 1000) / 150 + relevance(rep) - REPEAT_PENALTY * is_repeat(rep))
         scored.append((score, rep))
     scored.sort(key=lambda x: -x[0])
     return pick_diverse([s[1] for s in scored], limit, per_source=3)
@@ -443,7 +472,9 @@ def rank_news(items: list[dict], window_h: int, limit: int) -> list[dict]:
 
 def rank_recent(items: list[dict], window_days: int, limit: int, per_source: int, key=None) -> list[dict]:
     items = [i for i in dedupe(items) if age_hours(i) <= window_days * 24]
-    items.sort(key=key or (lambda i: -(6 * 0.5 ** (age_hours(i) / 96) + relevance(i))))
+    base = key or (lambda i: -(6 * 0.5 ** (age_hours(i) / 96) + relevance(i)))
+    # Repeats from earlier days sort after everything fresh
+    items.sort(key=lambda i: (is_repeat(i), base(i)))
     return pick_diverse(items, limit, per_source)
 
 
@@ -538,6 +569,9 @@ def main() -> int:
                 health.append({"name": src["name"], "section": section, "ok": False, "count": 0, "error": msg})
                 print(f"  ✗ {section:8} {src['name']}: {msg}")
 
+    global SEEN
+    seen_path = DATA_DIR / "seen.json"
+    SEEN = load_seen(seen_path)
     digest = {
         "news": rank_news(raw["news"], st.get("news_window_hours", 36), st.get("news_limit", 12)),
         "blogs": rank_recent(raw["blogs"], st.get("blog_window_days", 10), st.get("blog_limit", 6), 2),
@@ -552,6 +586,8 @@ def main() -> int:
         for it in all_items:
             it["summary"] = make_lead(it.get("summary", "")) or FINAL_LEAD[it["section"]].format(source=it["source"])
     tag_levels(all_items)
+    if not args.offline:
+        remember(all_items, seen_path)
     items_by_id = {i["id"]: i for i in all_items}
 
     if not all_items:
