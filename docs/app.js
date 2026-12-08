@@ -228,8 +228,34 @@
     const nextLvl = curriculum.levels[idx + 1];
     const next = all.find((c) => !state.learned[c.term]);
 
-    const picker = `<div class="seg" role="radiogroup" aria-label="Your level">${curriculum.levels.map((l, i) =>
-      `<button role="radio" aria-checked="${l.id === lvl.id}" data-level="${l.id}"><b>${i + 1}</b> ${esc(l.name)}</button>`).join("")}</div>`;
+    // Level switcher: a compact button that opens a menu explaining each level
+    const levelMenu = `<details class="lvlmenu">
+      <summary aria-label="Change level"><span class="lvlnum">${idx + 1}</span>${esc(lvl.name)}<span class="chev" aria-hidden="true"></span></summary>
+      <div class="lvlpanel" role="menu">
+        <p class="lvlhint">Choose the level that fits you. You can switch anytime; progress in every level is kept.</p>
+        ${curriculum.levels.map((l, i) => {
+          const cs = conceptsOf(l), d = cs.filter((c) => state.learned[c.term]).length;
+          return `<button role="menuitemradio" aria-checked="${l.id === lvl.id}" class="lvlopt" data-level="${l.id}">
+            <span class="lvlnum">${i + 1}</span>
+            <span class="lvltext"><b>${esc(l.name)}${l.id === lvl.id ? ' <em>Current</em>' : ""}</b><small>${esc(l.audience || l.goal)}</small></span>
+            <span class="lvlprog">${d}/${cs.length}</span></button>`;
+        }).join("")}
+      </div></details>`;
+
+    // Greeting that tells you where you stand today
+    const hr = new Date().getHours();
+    const hello = hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening";
+    const learnedToday = all.filter((c) => state.learned[c.term] === localDate()).length;
+    const inNewsTodo = all.filter((c) => !state.learned[c.term] && conceptItems[c.term]?.length).length;
+    const st = streak();
+    const status = [
+      done === 0
+        ? `You're starting the <b>${esc(lvl.name)}</b> path: ${all.length} concepts, one at a time.`
+        : done === all.length
+          ? `You've learned all ${all.length} <b>${esc(lvl.name)}</b> concepts.`
+          : `You've learned <b>${done} of ${all.length}</b> ${esc(lvl.name)} concepts${learnedToday ? `, ${learnedToday} of them today` : ""}.`,
+      inNewsTodo ? `${inNewsTodo} concept${inNewsTodo > 1 ? "s" : ""} still ahead on your path ${inNewsTodo > 1 ? "are" : "is"} in today's news.` : "",
+    ].filter(Boolean).join(" ");
     const nudge = pct >= 80 && nextLvl
       ? `<div class="nudge"><span>🎉 You've learned ${pct}% of ${esc(lvl.name)}. Ready for ${esc(nextLvl.name)}?</span>
          <button class="btn" data-level="${nextLvl.id}">Move up to ${esc(nextLvl.name)}</button></div>`
@@ -250,12 +276,17 @@
         ${refs ? `<ul>${refs}</ul>` : ""}</div>`;
     }).join("");
 
-    el.innerHTML = `<section class="levelbox">
-        <div class="group-head"><h2>Your level</h2></div>${picker}
-        <p class="goal">${esc(lvl.goal)}</p>
-        <div class="prog"><div class="pbar"><span style="width:${pct}%"></span></div><span class="count">${done}/${all.length} concepts learned</span></div>
+    const nextMod = next ? lvl.modules.findIndex((m) => m.concepts.includes(next)) : -1;
+    el.innerHTML = `<section class="hero">
+        <div class="hero-top"><h2>${hello} 👋</h2>${levelMenu}</div>
+        ${st ? `<span class="streakchip">🔥 ${st}-day streak</span>` : ""}
+        <p class="status">${status}</p>
+        <div class="prog"><div class="pbar"><span style="width:${pct}%"></span></div><span class="count">${pct}%</span></div>
         ${nudge}</section>
-      ${next ? `<div class="group"><div class="group-head"><h2>Up next</h2></div><div class="list upnext">${conceptRow(next, true)}</div></div>` : ""}
+      ${next ? `<div class="group"><div class="group-head"><h2>Your next concept</h2></div>
+        <p class="nexthint">Concept ${all.indexOf(next) + 1} of ${all.length} · Module ${nextMod + 1}: ${esc(lvl.modules[nextMod].title)}${conceptItems[next.term]?.length ? ` · <span class="innews">in today's news</span>` : ""}<br>
+        Read it, then mark it as learned to move on to the next one.</p>
+        <div class="list upnext">${conceptRow(next, true)}</div></div>` : ""}
       <div class="group"><div class="group-head"><h2>Your learning path</h2><span class="count">${esc(lvl.name)}</span></div>${path}</div>
       ${section("reading-" + lvl.id, `Reading at your level`, reading)
         || `<div class="group"><div class="group-head"><h2>Reading at your level</h2></div><p class="muted">No ${esc(lvl.name.toLowerCase())} items today. Check back tomorrow, or try another level.</p></div>`}
@@ -268,13 +299,16 @@
   }
 
   document.addEventListener("click", (e) => {
+    document.querySelectorAll("details.lvlmenu[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
     const lv = e.target.closest("[data-level]");
     if (lv) { state.level = lv.dataset.level; save(); renderLearn(); $("#tab-learn").scrollIntoView({ block: "start" }); window.scrollTo({ top: 0 }); return; }
     const ln = e.target.closest("[data-learn]");
     if (ln) {
       const term = ln.dataset.learn;
+      const fromNext = !!ln.closest(".upnext");
       if (state.learned[term]) delete state.learned[term]; else { state.learned[term] = localDate(); markActive(); }
       save(); renderLearn(); renderHeader();
+      if (fromNext) $(".upnext")?.closest(".group")?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   });
 

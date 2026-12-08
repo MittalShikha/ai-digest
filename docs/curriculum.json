@@ -195,7 +195,8 @@
       }
      ]
     }
-   ]
+   ],
+   "audience": "New to AI? Start here. No technical background needed."
   },
   {
    "id": "intermediate",
@@ -416,7 +417,8 @@
       }
      ]
     }
-   ]
+   ],
+   "audience": "You know the basics and want to understand how AI products are built."
   },
   {
    "id": "proficient",
@@ -633,7 +635,8 @@
       }
      ]
     }
-   ]
+   ],
+   "audience": "You build or study AI and want the technical depth."
   }
  ]
 }
