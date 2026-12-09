@@ -4,8 +4,28 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 21,
+  "count": 22,
   "recent": [
+   {
+    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "url": "https://huggingface.co/papers/2612.12838",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "url": "https://huggingface.co/papers/2612.13675",
+    "date": "2026-12-09"
+   },
    {
     "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
@@ -15,29 +35,9 @@
     "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
     "url": "https://huggingface.co/papers/2612.10884",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Nanolize Code with Agents",
-    "url": "https://huggingface.co/papers/2612.10354",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
-    "url": "https://huggingface.co/papers/2612.11071",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -134,8 +134,18 @@
   "category": "Infrastructure",
   "definition": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
   "first_seen": "2026-12-04",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "url": "https://huggingface.co/papers/2612.11567",
+    "date": "2026-12-09"
+   },
    {
     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
@@ -152,7 +162,7 @@
     "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-09"
  },
  "diffusion model": {
   "term": "Diffusion Model",
@@ -208,6 +218,26 @@
    }
   ],
   "last_seen": "2026-12-02"
+ },
+ "foundation model": {
+  "term": "Foundation Model",
+  "category": "Models",
+  "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
+  "first_seen": "2026-12-09",
+  "count": 1,
+  "recent": [
+   {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "url": "https://huggingface.co/papers/2612.13675",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "url": "https://huggingface.co/papers/2612.12434",
+    "date": "2026-12-09"
+   }
+  ],
+  "last_seen": "2026-12-09"
  },
  "gpu": {
   "term": "GPU",
@@ -384,8 +414,13 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "url": "https://huggingface.co/papers/2612.13675",
+    "date": "2026-12-09"
+   },
    {
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -412,7 +447,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "robotics foundation model": {
   "term": "Robotics Foundation Model",
@@ -484,8 +519,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+    "url": "https://huggingface.co/papers/2612.12225",
+    "date": "2026-12-09"
+   },
    {
     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
     "url": "https://huggingface.co/papers/2612.11533",
@@ -512,15 +552,25 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "video generation": {
   "term": "Video Generation",
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 4,
+  "count": 5,
   "recent": [
+   {
+    "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+    "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "What Memory Do World Models Need?",
+    "url": "https://huggingface.co/papers/2612.13504",
+    "date": "2026-12-09"
+   },
    {
     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
     "url": "https://huggingface.co/papers/2612.11222",
@@ -540,18 +590,8 @@
     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
     "url": "https://huggingface.co/papers/2612.05986",
     "date": "2026-12-05"
-   },
-   {
-    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-    "url": "https://huggingface.co/papers/2612.05501",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "Native Autoregressive Few-step Video Diffusion Model",
-    "url": "https://huggingface.co/papers/2612.04334",
-    "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  }
 }

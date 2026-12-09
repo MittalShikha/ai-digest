@@ -58,5 +58,15 @@
   "Zero-shot Learning",
   "Reinforcement Learning",
   "Diffusion Model"
+ ],
+ "2026-12-09": [
+  "Video Generation",
+  "Data Center",
+  "Transformer",
+  "Attention",
+  "Quantization",
+  "Guardrails",
+  "AI Coding Assistant",
+  "Tool Use"
  ]
 }

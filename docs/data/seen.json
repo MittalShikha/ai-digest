@@ -206,5 +206,149 @@
 "c2bbf368ec": {
 "date": "2026-12-08",
 "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+},
+"88d5387b91": {
+"date": "2026-12-09",
+"title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+},
+"ae6e10d093": {
+"date": "2026-12-09",
+"title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
+},
+"07cd4c9332": {
+"date": "2026-12-09",
+"title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds"
+},
+"6de4709edc": {
+"date": "2026-12-09",
+"title": "New York governor says she made ‘over 500’ reforms with the help of AI"
+},
+"97ab3d137e": {
+"date": "2026-12-09",
+"title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
+},
+"2f9ccdae5d": {
+"date": "2026-12-09",
+"title": "Copilot Fusion"
+},
+"a05fdcb076": {
+"date": "2026-12-09",
+"title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+},
+"749c5dc272": {
+"date": "2026-12-09",
+"title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
+},
+"e94cbfe696": {
+"date": "2026-12-09",
+"title": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+},
+"85cf07db36": {
+"date": "2026-12-09",
+"title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+},
+"a2c35f269a": {
+"date": "2026-12-09",
+"title": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
+},
+"3a7af17ff1": {
+"date": "2026-12-09",
+"title": "Google takes aim at Photoshop with its new Nano Banana 3 image model"
+},
+"c1dac84104": {
+"date": "2026-12-09",
+"title": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
+},
+"75868dfac9": {
+"date": "2026-12-09",
+"title": "Microsoft president says AI models converse using \"language\" humans don't understand"
+},
+"696c49d846": {
+"date": "2026-12-09",
+"title": "The creator of Pokémon Go has built an AI model that mirrors the real world"
+},
+"cc87b25e86": {
+"date": "2026-12-09",
+"title": "Perplexity builds and secures AI search with Codex and Daybreak"
+},
+"7f54199f24": {
+"date": "2026-12-09",
+"title": "SPECTER3: Embeddings for scientific search and patent retrieval"
+},
+"a7ba952ed8": {
+"date": "2026-12-09",
+"title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+},
+"9a633cb62f": {
+"date": "2026-12-09",
+"title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+},
+"dd694cc3ff": {
+"date": "2026-12-09",
+"title": "Global models, local rivers: our flood forecasting pilot with the WMO"
+},
+"dae8af6d85": {
+"date": "2026-12-09",
+"title": "Nano Banana 3 brings precise creative control to your images"
+},
+"58b934a41f": {
+"date": "2026-12-09",
+"title": "Post-quantum SSH on the Hub"
+},
+"2f4c9c47f4": {
+"date": "2026-12-09",
+"title": "Commitment tuning: Training reasoning models without annotated rationales"
+},
+"b9352a7323": {
+"date": "2026-12-09",
+"title": "Forgotten, or just hidden? Stress testing how AI models unlearn"
+},
+"bac68c4c09": {
+"date": "2026-12-09",
+"title": "Lenny's Podcast: Coding is solved—now what do we do?"
+},
+"9e41a8b61f": {
+"date": "2026-12-09",
+"title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788"
+},
+"cbbf4da31c": {
+"date": "2026-12-09",
+"title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure"
+},
+"866537f717": {
+"date": "2026-12-09",
+"title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model"
+},
+"0a9233d939": {
+"date": "2026-12-09",
+"title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+},
+"f59d2a2a2a": {
+"date": "2026-12-09",
+"title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion"
+},
+"dd32cc42d1": {
+"date": "2026-12-09",
+"title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference"
+},
+"92ab4a2432": {
+"date": "2026-12-09",
+"title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On"
+},
+"528abcb63e": {
+"date": "2026-12-09",
+"title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
+},
+"1ece27b2ab": {
+"date": "2026-12-09",
+"title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer"
+},
+"7a8defba72": {
+"date": "2026-12-09",
+"title": "What Memory Do World Models Need?"
+},
+"8b560a012b": {
+"date": "2026-12-09",
+"title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model"
 }
 }
