@@ -1,7 +1,9 @@
-"""Generate explainers + quiz with the GitHub Models free tier.
+"""Generate explainers + quiz with a free-tier LLM.
 
-Inside GitHub Actions, the built-in GITHUB_TOKEN (with `permissions: models: read`)
-gives free, rate-limited access to a catalog of models — no signup or API key needed.
+Providers are tried in order, and the build falls back to the rule-based generator if all fail:
+1. Google Gemini (free tier) when the GEMINI_API_KEY secret is set. Get a key at aistudio.google.com.
+2. GitHub Models through the built-in GITHUB_TOKEN (`permissions: models: read`), no key needed.
+Both are called through the same OpenAI-compatible chat API. One call per day.
 """
 from __future__ import annotations
 
@@ -12,10 +14,10 @@ import re
 
 import requests
 
-# Add more (url, model-name mapper) pairs here if GitHub publishes another endpoint.
-ENDPOINTS = [
-    ("https://models.github.ai/inference/chat/completions", lambda m: m),
-]
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+# Tried in order; override with the GEMINI_MODELS env var (comma-separated).
+GEMINI_PREFERRED = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"]
+GH_URL = "https://models.github.ai/inference/chat/completions"
 
 
 PUBLISHER_Q = re.compile(r"\b(which|what) (outlet|publication|publisher|source|website|site|newspaper|blog)\b"
@@ -65,6 +67,23 @@ def _token() -> str:
     return tok
 
 
+def available() -> bool:
+    return bool(os.environ.get("GEMINI_API_KEY") or os.environ.get("GITHUB_TOKEN"))
+
+
+def _providers() -> list[tuple[str, str, dict, list[str]]]:
+    """(label, url, headers, models) for each provider that has credentials."""
+    out = []
+    key = os.environ.get("GEMINI_API_KEY")
+    if key:
+        env = os.environ.get("GEMINI_MODELS")
+        models = [m.strip() for m in env.split(",") if m.strip()] if env else GEMINI_PREFERRED
+        out.append(("Gemini", GEMINI_URL, {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}, models))
+    if os.environ.get("GITHUB_TOKEN"):
+        out.append(("GitHub Models", GH_URL, _headers(), _candidates()))
+    return out
+
+
 def _candidates() -> list[str]:
     env = os.environ.get("GH_MODELS")
     prefs = [m.strip() for m in env.split(",")] if env else PREFERRED
@@ -98,21 +117,23 @@ def _headers() -> dict:
             "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
 
 
-def _call(endpoint: str, model: str, user: str, system: str = SYSTEM) -> dict:
+def _call(endpoint: str, headers: dict, model: str, user: str, system: str = SYSTEM) -> dict:
     body = {
         "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         "temperature": 0.4,
-        "max_tokens": 3500,
+        "max_tokens": 8192,  # room for models that "think" before answering
         "response_format": {"type": "json_object"},
     }
     try:
-        r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
+        r = requests.post(endpoint, json=body, timeout=180, headers=headers)
     except requests.ConnectionError as e:
         raise EndpointBroken(f"cannot connect: {str(e)[:150]}") from e
     if r.status_code == 400 and "response_format" in r.text:
         body.pop("response_format")
-        r = requests.post(endpoint, json=body, timeout=120, headers=_headers())
+        r = requests.post(endpoint, json=body, timeout=180, headers=headers)
+    if r.status_code in (401, 403):
+        raise EndpointBroken(f"HTTP {r.status_code} (check the API key): {r.text[:200]}")
     if not r.ok:
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
     try:
@@ -173,18 +194,18 @@ def generate(items: list[dict], detected: list[dict], recent: list[str] | None =
     trimmed = items[:32]
     user = _prompt(trimmed, detected)
     ids = {i["id"] for i in items}
+    system = SYSTEM.replace("{recent}", ", ".join(recent or []) or "none")
     errors = []
-    models = _candidates()
-    for endpoint, name_for in ENDPOINTS:
+    for label, endpoint, headers, models in _providers():
         for model in models:
             try:
-                print(f"  … asking {endpoint.split('/')[2]} ({name_for(model)})")
-                return _validate(_call(endpoint, name_for(model), user, SYSTEM.replace("{recent}", ", ".join(recent or []) or "none")), ids), name_for(model)
+                print(f"  … asking {label} ({model})")
+                return _validate(_call(endpoint, headers, model, user, system), ids), f"{label} · {model}"
             except EndpointBroken as e:
-                errors.append(f"{endpoint.split('/')[2]}: {str(e)[:300]}")
-                print(f"    ✗ endpoint not usable: {str(e)[:300]}")
-                break  # same answer for every model, try the next endpoint
+                errors.append(f"{label}: {str(e)[:300]}")
+                print(f"    ✗ {label} not usable: {str(e)[:300]}")
+                break  # same answer for every model, try the next provider
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{model}: {str(e)[:300]}")
                 print(f"    ✗ {model}: {str(e)[:300]}")
-    raise RuntimeError("; ".join(errors))
+    raise RuntimeError("; ".join(errors) or "no LLM provider configured")

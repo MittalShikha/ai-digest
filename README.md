@@ -18,7 +18,7 @@ See [REQUIREMENTS.md](REQUIREMENTS.md) for the full spec.
 |-------|--------------|
 | Daily refresh at **8:00 AM IST** | GitHub Actions cron (`.github/workflows/daily.yml`) |
 | Content | Public RSS/Atom feeds, Hacker News Algolia API, Hugging Face Daily Papers API (`sources.yaml`) |
-| Explainers and quiz | **GitHub Models** free tier through the built-in `GITHUB_TOKEN`; falls back to a rule-based generator automatically |
+| Explainers and quiz | **Google Gemini** free tier (one call a day), then **GitHub Models** through the built-in `GITHUB_TOKEN`; falls back to a rule-based generator automatically |
 | Hosting | GitHub Pages (static files in `docs/`) |
 | Your progress | Your browser's localStorage (no account, no tracking) |
 
@@ -27,8 +27,9 @@ See [REQUIREMENTS.md](REQUIREMENTS.md) for the full spec.
 1. **Create a public GitHub repo** named `ai-digest` and push this folder to it (`main` branch).
    _GitHub Pages and Actions are free for public repos. Only the content digest is public. Your reading progress never leaves your browser._
 2. In the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-3. Go to **Actions → Daily digest → Run workflow** to build the first digest. It takes about 1–2 minutes.
-4. Open **`https://<your-username>.github.io/ai-digest/`**. Bookmark it, or use "Add to Home Screen" on your phone.
+3. Optional but recommended, for AI-written quizzes and explainers: create a free Gemini API key at [aistudio.google.com](https://aistudio.google.com/apikey). Then add it under **Settings → Secrets and variables → Actions → New repository secret** with the name `GEMINI_API_KEY`.
+4. Go to **Actions → Daily digest → Run workflow** to build the first digest. It takes about 1–2 minutes.
+5. Open **`https://<your-username>.github.io/ai-digest/`**. Bookmark it, or use "Add to Home Screen" on your phone.
 
 From then on it refreshes itself every day at 8:00 AM IST. If a run fails, GitHub emails you.
 
@@ -36,7 +37,7 @@ From then on it refreshes itself every day at 8:00 AM IST. If a run fails, GitHu
 
 - **Add or remove sources:** edit `sources.yaml`. Any RSS/Atom feed works. Add `ai_filter: true` for general feeds so only AI-related items are kept.
 - **Change the refresh time:** edit the `cron` line in `.github/workflows/daily.yml` (it is in UTC; IST = UTC + 5:30).
-- **Change the LLM:** set a repo variable or env `GH_MODELS` to a comma-separated list of GitHub Models IDs (e.g. `openai/gpt-4.1-mini`).
+- **Change the LLM:** set `GEMINI_MODELS` (e.g. `gemini-2.5-flash`) or `GH_MODELS` (e.g. `openai/gpt-4.1-mini`) to a comma-separated list of model IDs. The page footer of the quiz data (`engine` in `today.json`) shows which model wrote today's content.
 - **Add glossary terms:** add entries to `scripts/glossary_seed.json`. These drive term detection and the no-LLM fallback.
 
 ## Run locally

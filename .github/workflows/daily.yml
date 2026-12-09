@@ -35,6 +35,7 @@ jobs:
       - name: Fetch content and build digest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional; free key from aistudio.google.com
         run: python scripts/build_digest.py
 
       - name: Commit refreshed data

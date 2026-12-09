@@ -608,10 +608,10 @@ def main() -> int:
 
     result = None
     engine = "rule-based"
-    if not args.no_llm and not args.offline and os.environ.get("GITHUB_TOKEN"):
+    if not args.no_llm and not args.offline and llm.available():
         try:
             result, model = llm.generate(all_items, detected, sorted(recent))
-            engine = f"GitHub Models · {model}"
+            engine = model
         except Exception as e:  # noqa: BLE001
             print(f"  ! LLM generation failed, using fallback: {e}")
     if result is None:
