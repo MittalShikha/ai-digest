@@ -4,7 +4,7 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 22,
+  "count": 23,
   "recent": [
    {
     "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
@@ -134,7 +134,7 @@
   "category": "Infrastructure",
   "definition": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
   "first_seen": "2026-12-04",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
@@ -224,7 +224,7 @@
   "category": "Models",
   "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
   "first_seen": "2026-12-09",
-  "count": 1,
+  "count": 2,
   "recent": [
    {
     "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
@@ -414,7 +414,7 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 10,
+  "count": 11,
   "recent": [
    {
     "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
@@ -519,7 +519,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 12,
+  "count": 13,
   "recent": [
    {
     "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
@@ -559,7 +559,7 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 5,
+  "count": 6,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
