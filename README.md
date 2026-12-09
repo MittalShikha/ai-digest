@@ -37,7 +37,7 @@ From then on it refreshes itself every day at 8:00 AM IST. If a run fails, GitHu
 
 - **Add or remove sources:** edit `sources.yaml`. Any RSS/Atom feed works. Add `ai_filter: true` for general feeds so only AI-related items are kept.
 - **Change the refresh time:** edit the `cron` line in `.github/workflows/daily.yml` (it is in UTC; IST = UTC + 5:30).
-- **Change the LLM:** set `GEMINI_MODELS` (e.g. `gemini-2.5-flash`) or `GH_MODELS` (e.g. `openai/gpt-4.1-mini`) to a comma-separated list of model IDs. The page footer of the quiz data (`engine` in `today.json`) shows which model wrote today's content.
+- **Change the LLM:** set `GEMINI_MODELS` (e.g. `gemini-2.5-flash`) or `GH_MODELS` (e.g. `openai/gpt-4.1-mini`) to a comma-separated list of model IDs. The `engine` field in `docs/data/today.json` shows which model wrote today's content.
 - **Add glossary terms:** add entries to `scripts/glossary_seed.json`. These drive term detection and the no-LLM fallback.
 
 ## Run locally
