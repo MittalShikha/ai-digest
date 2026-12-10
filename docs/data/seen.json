@@ -362,5 +362,153 @@
 "26005cd2c6": {
 "date": "2026-12-09",
 "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+},
+"c75683e9a0": {
+"date": "2026-12-10",
+"title": "Qwen-SVG"
+},
+"77e51cc4a0": {
+"date": "2026-12-10",
+"title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+},
+"d1ff52a4f4": {
+"date": "2026-12-10",
+"title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data"
+},
+"f85277cb2d": {
+"date": "2026-12-10",
+"title": "Meet the man who designed Anthropic’s wild corporate structure"
+},
+"6ea6e0d3bf": {
+"date": "2026-12-10",
+"title": "Instinct brings its AI agent to Google Messages with RCS support"
+},
+"9f60058f17": {
+"date": "2026-12-10",
+"title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model"
+},
+"47fafe520a": {
+"date": "2026-12-10",
+"title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started"
+},
+"e427db6d39": {
+"date": "2026-12-10",
+"title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
+},
+"ca703b2957": {
+"date": "2026-12-10",
+"title": "Theta – A foundation model trained on neural network weights directly"
+},
+"5581819638": {
+"date": "2026-12-10",
+"title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+},
+"85003d960b": {
+"date": "2026-12-10",
+"title": "I wore Google’s trendy new AI glasses for a week"
+},
+"ec8b3cc9d9": {
+"date": "2026-12-10",
+"title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
+},
+"632d89193a": {
+"date": "2026-12-10",
+"title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
+},
+"f176fe470c": {
+"date": "2026-12-10",
+"title": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+},
+"cb517d005a": {
+"date": "2026-12-10",
+"title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+},
+"2a964702e7": {
+"date": "2026-12-10",
+"title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+},
+"4fd2cc89ad": {
+"date": "2026-12-10",
+"title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+},
+"550e879ddd": {
+"date": "2026-12-10",
+"title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+},
+"309d0c9ecf": {
+"date": "2026-12-10",
+"title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+},
+"ca73653109": {
+"date": "2026-12-10",
+"title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions"
+},
+"77b0cbf9c5": {
+"date": "2026-12-10",
+"title": "BAIR at NeurIPS 2026"
+},
+"eab9090ccc": {
+"date": "2026-12-10",
+"title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference"
+},
+"32f300015a": {
+"date": "2026-12-10",
+"title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+},
+"1acced7548": {
+"date": "2026-12-10",
+"title": "Bringing climate risk into focus with GenFocal"
+},
+"4247f37db4": {
+"date": "2026-12-10",
+"title": "Building Safer AI Agents: Zero Trust & Risk Management"
+},
+"250573c39c": {
+"date": "2026-12-10",
+"title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+},
+"18d78ebd73": {
+"date": "2026-12-10",
+"title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero"
+},
+"abd18bf53e": {
+"date": "2026-12-10",
+"title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?"
+},
+"5eea0b7192": {
+"date": "2026-12-10",
+"title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
+},
+"c5ca59c62b": {
+"date": "2026-12-10",
+"title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale"
+},
+"db37a8d91c": {
+"date": "2026-12-10",
+"title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications"
+},
+"b8fac27677": {
+"date": "2026-12-10",
+"title": "ClickWise: From Target Presence to Actionability in GUI Grounding"
+},
+"03d88a86c9": {
+"date": "2026-12-10",
+"title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction"
+},
+"7f2b62891c": {
+"date": "2026-12-10",
+"title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
+},
+"d1fefd3686": {
+"date": "2026-12-10",
+"title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents"
+},
+"01c18d0184": {
+"date": "2026-12-10",
+"title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning"
+},
+"772b86c688": {
+"date": "2026-12-10",
+"title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work"
 }
 }
