@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 24,
+  "count": 25,
   "recent": [
+   {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "url": "https://huggingface.co/papers/2612.17172",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.15230",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://huggingface.co/papers/2612.16984",
+    "date": "2026-12-11"
+   },
    {
     "title": "Instinct brings its AI agent to Google Messages with RCS support",
     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
     "date": "2026-12-10"
-   },
-   {
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
-    "url": "https://share.transistor.fm/s/0c5ed172",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-    "url": "https://latent.space/p/apify",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-    "url": "https://huggingface.co/papers/2612.13254",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
-    "url": "https://huggingface.co/papers/2612.11116",
-    "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -79,7 +79,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 1,
+  "count": 2,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -87,7 +87,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -264,8 +264,18 @@
   "category": "Models",
   "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
   "first_seen": "2026-12-09",
-  "count": 2,
+  "count": 3,
   "recent": [
+   {
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "url": "https://huggingface.co/papers/2612.16321",
+    "date": "2026-12-11"
+   },
    {
     "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
     "url": "https://huggingface.co/papers/2612.13675",
@@ -277,7 +287,7 @@
     "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "gpu": {
   "term": "GPU",
@@ -359,8 +369,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "date": "2026-12-11"
+   },
    {
     "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
     "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
@@ -387,7 +402,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-11"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -529,6 +544,26 @@
   ],
   "last_seen": "2026-12-10"
  },
+ "speech recognition": {
+  "term": "Speech Recognition",
+  "category": "Models",
+  "definition": "Automatic Speech Recognition: models that convert spoken audio into text.",
+  "first_seen": "2026-12-11",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-11"
+   }
+  ],
+  "last_seen": "2026-12-11"
+ },
  "tool use": {
   "term": "Tool Use",
   "category": "Techniques",
@@ -599,8 +634,13 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 6,
+  "count": 7,
   "recent": [
+   {
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "url": "https://huggingface.co/papers/2612.14777",
+    "date": "2026-12-11"
+   },
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
     "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
@@ -625,13 +665,8 @@
     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
     "url": "https://huggingface.co/papers/2612.06310",
     "date": "2026-12-05"
-   },
-   {
-    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "url": "https://huggingface.co/papers/2612.05986",
-    "date": "2026-12-05"
    }
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  }
 }

@@ -78,5 +78,15 @@
   "Neural Network",
   "Inference",
   "Reasoning Model"
+ ],
+ "2026-12-11": [
+  "Hallucination",
+  "Overfitting",
+  "Copyright and Training Data",
+  "Prompt Engineering",
+  "Embedding",
+  "GPU",
+  "Mixture of Experts",
+  "Distillation"
  ]
 }
