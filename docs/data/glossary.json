@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 25,
+  "count": 26,
   "recent": [
+   {
+    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+    "url": "https://share.transistor.fm/s/0c5ed172",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "url": "https://huggingface.co/papers/2612.17336",
+    "date": "2026-12-12"
+   },
    {
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -25,19 +35,29 @@
     "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
     "url": "https://huggingface.co/papers/2612.15230",
     "date": "2026-12-11"
-   },
-   {
-    "title": "Can Coding Agents Build Search Engines?",
-    "url": "https://huggingface.co/papers/2612.16984",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
+ },
+ "ai alignment": {
+  "term": "AI Alignment",
+  "category": "Safety",
+  "definition": "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
+  "first_seen": "2026-12-12",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-12"
+   }
+  ],
+  "last_seen": "2026-12-12"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -79,7 +99,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 2,
+  "count": 3,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -87,7 +107,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -159,8 +179,18 @@
   "category": "Infrastructure",
   "definition": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
   "first_seen": "2026-12-04",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "date": "2026-12-12"
+   },
    {
     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
@@ -180,14 +210,9 @@
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
     "date": "2026-12-04"
-   },
-   {
-    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-    "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "diffusion model": {
   "term": "Diffusion Model",
@@ -509,8 +534,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "url": "https://huggingface.co/papers/2612.17132",
+    "date": "2026-12-12"
+   },
    {
     "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
     "url": "https://huggingface.co/papers/2612.14355",
@@ -530,19 +565,9 @@
     "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
     "url": "https://latent.space/p/multiply",
     "date": "2026-12-08"
-   },
-   {
-    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
-    "url": "https://huggingface.co/papers/2612.11007",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
-    "url": "https://huggingface.co/papers/2612.02290",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-12"
  },
  "speech recognition": {
   "term": "Speech Recognition",
@@ -634,8 +659,18 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "url": "https://huggingface.co/papers/2612.17132",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "DONK: Multiplayer World Models with Generative World State",
+    "url": "https://huggingface.co/papers/2612.17162",
+    "date": "2026-12-12"
+   },
    {
     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
     "url": "https://huggingface.co/papers/2612.14777",
@@ -655,18 +690,8 @@
     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
     "url": "https://huggingface.co/papers/2612.11222",
     "date": "2026-12-08"
-   },
-   {
-    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
-    "url": "https://huggingface.co/papers/2612.11071",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-    "url": "https://huggingface.co/papers/2612.06310",
-    "date": "2026-12-05"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  }
 }

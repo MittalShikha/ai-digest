@@ -88,5 +88,15 @@
   "GPU",
   "Mixture of Experts",
   "Distillation"
+ ],
+ "2026-12-12": [
+  "TPU",
+  "Deepfake",
+  "Token",
+  "Fine-tuning",
+  "State Space Model",
+  "Context Window",
+  "Semantic Search",
+  "Scaling Laws"
  ]
 }

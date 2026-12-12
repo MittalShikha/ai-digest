@@ -642,5 +642,113 @@
 "5972ad294a": {
 "date": "2026-12-11",
 "title": "Code as Pixels: Language Model Programs for Better Image Diffusion"
+},
+"a0beaac744": {
+"date": "2026-12-12",
+"title": "GPT-6.3 Astra"
+},
+"f8f29f0890": {
+"date": "2026-12-12",
+"title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
+},
+"dbb434bb42": {
+"date": "2026-12-12",
+"title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
+},
+"5756eef17e": {
+"date": "2026-12-12",
+"title": "Search smuggling: AI rigs its research to prove its point"
+},
+"8176e92ea4": {
+"date": "2026-12-12",
+"title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+},
+"034d249c08": {
+"date": "2026-12-12",
+"title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode"
+},
+"c4d283eb67": {
+"date": "2026-12-12",
+"title": "AI fan films have none of their low-budget predecessors’ human charm"
+},
+"f94172acd1": {
+"date": "2026-12-12",
+"title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+},
+"1c8aad50ff": {
+"date": "2026-12-12",
+"title": "Google’s SynthID Detector is checking for C2PA metadata now"
+},
+"3e6302f57c": {
+"date": "2026-12-12",
+"title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+},
+"d3b3949e6f": {
+"date": "2026-12-12",
+"title": "Why dim software factories are the way forward"
+},
+"06709e64f5": {
+"date": "2026-12-12",
+"title": "Jensen Huang had another bad day in Congress"
+},
+"2e75e39e5d": {
+"date": "2026-12-12",
+"title": "Meta’s Muse Charm is a little too cute"
+},
+"736ec04c41": {
+"date": "2026-12-12",
+"title": "How US and Chinese LLMs Build on Each Other"
+},
+"3b535143f8": {
+"date": "2026-12-12",
+"title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+},
+"e76431827b": {
+"date": "2026-12-12",
+"title": "How much water and electricity does AI use?"
+},
+"cf110853a2": {
+"date": "2026-12-12",
+"title": "Training the next Olmo with Google Cloud TPUs"
+},
+"d672259a1c": {
+"date": "2026-12-12",
+"title": "Planopolis: From a Single Layout to a Realistic 3D Urban World"
+},
+"f057d4f17b": {
+"date": "2026-12-12",
+"title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval"
+},
+"13059ad958": {
+"date": "2026-12-12",
+"title": "Agentic Video Motion Editing with Point Tracks"
+},
+"7d8aa1efed": {
+"date": "2026-12-12",
+"title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
+},
+"10f21b99b5": {
+"date": "2026-12-12",
+"title": "Real-Time VLAs with World Model Foresight"
+},
+"51dbd305d9": {
+"date": "2026-12-12",
+"title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos"
+},
+"c36d9e96d0": {
+"date": "2026-12-12",
+"title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs"
+},
+"d82503c0f8": {
+"date": "2026-12-12",
+"title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing"
+},
+"c5db580588": {
+"date": "2026-12-12",
+"title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions"
+},
+"4728982a76": {
+"date": "2026-12-12",
+"title": "DONK: Multiplayer World Models with Generative World State"
 }
 }
