@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 26,
+  "count": 27,
   "recent": [
+   {
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "date": "2026-12-13"
+   },
    {
     "title": "Building Safer AI Agents: Zero Trust & Risk Management",
     "url": "https://share.transistor.fm/s/0c5ed172",
@@ -25,19 +35,9 @@
     "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
     "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
     "date": "2026-12-11"
-   },
-   {
-    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-    "url": "https://huggingface.co/papers/2612.17172",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-    "url": "https://huggingface.co/papers/2612.15230",
-    "date": "2026-12-11"
    }
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -99,7 +99,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 3,
+  "count": 4,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -107,7 +107,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -148,6 +148,21 @@
    }
   ],
   "last_seen": "2026-12-08"
+ },
+ "computer use": {
+  "term": "Computer Use",
+  "category": "Applications",
+  "definition": "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
+  "first_seen": "2026-12-13",
+  "count": 1,
+  "recent": [
+   {
+    "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "date": "2026-12-13"
+   }
+  ],
+  "last_seen": "2026-12-13"
  },
  "copyright and training data": {
   "term": "Copyright and Training Data",
@@ -319,8 +334,13 @@
   "category": "Infrastructure",
   "definition": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
   "first_seen": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "date": "2026-12-13"
+   },
    {
     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
     "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
@@ -332,7 +352,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-13"
  },
  "mixture of experts": {
   "term": "Mixture of Experts",
@@ -394,7 +414,7 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 12,
+  "count": 13,
   "recent": [
    {
     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -427,7 +447,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-13"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -594,7 +614,7 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 12,
+  "count": 13,
   "recent": [
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -612,7 +632,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-13"
  },
  "transformer": {
   "term": "Transformer",
