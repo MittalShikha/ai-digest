@@ -4,8 +4,23 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 27,
+  "count": 28,
   "recent": [
+   {
+    "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "url": "https://latent.space/p/lovable",
+    "date": "2026-12-14"
+   },
    {
     "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
     "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
@@ -20,24 +35,9 @@
     "title": "Building Safer AI Agents: Zero Trust & Risk Management",
     "url": "https://share.transistor.fm/s/0c5ed172",
     "date": "2026-12-12"
-   },
-   {
-    "title": "Agentic Video Motion Editing with Point Tracks",
-    "url": "https://huggingface.co/papers/2612.17336",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "date": "2026-12-11"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -64,8 +64,13 @@
   "category": "Applications",
   "definition": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
   "first_seen": "2026-12-03",
-  "count": 6,
+  "count": 7,
   "recent": [
+   {
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "url": "https://latent.space/p/lovable",
+    "date": "2026-12-14"
+   },
    {
     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
@@ -92,14 +97,14 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-14"
  },
  "attention": {
   "term": "Attention",
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 4,
+  "count": 5,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -107,7 +112,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -334,8 +339,13 @@
   "category": "Infrastructure",
   "definition": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
   "first_seen": "2026-12-01",
-  "count": 4,
+  "count": 5,
   "recent": [
+   {
+    "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+    "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+    "date": "2026-12-14"
+   },
    {
     "title": "Investing in San Francisco",
     "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -352,7 +362,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "mixture of experts": {
   "term": "Mixture of Experts",
@@ -414,8 +424,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "date": "2026-12-14"
+   },
    {
     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -440,14 +455,9 @@
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "url": "https://huggingface.co/papers/2612.02557",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-    "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -588,6 +598,21 @@
    }
   ],
   "last_seen": "2026-12-12"
+ },
+ "small language model": {
+  "term": "Small Language Model",
+  "category": "Models",
+  "definition": "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.",
+  "first_seen": "2026-12-14",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "date": "2026-12-14"
+   }
+  ],
+  "last_seen": "2026-12-14"
  },
  "speech recognition": {
   "term": "Speech Recognition",

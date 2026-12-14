@@ -1,115 +1,195 @@
 {
- "generated_at": "2026-12-13T16:17:41+00:00",
- "date": "2026-12-13",
+ "generated_at": "2026-12-14T17:44:40+00:00",
+ "date": "2026-12-14",
  "engine": "rule-based",
  "brief": [],
  "news": [
   {
-   "id": "78c63887b0",
+   "id": "2f4a40380f",
    "section": "news",
    "source": "The Decoder",
-   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-   "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files.",
-   "published": "2026-12-13T14:35:39+00:00",
-   "also": [],
-   "level": "intermediate",
-   "concepts": [
-    "Computer Use"
-   ]
-  },
-  {
-   "id": "c2a75195b5",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality.",
-   "published": "2026-12-13T15:08:42+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "ee664cb865",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "summary": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal .",
-   "published": "2026-12-12T17:27:55+00:00",
+   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster.",
+   "published": "2026-12-14T16:07:19+00:00",
    "also": [
     "Hacker News"
    ],
-   "discussion": "https://news.ycombinator.com/item?id=50869544",
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "697858ac0b",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-   "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis.",
-   "published": "2026-12-13T11:22:52+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "1221b6ac42",
-   "section": "news",
-   "source": "The Verge",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-   "published": "2026-12-12T19:13:02+00:00",
-   "also": [
-    "TechCrunch"
-   ],
+   "discussion": "https://news.ycombinator.com/item?id=50889013",
    "level": "beginner",
    "concepts": [
     "AI Agent"
    ]
   },
   {
-   "id": "2ad5f6db6e",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "discussion": "https://news.ycombinator.com/item?id=50869920",
-   "summary": "paper.pdf Copy path More file actions More file actions Latest commit History History History 506 KB main Breadcrumbs math / preprints / Schanuels-conjecture-December-11-2026 / paper.pdf Copy path Top File…",
-   "comments": 83,
-   "published": "2026-12-12T21:35:37+00:00",
-   "points": 120,
-   "also": [],
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "be3cd8a122",
+   "id": "beb531d9ed",
    "section": "news",
    "source": "The Verge",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
-   "published": "2026-12-12T17:24:57+00:00",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here.",
+   "published": "2026-12-14T17:00:00+00:00",
+   "also": [],
+   "level": "intermediate",
+   "concepts": [
+    "AI Agent",
+    "Agentic Workflow"
+   ]
+  },
+  {
+   "id": "d6ede1bb53",
+   "section": "news",
+   "source": "Ars Technica",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "published": "2026-12-14T17:00:04+00:00",
+   "minutes": 1,
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "77fc56c4ac",
+   "id": "b9eb9198d5",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "published": "2026-12-12T18:00:00+00:00",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "published": "2026-12-14T17:00:00+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "b0864f3f41",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "discussion": "https://news.ycombinator.com/item?id=50890747",
+   "summary": "No preview was available from Hacker News. Open the story for the full details.",
+   "comments": 337,
+   "published": "2026-12-14T14:50:12+00:00",
+   "points": 287,
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "f07c8424be",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "summary": "appeared first on The Decoder .",
+   "published": "2026-12-14T14:31:53+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "841bfb967b",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process…",
+   "published": "2026-12-14T15:27:04+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "ae77276cff",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing…",
+   "published": "2026-12-14T17:37:01+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "ad74b6e817",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+   "summary": "appeared first on The Decoder .",
+   "published": "2026-12-14T14:25:40+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "aa1b61e8b5",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "discussion": "https://news.ycombinator.com/item?id=50883914",
+   "summary": "Kidscreen is a world-leading resource for kids entertainment industry news, business insights and trend analysis.",
+   "comments": 740,
+   "published": "2026-12-14T01:37:28+00:00",
+   "points": 558,
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "47fe56ce13",
+   "section": "news",
+   "source": "Ars Technica",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+   "published": "2026-12-14T12:00:59+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "80eb9607f7",
+   "section": "news",
+   "source": "MIT Technology Review",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster…",
+   "published": "2026-12-14T10:00:00+00:00",
+   "minutes": 5,
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "d80592ee5e",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "discussion": "https://news.ycombinator.com/item?id=50879862",
+   "summary": "SID Research estimates that in 2026 LLMs wrote an indexed public web’s worth of output tokens every 15 days, 1.7x all the digital text humans have written.",
+   "comments": 283,
+   "published": "2026-12-13T19:06:06+00:00",
+   "points": 432,
+   "also": [],
+   "level": "intermediate",
+   "concepts": [
+    "Large Language Model",
+    "Token"
+   ]
+  },
+  {
+   "id": "009ee34a54",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "published": "2026-12-13T19:33:17+00:00",
    "also": [],
    "level": "intermediate",
    "concepts": [
@@ -117,40 +197,13 @@
    ]
   },
   {
-   "id": "534a152f98",
+   "id": "20e7485230",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors.",
-   "published": "2026-12-12T20:50:56+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "5756eef17e",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "discussion": "https://news.ycombinator.com/item?id=50863065",
-   "summary": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
-   "comments": 207,
-   "published": "2026-12-12T06:09:21+00:00",
-   "points": 746,
-   "also": [],
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "c4d283eb67",
-   "section": "news",
-   "source": "The Verge",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
-   "published": "2026-12-12T12:00:00+00:00",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "published": "2026-12-13T16:00:00+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
@@ -158,48 +211,93 @@
  ],
  "blogs": [
   {
-   "id": "6038bf24f1",
+   "id": "596894ac2d",
    "section": "blogs",
    "source": "OpenAI",
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "published": "2026-12-10T15:00:00+00:00",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+   "published": "2026-12-14T20:00:00+00:00",
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "349bca1a08",
+   "id": "ed86357ab2",
+   "section": "blogs",
+   "source": "Interconnects",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+   "published": "2026-12-14T13:46:03+00:00",
+   "minutes": 6,
+   "level": "proficient",
+   "concepts": [
+    "Open-weight Model"
+   ]
+  },
+  {
+   "id": "ee9a46c1cd",
+   "section": "blogs",
+   "source": "Simon Willison",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and…",
+   "published": "2026-12-13T22:16:51+00:00",
+   "minutes": 8,
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "e4d3ae5851",
+   "section": "blogs",
+   "source": "Microsoft Research",
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety.",
+   "published": "2026-12-14T17:01:03+00:00",
+   "minutes": 10,
+   "level": "proficient",
+   "concepts": [
+    "Small Language Model",
+    "AI Alignment"
+   ]
+  },
+  {
+   "id": "d144f5d457",
    "section": "blogs",
    "source": "Hugging Face",
-   "title": "Phonon TTS now speaks 15 languages",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "summary": "TL;DR Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each scoring 83 out of 100 on the Artificial Analysis Openness Index.",
+   "published": "2026-12-10T19:15:09+00:00",
+   "level": "intermediate",
+   "concepts": [
+    "Open-weight Model"
+   ]
+  },
+  {
+   "id": "869e6acd58",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "published": "2026-12-10T12:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "f213d469e5",
+   "section": "blogs",
+   "source": "Hugging Face",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "published": "2026-12-10T00:00:00+00:00",
    "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "51f2b3cffc",
-   "section": "blogs",
-   "source": "Hugging Face",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "published": "2026-12-11T00:00:00+00:00",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "26704865ba",
-   "section": "blogs",
-   "source": "OpenAI",
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-   "published": "2026-12-10T14:00:00+00:00",
-   "level": "intermediate",
-   "concepts": []
+   "concepts": [
+    "Open-weight Model"
+   ]
   },
   {
    "id": "736ec04c41",
@@ -241,45 +339,40 @@
    "concepts": [
     "Machine Learning"
    ]
-  },
-  {
-   "id": "9d51c1bcf2",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "summary": "Introducing MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and…",
-   "published": "2026-12-03T17:11:00+00:00",
-   "level": "proficient",
-   "concepts": [
-    "Open-weight Model",
-    "Tool Use"
-   ]
-  },
-  {
-   "id": "2ec9060bd9",
-   "section": "blogs",
-   "source": "Google DeepMind",
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "summary": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
-   "published": "2026-12-10T17:06:40+00:00",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "dd771960aa",
-   "section": "blogs",
-   "source": "Google DeepMind",
-   "title": "Easing power grid congestion",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "published": "2026-12-11T14:59:34+00:00",
-   "level": "intermediate",
-   "concepts": []
   }
  ],
  "podcasts": [
+  {
+   "id": "4cb1a47d42",
+   "section": "podcasts",
+   "source": "Latent Space",
+   "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+   "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+   "summary": "Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg",
+   "published": "2026-12-13T22:14:15+00:00",
+   "minutes": 33,
+   "audio": "https://podcast.latent.space/audio/c6005rsvdAg.m4a",
+   "level": "proficient",
+   "concepts": [
+    "AI Alignment"
+   ]
+  },
+  {
+   "id": "86761cf8ba",
+   "section": "podcasts",
+   "source": "Latent Space",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "url": "https://latent.space/p/lovable",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass?",
+   "published": "2026-12-10T21:51:50+00:00",
+   "minutes": 36,
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3",
+   "level": "proficient",
+   "concepts": [
+    "AI Agent",
+    "AI Coding Assistant"
+   ]
+  },
   {
    "id": "9e41a8b61f",
    "section": "podcasts",
@@ -310,19 +403,6 @@
    "concepts": [
     "AI Agent"
    ]
-  },
-  {
-   "id": "4802e16531",
-   "section": "podcasts",
-   "source": "Hard Fork",
-   "title": "Can A.I. Help You Get a Second Date?",
-   "url": "https://www.nytimes.com/column/hard-fork",
-   "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
-   "published": "2026-12-04T11:06:54+00:00",
-   "minutes": 58,
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd",
-   "level": "beginner",
-   "concepts": []
   }
  ],
  "papers": [],
@@ -332,8 +412,9 @@
    "category": "Applications",
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
-    "c2a75195b5",
-    "1221b6ac42",
+    "2f4a40380f",
+    "beb531d9ed",
+    "86761cf8ba",
     "4247f37db4"
    ]
   },
@@ -346,19 +427,19 @@
    ]
   },
   {
-   "term": "Tool Use",
-   "category": "Techniques",
-   "explainer": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
-   "item_ids": [
-    "9d51c1bcf2"
-   ]
-  },
-  {
    "term": "Open-Weight Model",
    "category": "Models",
    "explainer": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
    "item_ids": [
-    "9d51c1bcf2"
+    "d144f5d457"
+   ]
+  },
+  {
+   "term": "Small Language Model",
+   "category": "Models",
+   "explainer": "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.",
+   "item_ids": [
+    "e4d3ae5851"
    ]
   },
   {
@@ -366,128 +447,128 @@
    "category": "Infrastructure",
    "explainer": "Graphics Processing Units: massively parallel chips that do the matrix math behind neural networks. They are the main hardware for AI training and inference.",
    "item_ids": [
-    "6038bf24f1"
+    "ad74b6e817"
    ]
   },
   {
-   "term": "Computer Use",
+   "term": "AI Coding Assistant",
    "category": "Applications",
-   "explainer": "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
+   "explainer": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
    "item_ids": [
-    "78c63887b0"
+    "86761cf8ba"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch”?",
+   "question": "Which AI concept comes up in today's story “The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788”?",
    "options": [
-    "Model Context Protocol",
-    "Computer Use",
-    "Prompt Engineering",
-    "AI Agent"
+    "Generative AI",
+    "Attention",
+    "Mixture of Experts",
+    "State Space Model"
    ],
-   "answer": 3,
-   "explanation": "AI Agent: A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
-   "item_id": "c2a75195b5",
-   "term": "AI Agent"
+   "answer": 1,
+   "explanation": "Attention: A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
+   "item_id": "9e41a8b61f",
+   "term": "Attention"
   },
   {
    "type": "mcq",
-   "question": "What does “Open-Weight Model” mean?",
+   "question": "What does “Small Language Model” mean?",
    "options": [
-    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.",
-    "Large models that connect perception and language to physical actions, letting this generalize across tasks.",
+    "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.",
+    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
     "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally."
+    "When a model memorizes its training data, noise included, instead of learning general patterns, and so performs poorly on new data."
    ],
-   "answer": 3,
-   "explanation": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
-   "item_id": "9d51c1bcf2",
-   "term": "Open-Weight Model"
+   "answer": 0,
+   "explanation": "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.",
+   "item_id": "e4d3ae5851",
+   "term": "Small Language Model"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.”",
+   "question": "Which concept is this? “Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.”",
    "options": [
     "Robotics Foundation Model",
-    "Overfitting",
-    "Computer Use",
-    "AI Agent"
+    "AI Coding Assistant",
+    "Model Context Protocol",
+    "AI Regulation"
    ],
-   "answer": 2,
-   "explanation": "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
-   "item_id": "78c63887b0",
-   "term": "Computer Use"
+   "answer": 1,
+   "explanation": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+   "item_id": "86761cf8ba",
+   "term": "AI Coding Assistant"
   },
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Phonon TTS now speaks 15 languages”?",
+   "question": "Which AI concept comes up in today's story “The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788”?",
    "options": [
+    "Diffusion Model",
+    "Video Generation",
     "Open-Weight Model",
-    "Computer Use",
-    "Text-to-Speech",
-    "Diffusion Model"
+    "Inference"
    ],
-   "answer": 2,
-   "explanation": "Text-to-Speech: Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
-   "item_id": "349bca1a08",
-   "term": "Text-to-Speech"
+   "answer": 1,
+   "explanation": "Video Generation: Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
+   "item_id": "9e41a8b61f",
+   "term": "Video Generation"
   },
   {
    "type": "tf",
-   "question": "True or false? Speech Recognition: “A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.”",
+   "question": "True or false? Tool Use: “Search based on meaning rather than exact keyword matches, usually by comparing embeddings.”",
    "options": [
     "True",
     "False"
    ],
    "answer": 1,
-   "explanation": "That describes Reasoning Model, not Speech Recognition. Speech Recognition: Automatic Speech Recognition: models that convert spoken audio into text.",
-   "item_id": "2ec9060bd9",
-   "term": "Speech Recognition"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Multimodal” mean?",
-   "options": [
-    "A large model trained on broad data that can be adapted to many downstream tasks.",
-    "Laws and policies governing how AI is developed and used.",
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering."
-   ],
-   "answer": 2,
-   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "explanation": "That describes Semantic Search, not Tool Use. Tool Use: A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
    "item_id": null,
-   "term": "Multimodal"
+   "term": "Tool Use"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
+   "question": "What does “Data Center” mean?",
    "options": [
-    "Foundation Model",
-    "Fine-tuning",
-    "Reinforcement Learning",
-    "Direct Preference Optimization"
+    "Large facilities filled with servers and AI accelerators.",
+    "Storing and computing model weights at lower numeric precision, for example this instead of 16-bit, to cut memory and speed up inference with little loss in quality.",
+    "A database optimized to store embeddings and quickly find the vectors most similar to a query.",
+    "Further training of a pre-trained model on a smaller, task-specific dataset, so it adapts to a domain, style or task without being trained from scratch."
    ],
-   "answer": 2,
-   "explanation": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
+   "answer": 0,
+   "explanation": "Large facilities filled with servers and AI accelerators. Building them, and powering them, has become a central constraint and investment area for AI.",
    "item_id": null,
-   "term": "Reinforcement Learning"
+   "term": "Data Center"
   },
   {
    "type": "mcq",
-   "question": "What does “Benchmark” mean?",
+   "question": "Which concept is this? “The neural network architecture behind most modern AI models.”",
    "options": [
-    "A parameter-efficient fine-tuning method.",
-    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks.",
-    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
-    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning."
+    "Attention",
+    "Data Center",
+    "Mixture of Experts",
+    "Transformer"
    ],
    "answer": 3,
-   "explanation": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "explanation": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
    "item_id": null,
-   "term": "Benchmark"
+   "term": "Transformer"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Diffusion Model” mean?",
+   "options": [
+    "Large facilities filled with servers and AI accelerators.",
+    "Automatic this: models that convert spoken audio into text.",
+    "The maximum number of tokens a model can consider at once, covering both the prompt and the output.",
+    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process."
+   ],
+   "answer": 3,
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": null,
+   "term": "Diffusion Model"
   }
  ],
  "sources": [
@@ -532,7 +613,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "name": "OpenAI",
@@ -597,9 +678,8 @@
   {
    "name": "Import AI",
    "section": "blogs",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "The Gradient",
@@ -610,9 +690,8 @@
   {
    "name": "Latent Space",
    "section": "podcasts",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/1084089.rss"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Practical AI",
@@ -629,9 +708,8 @@
   {
    "name": "Dwarkesh Podcast",
    "section": "podcasts",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.substack.com/feed/podcast/69345.rss"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Lex Fridman",
