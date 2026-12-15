@@ -898,5 +898,145 @@
 "86761cf8ba": {
 "date": "2026-12-14",
 "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special"
+},
+"169888abba": {
+"date": "2026-12-15",
+"title": "Google opens background Computer Use to free Gemini Mac users"
+},
+"4d96fd5f89": {
+"date": "2026-12-15",
+"title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+},
+"c431160b01": {
+"date": "2026-12-15",
+"title": "Deepseek's newest model beat rivals on hacking performance and price"
+},
+"afce8991c6": {
+"date": "2026-12-15",
+"title": "Nvidia is latest to challenge Jev with its first open weight decision model"
+},
+"6efa88f56a": {
+"date": "2026-12-15",
+"title": "A new kind of cyberattack is targeting coding agents"
+},
+"cb6abc3bd1": {
+"date": "2026-12-15",
+"title": "ChatGPT: Chat, Work and Codex now share usage limits"
+},
+"8929de08e2": {
+"date": "2026-12-15",
+"title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+},
+"4c8e7aa07b": {
+"date": "2026-12-15",
+"title": "The New York Times reaches AI licensing deal with Google"
+},
+"14ad14ef5d": {
+"date": "2026-12-15",
+"title": "Will a cuter robot get physical AI into homes faster?"
+},
+"ee80c8b267": {
+"date": "2026-12-15",
+"title": "Go Contributions in the LLM Era"
+},
+"4afa42db7b": {
+"date": "2026-12-15",
+"title": "AI is getting smarter — and better at hiding what it’s up to"
+},
+"3765540da7": {
+"date": "2026-12-15",
+"title": "Muse AI now has a Windows app"
+},
+"6d93aeb792": {
+"date": "2026-12-15",
+"title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers"
+},
+"734dbc9df2": {
+"date": "2026-12-15",
+"title": "Google announces Lyria 4 music AI with more \"creative control\""
+},
+"2897132784": {
+"date": "2026-12-15",
+"title": "AI taught robots to think. Now they need to learn to move."
+},
+"0eed3d618a": {
+"date": "2026-12-15",
+"title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+},
+"175c6ba537": {
+"date": "2026-12-15",
+"title": "How Gemini 4 is helping scientists accelerate their research"
+},
+"480a0368e3": {
+"date": "2026-12-15",
+"title": "Can you trust Hugging Face downloads as a metric of success?"
+},
+"547eb3e54a": {
+"date": "2026-12-15",
+"title": "Gemini Decision 2: A frontier decision model"
+},
+"6276ecf027": {
+"date": "2026-12-15",
+"title": "AI use is accelerating. So is the gap between companies."
+},
+"b998739adf": {
+"date": "2026-12-15",
+"title": "How Meesho lets AI clear low-risk pull requests"
+},
+"ba2aeecae3": {
+"date": "2026-12-15",
+"title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+},
+"5bdd54ba68": {
+"date": "2026-12-15",
+"title": "Google Research 2026: Asking bold questions, accelerating breakthroughs"
+},
+"e533d4668b": {
+"date": "2026-12-15",
+"title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators"
+},
+"1baf47a062": {
+"date": "2026-12-15",
+"title": "BAIR at CDC 2026"
+},
+"25b638e110": {
+"date": "2026-12-15",
+"title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models"
+},
+"04de41762b": {
+"date": "2026-12-15",
+"title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy"
+},
+"3f41898032": {
+"date": "2026-12-15",
+"title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds"
+},
+"e1aa29bc75": {
+"date": "2026-12-15",
+"title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
+},
+"55d92d8e1a": {
+"date": "2026-12-15",
+"title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
+},
+"f3517b3c8b": {
+"date": "2026-12-15",
+"title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks"
+},
+"9a7329939a": {
+"date": "2026-12-15",
+"title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation"
+},
+"094406536e": {
+"date": "2026-12-15",
+"title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"
+},
+"7a7925849a": {
+"date": "2026-12-15",
+"title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding"
+},
+"b7edb1be2f": {
+"date": "2026-12-15",
+"title": "Direct Text-Driven Humanoid Control as Motion Diffusion"
 }
 }
