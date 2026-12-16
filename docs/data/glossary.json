@@ -4,8 +4,28 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 29,
+  "count": 30,
   "recent": [
+   {
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+    "url": "https://share.transistor.fm/s/0c5ed172",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "url": "https://huggingface.co/papers/2612.22951",
+    "date": "2026-12-16"
+   },
    {
     "title": "A new kind of cyberattack is targeting coding agents",
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
@@ -15,29 +35,9 @@
     "title": "AI is getting smarter — and better at hiding what it’s up to",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Muse AI now has a Windows app",
-    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-    "url": "https://huggingface.co/papers/2612.22396",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-    "url": "https://huggingface.co/papers/2612.21970",
-    "date": "2026-12-15"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -104,7 +104,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 5,
+  "count": 6,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -112,15 +112,25 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-16"
  },
  "benchmark": {
   "term": "Benchmark",
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+    "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "url": "https://huggingface.co/papers/2612.24800",
+    "date": "2026-12-16"
+   },
    {
     "title": "Deepseek's newest model beat rivals on hacking performance and price",
     "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
@@ -140,19 +150,9 @@
     "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
     "url": "https://huggingface.co/papers/2612.10884",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-    "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "computer use": {
   "term": "Computer Use",
@@ -309,8 +309,13 @@
   "category": "Models",
   "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
   "first_seen": "2026-12-09",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "date": "2026-12-16"
+   },
    {
     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
     "url": "https://huggingface.co/papers/2612.17246",
@@ -332,7 +337,7 @@
     "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-16"
  },
  "gpu": {
   "term": "GPU",
@@ -384,8 +389,18 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+    "url": "https://huggingface.co/papers/2612.21257",
+    "date": "2026-12-16"
+   },
    {
     "title": "Qwen-SVG",
     "url": "https://github.com/QwenLM/Qwen-SVG",
@@ -405,19 +420,9 @@
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "url": "https://huggingface.co/blog/allenai/molmo3",
     "date": "2026-12-04"
-   },
-   {
-    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-    "url": "https://huggingface.co/papers/2612.03216",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-    "url": "https://huggingface.co/papers/2612.01413",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-16"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -714,8 +719,18 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "url": "https://huggingface.co/papers/2612.22951",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "url": "https://huggingface.co/papers/2612.24835",
+    "date": "2026-12-16"
+   },
    {
     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
     "url": "https://huggingface.co/papers/2612.22396",
@@ -735,18 +750,8 @@
     "title": "DONK: Multiplayer World Models with Generative World State",
     "url": "https://huggingface.co/papers/2612.17162",
     "date": "2026-12-12"
-   },
-   {
-    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-    "url": "https://huggingface.co/papers/2612.14777",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
-    "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
-    "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  }
 }

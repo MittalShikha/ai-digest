@@ -1,212 +1,4 @@
 {
-"0d0d957bf3": {
-"date": "2026-12-08",
-"title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
-},
-"f5057674b7": {
-"date": "2026-12-08",
-"title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
-},
-"60abed1305": {
-"date": "2026-12-08",
-"title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive"
-},
-"a98f047f19": {
-"date": "2026-12-08",
-"title": "AI systems raise more money and collect more signatures than seasoned pros"
-},
-"b6266ce931": {
-"date": "2026-12-08",
-"title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat"
-},
-"efa09eb4f9": {
-"date": "2026-12-08",
-"title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
-},
-"3f1b15fb07": {
-"date": "2026-12-08",
-"title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
-},
-"36b582f52c": {
-"date": "2026-12-08",
-"title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
-},
-"d4327896f5": {
-"date": "2026-12-08",
-"title": "Ask HN: Is AI \"Skill\" Irrelevant?"
-},
-"dde32f4c69": {
-"date": "2026-12-08",
-"title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
-},
-"a835fb6cc8": {
-"date": "2026-12-08",
-"title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"
-},
-"779e4d3c7e": {
-"date": "2026-12-08",
-"title": "OpenAI’s chief scientist: “We must establish a stopping point”"
-},
-"f5e8afd938": {
-"date": "2026-12-08",
-"title": "AI’s cryptography scare exposed a communication problem that isn’t going away"
-},
-"1a18577788": {
-"date": "2026-12-08",
-"title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious"
-},
-"8a585589d4": {
-"date": "2026-12-08",
-"title": "Ars Live: How to make sure AI benefits society"
-},
-"dbb2285f26": {
-"date": "2026-12-08",
-"title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
-},
-"819f28e69b": {
-"date": "2026-12-08",
-"title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-},
-"9d51c1bcf2": {
-"date": "2026-12-08",
-"title": "Introducing MedGemma 2: Our most capable open model for health AI developers"
-},
-"cf4c73d793": {
-"date": "2026-12-08",
-"title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-},
-"ebacc5aff5": {
-"date": "2026-12-08",
-"title": "A web app for running live transcription through Cohere Transcribe 2"
-},
-"e093bb0035": {
-"date": "2026-12-08",
-"title": "State of Open Source on Hugging Face: Fall 2026"
-},
-"a472c2a4d6": {
-"date": "2026-12-08",
-"title": "RSI's human factors"
-},
-"44c0526242": {
-"date": "2026-12-08",
-"title": "Fantastic ML Discoveries and Where to Find Them"
-},
-"e24bba949e": {
-"date": "2026-12-08",
-"title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
-},
-"71c7aad5f1": {
-"date": "2026-12-08",
-"title": "Code-driven AI illustrations are more useful than images from dedicated image models"
-},
-"3a43099464": {
-"date": "2026-12-08",
-"title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787"
-},
-"080e965a87": {
-"date": "2026-12-08",
-"title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party"
-},
-"cfc5d84749": {
-"date": "2026-12-08",
-"title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
-},
-"4802e16531": {
-"date": "2026-12-08",
-"title": "Can A.I. Help You Get a Second Date?"
-},
-"9ccc705138": {
-"date": "2026-12-08",
-"title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds"
-},
-"65bdf34714": {
-"date": "2026-12-08",
-"title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer"
-},
-"9e32ff95a6": {
-"date": "2026-12-08",
-"title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots"
-},
-"dcfcaabde7": {
-"date": "2026-12-08",
-"title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
-},
-"193b0984a9": {
-"date": "2026-12-08",
-"title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation"
-},
-"1a5d355e23": {
-"date": "2026-12-08",
-"title": "Nanolize Code with Agents"
-},
-"c7aeeb9ef6": {
-"date": "2026-12-08",
-"title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild"
-},
-"e3bb89076d": {
-"date": "2026-12-08",
-"title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models"
-},
-"b7b25d6dbe": {
-"date": "2026-12-08",
-"title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"
-},
-"ad98431ea3": {
-"date": "2026-12-08",
-"title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image"
-},
-"c06e0feab8": {
-"date": "2026-12-08",
-"title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
-},
-"efa3365731": {
-"date": "2026-12-08",
-"title": "Jeveration: A frozen vision-language model –> 512 px image as one decision"
-},
-"0c68acc743": {
-"date": "2026-12-08",
-"title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?"
-},
-"6ef683c0e4": {
-"date": "2026-12-08",
-"title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
-},
-"1d57f0c6bd": {
-"date": "2026-12-08",
-"title": "The Verge’s 2026 in review"
-},
-"9d8294588b": {
-"date": "2026-12-08",
-"title": "Millennium expands access to OpenAI models and expertise"
-},
-"5a3da60e49": {
-"date": "2026-12-08",
-"title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI"
-},
-"5cc76b6f65": {
-"date": "2026-12-08",
-"title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method"
-},
-"de23576704": {
-"date": "2026-12-08",
-"title": "Anthropic & OpenAI should release their secret internal models"
-},
-"02ec769a04": {
-"date": "2026-12-08",
-"title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly"
-},
-"4292ab1b15": {
-"date": "2026-12-08",
-"title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
-},
-"1df6603832": {
-"date": "2026-12-08",
-"title": "Local LLM Development is here?"
-},
-"c2bbf368ec": {
-"date": "2026-12-08",
-"title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
-},
 "88d5387b91": {
 "date": "2026-12-09",
 "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
@@ -1038,5 +830,133 @@
 "b7edb1be2f": {
 "date": "2026-12-15",
 "title": "Direct Text-Driven Humanoid Control as Motion Diffusion"
+},
+"65bcd918dd": {
+"date": "2026-12-16",
+"title": "ChatGPT and Claude often keep using personal details after agreeing to forget them"
+},
+"3e457bc640": {
+"date": "2026-12-16",
+"title": "ChatGPT’s Skydive is a wild vision of the AI computer future"
+},
+"ec96568345": {
+"date": "2026-12-16",
+"title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+},
+"a629fa486f": {
+"date": "2026-12-16",
+"title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
+},
+"e04ac360ed": {
+"date": "2026-12-16",
+"title": "Gemini Decision 2"
+},
+"c08d0e268c": {
+"date": "2026-12-16",
+"title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+},
+"50a4dae2f9": {
+"date": "2026-12-16",
+"title": "Making data security an advantage in the AI era"
+},
+"91d0dd82b0": {
+"date": "2026-12-16",
+"title": "AI shopping is glitchy, messy, and maybe great for business"
+},
+"69aa693c4a": {
+"date": "2026-12-16",
+"title": "AI attack tools are making margin calls on tech debt"
+},
+"8d295b7ed0": {
+"date": "2026-12-16",
+"title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+},
+"b68be167f1": {
+"date": "2026-12-16",
+"title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
+},
+"4b418c76bf": {
+"date": "2026-12-16",
+"title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs"
+},
+"0f14ce5d69": {
+"date": "2026-12-16",
+"title": "Nvidia reportedly pauses AI chip shipments to China"
+},
+"8084db0a1c": {
+"date": "2026-12-16",
+"title": "AI agents are running into a busywork problem"
+},
+"e7d1442e16": {
+"date": "2026-12-16",
+"title": "Ollive AI keeps agents in check with the Decisions API and Codex"
+},
+"7b1a45eb0a": {
+"date": "2026-12-16",
+"title": "Building Robust and Domain-Adapted Tabular Foundation Models"
+},
+"a914997cff": {
+"date": "2026-12-16",
+"title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+},
+"bab42aca15": {
+"date": "2026-12-16",
+"title": "How Deutsche Telekom turns conversation into connection"
+},
+"ae32fbd774": {
+"date": "2026-12-16",
+"title": "Lyria 4: Evolving music generation into co-production"
+},
+"659e6e336b": {
+"date": "2026-12-16",
+"title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
+},
+"ebacc5aff5": {
+"date": "2026-12-16",
+"title": "A web app for running live transcription through Cohere Transcribe 2"
+},
+"a472c2a4d6": {
+"date": "2026-12-16",
+"title": "RSI's human factors"
+},
+"8fe77cc20e": {
+"date": "2026-12-16",
+"title": "360°-JEPA: Latent Prediction Is All You Need"
+},
+"cfa5f4c852": {
+"date": "2026-12-16",
+"title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+},
+"c21225034e": {
+"date": "2026-12-16",
+"title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue"
+},
+"80b37d1f62": {
+"date": "2026-12-16",
+"title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry"
+},
+"652e300431": {
+"date": "2026-12-16",
+"title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation"
+},
+"de9ed562e8": {
+"date": "2026-12-16",
+"title": "Finding scientific opportunities for artificial intelligence"
+},
+"cc28a62b65": {
+"date": "2026-12-16",
+"title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future"
+},
+"1cf53a62aa": {
+"date": "2026-12-16",
+"title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding"
+},
+"f3b4e4ab96": {
+"date": "2026-12-16",
+"title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video"
+},
+"d9faa085cd": {
+"date": "2026-12-16",
+"title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports"
 }
 }

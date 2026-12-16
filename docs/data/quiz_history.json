@@ -128,5 +128,15 @@
   "AI Alignment",
   "Foundation Model",
   "Reasoning Model"
+ ],
+ "2026-12-16": [
+  "GPU",
+  "Copyright and Training Data",
+  "Prompt Engineering",
+  "Embedding",
+  "Mixture of Experts",
+  "Vector Database",
+  "Hallucination",
+  "Retrieval-Augmented Generation"
  ]
 }
