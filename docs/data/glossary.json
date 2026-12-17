@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 30,
+  "count": 31,
   "recent": [
    {
-    "title": "AI agents are running into a busywork problem",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "date": "2026-12-16"
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "date": "2026-12-17"
    },
    {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "date": "2026-12-16"
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "date": "2026-12-17"
    },
    {
-    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
-    "url": "https://share.transistor.fm/s/0c5ed172",
-    "date": "2026-12-16"
+    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+    "url": "https://huggingface.co/papers/2612.26190",
+    "date": "2026-12-17"
    },
    {
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "url": "https://huggingface.co/papers/2612.22951",
-    "date": "2026-12-16"
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "date": "2026-12-17"
    },
    {
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "date": "2026-12-15"
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "url": "https://huggingface.co/papers/2612.26079",
+    "date": "2026-12-17"
    },
    {
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "date": "2026-12-15"
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "url": "https://huggingface.co/papers/2612.24625",
+    "date": "2026-12-17"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -104,7 +104,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 6,
+  "count": 7,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -112,7 +112,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -239,8 +239,13 @@
   "category": "Models",
   "definition": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
   "first_seen": "2026-12-01",
-  "count": 6,
+  "count": 7,
   "recent": [
+   {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "date": "2026-12-17"
+   },
    {
     "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
     "url": "https://huggingface.co/papers/2612.05524",
@@ -265,14 +270,9 @@
     "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
     "url": "https://huggingface.co/papers/2611.41909",
     "date": "2026-12-01"
-   },
-   {
-    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-    "url": "https://huggingface.co/papers/2611.41506",
-    "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-17"
  },
  "embedding": {
   "term": "Embedding",
@@ -389,8 +389,13 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 12,
+  "count": 13,
   "recent": [
+   {
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "url": "https://huggingface.co/papers/2612.26075",
+    "date": "2026-12-17"
+   },
    {
     "title": "Gemini Decision 2",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -415,14 +420,9 @@
     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
     "url": "https://huggingface.co/papers/2612.05233",
     "date": "2026-12-05"
-   },
-   {
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "url": "https://huggingface.co/blog/allenai/molmo3",
-    "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -579,8 +579,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "url": "https://huggingface.co/papers/2612.24998",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "url": "https://huggingface.co/papers/2612.24271",
+    "date": "2026-12-17"
+   },
    {
     "title": "Will a cuter robot get physical AI into homes faster?",
     "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
@@ -600,19 +610,9 @@
     "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
     "url": "https://huggingface.co/papers/2612.22772",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "Real-Time VLAs with World Model Foresight",
-    "url": "https://huggingface.co/papers/2612.17132",
-    "date": "2026-12-12"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-17"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -719,8 +719,23 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 10,
+  "count": 11,
   "recent": [
+   {
+    "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+    "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "date": "2026-12-17"
+   },
    {
     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
     "url": "https://huggingface.co/papers/2612.22951",
@@ -735,23 +750,8 @@
     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
     "url": "https://huggingface.co/papers/2612.22396",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-    "url": "https://huggingface.co/papers/2612.22806",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Real-Time VLAs with World Model Foresight",
-    "url": "https://huggingface.co/papers/2612.17132",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "DONK: Multiplayer World Models with Generative World State",
-    "url": "https://huggingface.co/papers/2612.17162",
-    "date": "2026-12-12"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  }
 }

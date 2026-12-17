@@ -138,5 +138,15 @@
   "Vector Database",
   "Hallucination",
   "Retrieval-Augmented Generation"
+ ],
+ "2026-12-17": [
+  "Quantization",
+  "Token",
+  "Inference",
+  "Fine-tuning",
+  "AGI",
+  "Neural Network",
+  "Interpretability",
+  "Distillation"
  ]
 }
