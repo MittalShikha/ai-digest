@@ -1,14 +1,4 @@
 {
- "2026-12-03": [
-  "AI Agent",
-  "Reinforcement Learning",
-  "Multimodal",
-  "Benchmark",
-  "Open-Weight Model",
-  "AI Coding Assistant",
-  "Data Center",
-  "Diffusion Model"
- ],
  "2026-12-04": [
   "Video Generation",
   "Transformer",
@@ -148,5 +138,15 @@
   "Neural Network",
   "Interpretability",
   "Distillation"
+ ],
+ "2026-12-18": [
+  "AI Agent",
+  "Benchmark",
+  "Reinforcement Learning",
+  "Multimodal",
+  "Open-Weight Model",
+  "Guardrails",
+  "Speech Recognition",
+  "Computer Use"
  ]
 }

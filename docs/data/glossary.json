@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 31,
+  "count": 32,
   "recent": [
    {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "date": "2026-12-17"
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-18"
    },
    {
-    "title": "Is insurance the answer?",
-    "url": "https://openai.com/index/is-insurance-the-answer",
-    "date": "2026-12-17"
+    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "date": "2026-12-18"
    },
    {
-    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-    "url": "https://huggingface.co/papers/2612.26190",
-    "date": "2026-12-17"
+    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "date": "2026-12-18"
    },
    {
-    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-    "url": "https://huggingface.co/papers/2612.26709",
-    "date": "2026-12-17"
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-18"
    },
    {
-    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-    "url": "https://huggingface.co/papers/2612.26079",
-    "date": "2026-12-17"
+    "title": "An AI Agent Walks Into a Bank…",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "date": "2026-12-18"
    },
    {
-    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-    "url": "https://huggingface.co/papers/2612.24625",
-    "date": "2026-12-17"
+    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+    "url": "https://share.transistor.fm/s/0c5ed172",
+    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -104,7 +104,7 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 7,
+  "count": 8,
   "recent": [
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
@@ -112,15 +112,35 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "benchmark": {
   "term": "Benchmark",
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 15,
+  "count": 16,
   "recent": [
+   {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+    "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "url": "https://huggingface.co/papers/2612.27404",
+    "date": "2026-12-18"
+   },
    {
     "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
     "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
@@ -130,29 +150,9 @@
     "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
     "url": "https://huggingface.co/papers/2612.24800",
     "date": "2026-12-16"
-   },
-   {
-    "title": "Deepseek's newest model beat rivals on hacking performance and price",
-    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-    "url": "https://huggingface.co/papers/2612.21487",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
-    "url": "https://huggingface.co/papers/2612.10884",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-18"
  },
  "computer use": {
   "term": "Computer Use",
@@ -294,15 +294,20 @@
   "category": "Training",
   "definition": "Further training of a pre-trained model on a smaller, task-specific dataset, so it adapts to a domain, style or task without being trained from scratch.",
   "first_seen": "2026-12-10",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-18"
+   },
    {
     "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
     "url": "https://huggingface.co/papers/2612.14355",
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-18"
  },
  "foundation model": {
   "term": "Foundation Model",
@@ -579,40 +584,40 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 12,
+  "count": 13,
   "recent": [
    {
-    "title": "Grounding Dexterous World Action Models in Physical Representations",
-    "url": "https://huggingface.co/papers/2612.24998",
-    "date": "2026-12-17"
+    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "date": "2026-12-18"
    },
    {
-    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-    "url": "https://huggingface.co/papers/2612.24271",
-    "date": "2026-12-17"
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "url": "https://huggingface.co/papers/2612.27404",
+    "date": "2026-12-18"
    },
    {
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "date": "2026-12-15"
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "url": "https://huggingface.co/papers/2612.29072",
+    "date": "2026-12-18"
    },
    {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "date": "2026-12-15"
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "url": "https://huggingface.co/papers/2612.29037",
+    "date": "2026-12-18"
    },
    {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "date": "2026-12-15"
+    "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+    "url": "https://huggingface.co/papers/2612.25719",
+    "date": "2026-12-18"
    },
    {
-    "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
-    "url": "https://huggingface.co/papers/2612.22772",
-    "date": "2026-12-15"
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "url": "https://huggingface.co/papers/2612.26425",
+    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -719,8 +724,13 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 11,
+  "count": 12,
   "recent": [
+   {
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "url": "https://huggingface.co/papers/2612.26425",
+    "date": "2026-12-18"
+   },
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
     "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
@@ -745,13 +755,8 @@
     "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
     "url": "https://huggingface.co/papers/2612.24835",
     "date": "2026-12-16"
-   },
-   {
-    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-    "url": "https://huggingface.co/papers/2612.22396",
-    "date": "2026-12-15"
    }
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  }
 }
