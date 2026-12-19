@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 32,
+  "count": 33,
   "recent": [
+   {
+    "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+    "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "url": "https://huggingface.co/papers/2612.29142",
+    "date": "2026-12-19"
+   },
    {
     "title": "Mistral 5 Nano and Flash",
     "url": "https://mistral.ai/news/mistral-5/",
     "date": "2026-12-18"
-   },
-   {
-    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "An AI Agent Walks Into a Bank…",
-    "url": "https://share.transistor.fm/s/687949d4",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
-    "url": "https://share.transistor.fm/s/0c5ed172",
-    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -294,8 +294,13 @@
   "category": "Training",
   "definition": "Further training of a pre-trained model on a smaller, task-specific dataset, so it adapts to a domain, style or task without being trained from scratch.",
   "first_seen": "2026-12-10",
-  "count": 2,
+  "count": 3,
   "recent": [
+   {
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "date": "2026-12-19"
+   },
    {
     "title": "Mistral 5 Nano and Flash",
     "url": "https://mistral.ai/news/mistral-5/",
@@ -307,15 +312,30 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "foundation model": {
   "term": "Foundation Model",
   "category": "Models",
   "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
   "first_seen": "2026-12-09",
-  "count": 4,
+  "count": 5,
   "recent": [
+   {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "date": "2026-12-19"
+   },
    {
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
@@ -330,19 +350,9 @@
     "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
     "url": "https://huggingface.co/papers/2612.16321",
     "date": "2026-12-11"
-   },
-   {
-    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-    "url": "https://huggingface.co/papers/2612.13675",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-    "url": "https://huggingface.co/papers/2612.12434",
-    "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-19"
  },
  "gpu": {
   "term": "GPU",
@@ -584,8 +594,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "url": "https://huggingface.co/papers/2612.28590",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "url": "https://huggingface.co/papers/2612.28983",
+    "date": "2026-12-19"
+   },
    {
     "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
     "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
@@ -605,19 +625,9 @@
     "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
     "url": "https://huggingface.co/papers/2612.29037",
     "date": "2026-12-18"
-   },
-   {
-    "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-    "url": "https://huggingface.co/papers/2612.25719",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-    "url": "https://huggingface.co/papers/2612.26425",
-    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -684,8 +694,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+    "url": "https://huggingface.co/papers/2612.29360",
+    "date": "2026-12-19"
+   },
    {
     "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
     "url": "https://huggingface.co/papers/2612.12225",
@@ -710,22 +725,37 @@
     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
     "url": "https://huggingface.co/papers/2611.40926",
     "date": "2026-12-01"
-   },
-   {
-    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-    "url": "https://huggingface.co/papers/2611.41506",
-    "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-19"
  },
  "video generation": {
   "term": "Video Generation",
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 12,
+  "count": 13,
   "recent": [
+   {
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "url": "https://huggingface.co/papers/2612.28590",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "url": "https://huggingface.co/papers/2612.29130",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "url": "https://huggingface.co/papers/2612.28983",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+    "url": "https://huggingface.co/papers/2612.29445",
+    "date": "2026-12-19"
+   },
    {
     "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
     "url": "https://huggingface.co/papers/2612.26425",
@@ -735,28 +765,8 @@
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
     "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "url": "https://huggingface.co/papers/2612.25958",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-    "url": "https://huggingface.co/papers/2612.26709",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "url": "https://huggingface.co/papers/2612.22951",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-    "url": "https://huggingface.co/papers/2612.24835",
-    "date": "2026-12-16"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  }
 }

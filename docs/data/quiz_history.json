@@ -1,14 +1,4 @@
 {
- "2026-12-04": [
-  "Video Generation",
-  "Transformer",
-  "Tool Use",
-  "Quantization",
-  "Pre-training",
-  "AI Alignment",
-  "Guardrails",
-  "Computer Use"
- ],
  "2026-12-05": [
   "Reasoning Model",
   "Foundation Model",
@@ -148,5 +138,15 @@
   "Guardrails",
   "Speech Recognition",
   "Computer Use"
+ ],
+ "2026-12-19": [
+  "Video Generation",
+  "Transformer",
+  "LoRA",
+  "Text-to-Speech",
+  "Attention",
+  "Diffusion Model",
+  "AI Coding Assistant",
+  "Small Language Model"
  ]
 }

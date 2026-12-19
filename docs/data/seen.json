@@ -1,136 +1,4 @@
 {
-"c1f0658109": {
-"date": "2026-12-11",
-"title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
-},
-"eccf946fc5": {
-"date": "2026-12-11",
-"title": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
-},
-"ecd947f27e": {
-"date": "2026-12-11",
-"title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down"
-},
-"b7e864da93": {
-"date": "2026-12-11",
-"title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
-},
-"ab338dccae": {
-"date": "2026-12-11",
-"title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code"
-},
-"716e5c513e": {
-"date": "2026-12-11",
-"title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
-},
-"fd1350157a": {
-"date": "2026-12-11",
-"title": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
-},
-"5263ad0c38": {
-"date": "2026-12-11",
-"title": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-},
-"5420415420": {
-"date": "2026-12-11",
-"title": "Elizabeth Warren is sharpening her knives for the AI industry"
-},
-"f5ce7f711b": {
-"date": "2026-12-11",
-"title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
-},
-"d02666a730": {
-"date": "2026-12-11",
-"title": "Google’s new Gemini transcription models are built right into the app"
-},
-"a53e8e7f73": {
-"date": "2026-12-11",
-"title": "Gemini Notebook upgrade promises 93% fewer hallucinations"
-},
-"34b91454b0": {
-"date": "2026-12-11",
-"title": "The minimalist phones are starting to figure it out"
-},
-"b408acb8bb": {
-"date": "2026-12-11",
-"title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
-},
-"e9e709dd79": {
-"date": "2026-12-11",
-"title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-},
-"347d71f1c4": {
-"date": "2026-12-11",
-"title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-},
-"6bfe8dfb4e": {
-"date": "2026-12-11",
-"title": "10 years: From a landmark paper to one million AI eye screenings"
-},
-"278c1a4cbf": {
-"date": "2026-12-11",
-"title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
-},
-"ea9365aaf4": {
-"date": "2026-12-11",
-"title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
-},
-"f21ee4ef23": {
-"date": "2026-12-11",
-"title": "Reconstructing molecular structures with AI"
-},
-"2ec9060bd9": {
-"date": "2026-12-11",
-"title": "Accurate, robust transcription for real-world audio"
-},
-"dd771960aa": {
-"date": "2026-12-11",
-"title": "Easing power grid congestion"
-},
-"b35b31c9f2": {
-"date": "2026-12-11",
-"title": "Advice for new people in ML"
-},
-"7b9c5c8b7e": {
-"date": "2026-12-11",
-"title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications"
-},
-"791be3e0a3": {
-"date": "2026-12-11",
-"title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering"
-},
-"23d9176a6c": {
-"date": "2026-12-11",
-"title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models"
-},
-"274d9af97c": {
-"date": "2026-12-11",
-"title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
-},
-"2f727dd0be": {
-"date": "2026-12-11",
-"title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
-},
-"1715c39d24": {
-"date": "2026-12-11",
-"title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
-},
-"6049d945e9": {
-"date": "2026-12-11",
-"title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement"
-},
-"d339d76c9e": {
-"date": "2026-12-11",
-"title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models"
-},
-"ed8630632a": {
-"date": "2026-12-11",
-"title": "Can Coding Agents Build Search Engines?"
-},
-"5972ad294a": {
-"date": "2026-12-11",
-"title": "Code as Pixels: Language Model Programs for Better Image Diffusion"
-},
 "a0beaac744": {
 "date": "2026-12-12",
 "title": "GPT-6.3 Astra"
@@ -930,5 +798,145 @@
 "db082cdccc": {
 "date": "2026-12-18",
 "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"
+},
+"0aac0c93d4": {
+"date": "2026-12-19",
+"title": "Three bugs in Anthropic's verified Rattle parser"
+},
+"fb9ba942e8": {
+"date": "2026-12-19",
+"title": "Gemini Helium"
+},
+"5a77f8cdd4": {
+"date": "2026-12-19",
+"title": "Anthropic's Rattle Language"
+},
+"2fe628f83e": {
+"date": "2026-12-19",
+"title": "ChatGPT’s Skydive voice control is now on Windows"
+},
+"2229bf4ae6": {
+"date": "2026-12-19",
+"title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+},
+"1d8802d127": {
+"date": "2026-12-19",
+"title": "Mom sues Google, says Gemini urged teen daughter to run away"
+},
+"81712eebd4": {
+"date": "2026-12-19",
+"title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
+},
+"06d6426bd3": {
+"date": "2026-12-19",
+"title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+},
+"3b71120326": {
+"date": "2026-12-19",
+"title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+},
+"2d01740fb7": {
+"date": "2026-12-19",
+"title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+},
+"b92221d49b": {
+"date": "2026-12-19",
+"title": "Anthropic wants to solve biology. It needs scientists’ help."
+},
+"dc02f8c9c1": {
+"date": "2026-12-19",
+"title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
+},
+"d714817ae2": {
+"date": "2026-12-19",
+"title": "OpenAI adds live video chat to ChatGPT"
+},
+"5d21ce2fab": {
+"date": "2026-12-19",
+"title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+},
+"d2f963af8d": {
+"date": "2026-12-19",
+"title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+},
+"31f53144ef": {
+"date": "2026-12-19",
+"title": "Mathematical proof discovery with Gemini"
+},
+"d7e1ba763c": {
+"date": "2026-12-19",
+"title": "How we built Intelligent UI in ChatGPT"
+},
+"82e2ef08ec": {
+"date": "2026-12-19",
+"title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+},
+"2bce7c1a02": {
+"date": "2026-12-19",
+"title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+},
+"8f6c1dc47e": {
+"date": "2026-12-19",
+"title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+},
+"f4110be563": {
+"date": "2026-12-19",
+"title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+},
+"278c1a4cbf": {
+"date": "2026-12-19",
+"title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
+},
+"2ec9060bd9": {
+"date": "2026-12-19",
+"title": "Accurate, robust transcription for real-world audio"
+},
+"dd771960aa": {
+"date": "2026-12-19",
+"title": "Easing power grid congestion"
+},
+"b35b31c9f2": {
+"date": "2026-12-19",
+"title": "Advice for new people in ML"
+},
+"331b436307": {
+"date": "2026-12-19",
+"title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+},
+"2e42b90dc6": {
+"date": "2026-12-19",
+"title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+},
+"4a61230312": {
+"date": "2026-12-19",
+"title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+},
+"7a08bef75e": {
+"date": "2026-12-19",
+"title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+},
+"c37397a821": {
+"date": "2026-12-19",
+"title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching"
+},
+"d9f159d8e1": {
+"date": "2026-12-19",
+"title": "EMCoP: Efficient Multi-Task Cooperative Perception"
+},
+"4a56307fe3": {
+"date": "2026-12-19",
+"title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+},
+"d0688ed982": {
+"date": "2026-12-19",
+"title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning"
+},
+"8467528618": {
+"date": "2026-12-19",
+"title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation"
+},
+"90bf9525c7": {
+"date": "2026-12-19",
+"title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"
 }
 }
