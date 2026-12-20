@@ -4,8 +4,23 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 33,
+  "count": 34,
   "recent": [
+   {
+    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "An AI Agent Walks Into a Bank…",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+    "url": "https://share.transistor.fm/s/0c5ed172",
+    "date": "2026-12-20"
+   },
    {
     "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
     "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
@@ -20,24 +35,9 @@
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
     "date": "2026-12-19"
-   },
-   {
-    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-    "url": "https://huggingface.co/papers/2612.28817",
-    "date": "2026-12-19"
-   },
-   {
-    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-    "url": "https://huggingface.co/papers/2612.29142",
-    "date": "2026-12-19"
-   },
-   {
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -119,8 +119,18 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 16,
+  "count": 17,
   "recent": [
+   {
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+    "url": "https://huggingface.co/papers/2612.29327",
+    "date": "2026-12-20"
+   },
    {
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -140,19 +150,24 @@
     "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
     "url": "https://huggingface.co/papers/2612.27404",
     "date": "2026-12-18"
-   },
-   {
-    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-    "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-    "url": "https://huggingface.co/papers/2612.24800",
-    "date": "2026-12-16"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-20"
+ },
+ "chain of thought": {
+  "term": "Chain of Thought",
+  "category": "Techniques",
+  "definition": "Prompting or training a model to write out intermediate reasoning steps before its final answer. This often improves accuracy on multi-step problems.",
+  "first_seen": "2026-12-20",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+    "url": "https://huggingface.co/papers/2612.28819",
+    "date": "2026-12-20"
+   }
+  ],
+  "last_seen": "2026-12-20"
  },
  "computer use": {
   "term": "Computer Use",
@@ -534,8 +549,13 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 3,
+  "count": 4,
   "recent": [
+   {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "date": "2026-12-20"
+   },
    {
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -547,15 +567,20 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-20"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 12,
+  "count": 13,
   "recent": [
+   {
+    "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+    "url": "https://huggingface.co/papers/2612.29253",
+    "date": "2026-12-20"
+   },
    {
     "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
     "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
@@ -580,14 +605,9 @@
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "url": "https://huggingface.co/papers/2612.02557",
     "date": "2026-12-03"
-   },
-   {
-    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-    "url": "https://huggingface.co/papers/2612.03900",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-20"
  },
  "robotics foundation model": {
   "term": "Robotics Foundation Model",
@@ -694,8 +714,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "date": "2026-12-20"
+   },
    {
     "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
     "url": "https://huggingface.co/papers/2612.29360",
@@ -720,14 +745,9 @@
     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
     "url": "https://huggingface.co/papers/2612.06318",
     "date": "2026-12-05"
-   },
-   {
-    "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
-    "url": "https://huggingface.co/papers/2611.40926",
-    "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "video generation": {
   "term": "Video Generation",

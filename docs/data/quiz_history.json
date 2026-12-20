@@ -1,14 +1,4 @@
 {
- "2026-12-05": [
-  "Reasoning Model",
-  "Foundation Model",
-  "Distillation",
-  "Jailbreak",
-  "Robotics Foundation Model",
-  "Edge AI",
-  "Large Language Model",
-  "Inference"
- ],
  "2026-12-06": [
   "Prompt Engineering",
   "Copyright and Training Data",
@@ -148,5 +138,15 @@
   "Diffusion Model",
   "AI Coding Assistant",
   "Small Language Model"
+ ],
+ "2026-12-20": [
+  "Reasoning Model",
+  "Chain of Thought",
+  "Pre-training",
+  "Large Language Model",
+  "Foundation Model",
+  "Robotics Foundation Model",
+  "Tool Use",
+  "AI Alignment"
  ]
 }
