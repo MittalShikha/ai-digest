@@ -1,14 +1,4 @@
 {
- "2026-12-06": [
-  "Prompt Engineering",
-  "Copyright and Training Data",
-  "Embedding",
-  "GPU",
-  "Mixture of Experts",
-  "Speculative Decoding",
-  "Hallucination",
-  "State Space Model"
- ],
  "2026-12-07": [
   "Token",
   "Model Context Protocol",
@@ -148,5 +138,15 @@
   "Robotics Foundation Model",
   "Tool Use",
   "AI Alignment"
+ ],
+ "2026-12-21": [
+  "Copyright and Training Data",
+  "GPU",
+  "Data Center",
+  "Prompt Engineering",
+  "Embedding",
+  "Mixture of Experts",
+  "Model Context Protocol",
+  "Scaling Laws"
  ]
 }

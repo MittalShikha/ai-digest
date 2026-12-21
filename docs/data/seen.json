@@ -1,56 +1,4 @@
 {
-"78c63887b0": {
-"date": "2026-12-13",
-"title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes"
-},
-"c2a75195b5": {
-"date": "2026-12-13",
-"title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
-},
-"ee664cb865": {
-"date": "2026-12-13",
-"title": "OpenAI reportedly sees major revenue slowdown"
-},
-"697858ac0b": {
-"date": "2026-12-13",
-"title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
-},
-"1221b6ac42": {
-"date": "2026-12-13",
-"title": "Researchers derailed AI cyberattacks with video games"
-},
-"2ad5f6db6e": {
-"date": "2026-12-13",
-"title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
-},
-"be3cd8a122": {
-"date": "2026-12-13",
-"title": "OpenAI’s new water and power numbers are missing the big picture"
-},
-"77fc56c4ac": {
-"date": "2026-12-13",
-"title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
-},
-"534a152f98": {
-"date": "2026-12-13",
-"title": "Google may have paused its work with data labeling startup Mercor"
-},
-"6038bf24f1": {
-"date": "2026-12-13",
-"title": "Investing in San Francisco"
-},
-"349bca1a08": {
-"date": "2026-12-13",
-"title": "Phonon TTS now speaks 15 languages"
-},
-"51f2b3cffc": {
-"date": "2026-12-13",
-"title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-},
-"26704865ba": {
-"date": "2026-12-13",
-"title": "Honoring human rights defenders"
-},
 "2f4a40380f": {
 "date": "2026-12-14",
 "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control"
@@ -954,5 +902,69 @@
 "24e12215ee": {
 "date": "2026-12-20",
 "title": "AMoMo: The Future as a Query for World Motion Models"
+},
+"35e85e6448": {
+"date": "2026-12-21",
+"title": "Goodbye, Anthropic"
+},
+"eac6358bcb": {
+"date": "2026-12-21",
+"title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+},
+"293a93e689": {
+"date": "2026-12-21",
+"title": "Block Anthropic traffic from your websites"
+},
+"305e0e084d": {
+"date": "2026-12-21",
+"title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
+},
+"09001d9677": {
+"date": "2026-12-21",
+"title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
+},
+"b5bc40303c": {
+"date": "2026-12-21",
+"title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+},
+"8619b8e1c2": {
+"date": "2026-12-21",
+"title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+},
+"ca4e492657": {
+"date": "2026-12-21",
+"title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+},
+"bb3ff95e94": {
+"date": "2026-12-21",
+"title": "‘Dune’ director says ‘there’s no AI in the film’"
+},
+"c42d354102": {
+"date": "2026-12-21",
+"title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+},
+"75265be231": {
+"date": "2026-12-21",
+"title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
+},
+"d0c14dbf5a": {
+"date": "2026-12-21",
+"title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+},
+"d89c0cd582": {
+"date": "2026-12-21",
+"title": "From better models to faster inference with Etched"
+},
+"826ff95d40": {
+"date": "2026-12-21",
+"title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+},
+"824bc94222": {
+"date": "2026-12-21",
+"title": "SmolSwarm: learning to collaborate through self-distillation"
+},
+"a0d34b2f1b": {
+"date": "2026-12-21",
+"title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming"
 }
 }

@@ -4,8 +4,13 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 34,
+  "count": 35,
   "recent": [
+   {
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+    "date": "2026-12-21"
+   },
    {
     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
     "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
@@ -30,14 +35,9 @@
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "date": "2026-12-19"
-   },
-   {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "date": "2026-12-19"
    }
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -399,6 +399,31 @@
   ],
   "last_seen": "2026-12-14"
  },
+ "guardrails": {
+  "term": "Guardrails",
+  "category": "Safety",
+  "definition": "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.",
+  "first_seen": "2026-12-21",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "date": "2026-12-21"
+   }
+  ],
+  "last_seen": "2026-12-21"
+ },
  "mixture of experts": {
   "term": "Mixture of Experts",
   "category": "Architecture",
@@ -419,8 +444,13 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "date": "2026-12-21"
+   },
    {
     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
     "url": "https://huggingface.co/papers/2612.26075",
@@ -445,22 +475,27 @@
     "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
     "url": "https://huggingface.co/papers/2612.14240",
     "date": "2026-12-10"
-   },
-   {
-    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-    "url": "https://huggingface.co/papers/2612.05233",
-    "date": "2026-12-05"
    }
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-21"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Can you trust Hugging Face downloads as a metric of success?",
+    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "date": "2026-12-21"
+   },
    {
     "title": "The Open Data Behind Nemotron Models",
     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -480,19 +515,9 @@
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
     "date": "2026-12-04"
-   },
-   {
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "url": "https://huggingface.co/blog/allenai/molmo3",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-    "url": "https://huggingface.co/papers/2612.02557",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-21"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -549,7 +574,7 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 4,
+  "count": 5,
   "recent": [
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -567,7 +592,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -714,7 +739,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 15,
+  "count": 16,
   "recent": [
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -747,7 +772,7 @@
     "date": "2026-12-05"
    }
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "video generation": {
   "term": "Video Generation",
