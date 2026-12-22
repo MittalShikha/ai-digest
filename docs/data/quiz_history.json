@@ -1,14 +1,4 @@
 {
- "2026-12-07": [
-  "Token",
-  "Model Context Protocol",
-  "TPU",
-  "Synthetic Data",
-  "Text-to-Speech",
-  "Scaling Laws",
-  "Fine-tuning",
-  "Small Language Model"
- ],
  "2026-12-08": [
   "AI Agent",
   "Benchmark",
@@ -148,5 +138,15 @@
   "Mixture of Experts",
   "Model Context Protocol",
   "Scaling Laws"
+ ],
+ "2026-12-22": [
+  "Inference",
+  "Neural Network",
+  "Fine-tuning",
+  "Quantization",
+  "Zero-shot Learning",
+  "Context Window",
+  "Synthetic Data",
+  "Direct Preference Optimization"
  ]
 }
