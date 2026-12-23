@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 36,
+  "count": 37,
   "recent": [
    {
-    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-    "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-    "date": "2026-12-22"
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "date": "2026-12-23"
    },
    {
-    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-    "date": "2026-12-22"
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "date": "2026-12-23"
    },
    {
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "date": "2026-12-22"
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "date": "2026-12-23"
    },
    {
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "date": "2026-12-22"
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+    "date": "2026-12-23"
    },
    {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "date": "2026-12-22"
+    "title": "An AI Agent Walks Into a Bank…",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "date": "2026-12-23"
    },
    {
-    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-    "url": "https://huggingface.co/papers/2612.34628",
-    "date": "2026-12-22"
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "date": "2026-12-23"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-23"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -119,8 +119,13 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 18,
+  "count": 19,
   "recent": [
+   {
+    "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+    "url": "https://huggingface.co/papers/2612.37602",
+    "date": "2026-12-23"
+   },
    {
     "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
     "url": "https://huggingface.co/papers/2612.33569",
@@ -145,14 +150,9 @@
     "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
     "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
     "date": "2026-12-18"
-   },
-   {
-    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-    "url": "https://huggingface.co/papers/2612.29238",
-    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-23"
  },
  "chain of thought": {
   "term": "Chain of Thought",
@@ -484,8 +484,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 15,
+  "count": 16,
   "recent": [
+   {
+    "title": "Intellect-4",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "date": "2026-12-23"
+   },
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
@@ -510,22 +515,27 @@
     "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
     "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-    "date": "2026-12-04"
    }
   ],
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-23"
  },
  "pre-training": {
   "term": "Pre-training",
   "category": "Training",
   "definition": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
   "first_seen": "2026-12-03",
-  "count": 4,
+  "count": 5,
   "recent": [
+   {
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "url": "https://huggingface.co/papers/2612.37744",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "VOVR: Effective Vision-Only Video Restoration",
+    "url": "https://huggingface.co/papers/2612.37737",
+    "date": "2026-12-23"
+   },
    {
     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -545,14 +555,9 @@
     "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
     "url": "https://huggingface.co/papers/2612.03900",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-    "url": "https://huggingface.co/papers/2612.01153",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-23"
  },
  "prompt engineering": {
   "term": "Prompt Engineering",
@@ -604,8 +609,13 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "Intellect-4",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "date": "2026-12-23"
+   },
    {
     "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
     "url": "https://huggingface.co/papers/2612.29253",
@@ -630,22 +640,32 @@
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "date": "2026-12-06"
-   },
-   {
-    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-    "url": "https://huggingface.co/papers/2612.02557",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-23"
  },
  "robotics foundation model": {
   "term": "Robotics Foundation Model",
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 15,
+  "count": 16,
   "recent": [
+   {
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "date": "2026-12-23"
+   },
    {
     "title": "Robots build solar farms as US solar power growth faces labor shortage",
     "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
@@ -660,24 +680,9 @@
     "title": "Keep Moving, Robot",
     "url": "https://huggingface.co/papers/2612.35234",
     "date": "2026-12-22"
-   },
-   {
-    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-    "url": "https://huggingface.co/papers/2612.35146",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-    "url": "https://huggingface.co/papers/2612.28590",
-    "date": "2026-12-19"
-   },
-   {
-    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-    "url": "https://huggingface.co/papers/2612.28983",
-    "date": "2026-12-19"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-23"
  },
  "small language model": {
   "term": "Small Language Model",

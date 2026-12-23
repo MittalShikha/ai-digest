@@ -1,14 +1,4 @@
 {
- "2026-12-08": [
-  "AI Agent",
-  "Benchmark",
-  "Multimodal",
-  "Open-Weight Model",
-  "Speech Recognition",
-  "Zero-shot Learning",
-  "Reinforcement Learning",
-  "Diffusion Model"
- ],
  "2026-12-09": [
   "Video Generation",
   "Data Center",
@@ -148,5 +138,15 @@
   "Context Window",
   "Synthetic Data",
   "Direct Preference Optimization"
+ ],
+ "2026-12-23": [
+  "AI Agent",
+  "Reinforcement Learning",
+  "Open-Weight Model",
+  "Benchmark",
+  "Computer Use",
+  "Token",
+  "Multimodal",
+  "Guardrails"
  ]
 }

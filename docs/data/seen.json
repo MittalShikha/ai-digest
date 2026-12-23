@@ -1,144 +1,4 @@
 {
-"169888abba": {
-"date": "2026-12-15",
-"title": "Google opens background Computer Use to free Gemini Mac users"
-},
-"4d96fd5f89": {
-"date": "2026-12-15",
-"title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
-},
-"c431160b01": {
-"date": "2026-12-15",
-"title": "Deepseek's newest model beat rivals on hacking performance and price"
-},
-"afce8991c6": {
-"date": "2026-12-15",
-"title": "Nvidia is latest to challenge Jev with its first open weight decision model"
-},
-"6efa88f56a": {
-"date": "2026-12-15",
-"title": "A new kind of cyberattack is targeting coding agents"
-},
-"cb6abc3bd1": {
-"date": "2026-12-15",
-"title": "ChatGPT: Chat, Work and Codex now share usage limits"
-},
-"8929de08e2": {
-"date": "2026-12-15",
-"title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
-},
-"4c8e7aa07b": {
-"date": "2026-12-15",
-"title": "The New York Times reaches AI licensing deal with Google"
-},
-"14ad14ef5d": {
-"date": "2026-12-15",
-"title": "Will a cuter robot get physical AI into homes faster?"
-},
-"ee80c8b267": {
-"date": "2026-12-15",
-"title": "Go Contributions in the LLM Era"
-},
-"4afa42db7b": {
-"date": "2026-12-15",
-"title": "AI is getting smarter — and better at hiding what it’s up to"
-},
-"3765540da7": {
-"date": "2026-12-15",
-"title": "Muse AI now has a Windows app"
-},
-"6d93aeb792": {
-"date": "2026-12-15",
-"title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers"
-},
-"734dbc9df2": {
-"date": "2026-12-15",
-"title": "Google announces Lyria 4 music AI with more \"creative control\""
-},
-"2897132784": {
-"date": "2026-12-15",
-"title": "AI taught robots to think. Now they need to learn to move."
-},
-"0eed3d618a": {
-"date": "2026-12-15",
-"title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-},
-"175c6ba537": {
-"date": "2026-12-15",
-"title": "How Gemini 4 is helping scientists accelerate their research"
-},
-"480a0368e3": {
-"date": "2026-12-15",
-"title": "Can you trust Hugging Face downloads as a metric of success?"
-},
-"547eb3e54a": {
-"date": "2026-12-15",
-"title": "Gemini Decision 2: A frontier decision model"
-},
-"6276ecf027": {
-"date": "2026-12-15",
-"title": "AI use is accelerating. So is the gap between companies."
-},
-"b998739adf": {
-"date": "2026-12-15",
-"title": "How Meesho lets AI clear low-risk pull requests"
-},
-"ba2aeecae3": {
-"date": "2026-12-15",
-"title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-},
-"5bdd54ba68": {
-"date": "2026-12-15",
-"title": "Google Research 2026: Asking bold questions, accelerating breakthroughs"
-},
-"e533d4668b": {
-"date": "2026-12-15",
-"title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators"
-},
-"1baf47a062": {
-"date": "2026-12-15",
-"title": "BAIR at CDC 2026"
-},
-"25b638e110": {
-"date": "2026-12-15",
-"title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models"
-},
-"04de41762b": {
-"date": "2026-12-15",
-"title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy"
-},
-"3f41898032": {
-"date": "2026-12-15",
-"title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds"
-},
-"e1aa29bc75": {
-"date": "2026-12-15",
-"title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
-},
-"55d92d8e1a": {
-"date": "2026-12-15",
-"title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
-},
-"f3517b3c8b": {
-"date": "2026-12-15",
-"title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks"
-},
-"9a7329939a": {
-"date": "2026-12-15",
-"title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation"
-},
-"094406536e": {
-"date": "2026-12-15",
-"title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"
-},
-"7a7925849a": {
-"date": "2026-12-15",
-"title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding"
-},
-"b7edb1be2f": {
-"date": "2026-12-15",
-"title": "Direct Text-Driven Humanoid Control as Motion Diffusion"
-},
 "65bcd918dd": {
 "date": "2026-12-16",
 "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them"
@@ -1010,5 +870,145 @@
 "5e752b8854": {
 "date": "2026-12-22",
 "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents"
+},
+"89ef39eb0c": {
+"date": "2026-12-23",
+"title": "Mistral Discovery: Frontier AI in the hands of scientists"
+},
+"b441cd3bb9": {
+"date": "2026-12-23",
+"title": "I'm canceling my Anthropic Max subscription"
+},
+"4df21df891": {
+"date": "2026-12-23",
+"title": "Ask HN: Where did you move to from Claude Code"
+},
+"69d81255c4": {
+"date": "2026-12-23",
+"title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses"
+},
+"0af6fde59d": {
+"date": "2026-12-23",
+"title": "Anthropic says AI agents now handle roughly half of its AI research work"
+},
+"17308d4c21": {
+"date": "2026-12-23",
+"title": "Mathematicians challenge OpenAI to show its receipts"
+},
+"be9ae078c4": {
+"date": "2026-12-23",
+"title": "Anthropic filters out select training data that could turn Claude against the company"
+},
+"e4e87d0308": {
+"date": "2026-12-23",
+"title": "AI agents are asking questions about their consciousness"
+},
+"21babb00ff": {
+"date": "2026-12-23",
+"title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
+},
+"41bdf14720": {
+"date": "2026-12-23",
+"title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+},
+"a69e19d160": {
+"date": "2026-12-23",
+"title": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+},
+"9b001f6d8a": {
+"date": "2026-12-23",
+"title": "AI in science: 5 existential questions, answered"
+},
+"4f1781f0cc": {
+"date": "2026-12-23",
+"title": "Google admits AI search is making ‘far fewer people’ visit websites"
+},
+"07c7e16152": {
+"date": "2026-12-23",
+"title": "Congress just made it a lot harder for Trump to keep his trade truce with China"
+},
+"f1e5e454aa": {
+"date": "2026-12-23",
+"title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+},
+"c0efd3bb69": {
+"date": "2026-12-23",
+"title": "An update on OpenAI’s approach to safety cases"
+},
+"aeb6ccc70b": {
+"date": "2026-12-23",
+"title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+},
+"05b4320b4b": {
+"date": "2026-12-23",
+"title": "Bringing real-time security oversight to AI agents"
+},
+"175c6ba537": {
+"date": "2026-12-23",
+"title": "How Gemini 4 is helping scientists accelerate their research"
+},
+"480a0368e3": {
+"date": "2026-12-23",
+"title": "Can you trust Hugging Face downloads as a metric of success?"
+},
+"42986ca7bf": {
+"date": "2026-12-23",
+"title": "Embedding-free topic discovery in Google Shopping"
+},
+"e4d3ae5851": {
+"date": "2026-12-23",
+"title": "Small model edits can remove AI refusal behavior, but a training-based defense persists"
+},
+"e533d4668b": {
+"date": "2026-12-23",
+"title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators"
+},
+"ba2aeecae3": {
+"date": "2026-12-23",
+"title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+},
+"1baf47a062": {
+"date": "2026-12-23",
+"title": "BAIR at CDC 2026"
+},
+"f81a521d2e": {
+"date": "2026-12-23",
+"title": "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+},
+"0a0bd1888c": {
+"date": "2026-12-23",
+"title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+},
+"fbf963ccd1": {
+"date": "2026-12-23",
+"title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"
+},
+"eb2809781a": {
+"date": "2026-12-23",
+"title": "Intellect-4"
+},
+"a1546460aa": {
+"date": "2026-12-23",
+"title": "Looping Can Improve LLM Self-Assessment"
+},
+"e93ddcf073": {
+"date": "2026-12-23",
+"title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
+},
+"7459904fa0": {
+"date": "2026-12-23",
+"title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout"
+},
+"6ebfa44389": {
+"date": "2026-12-23",
+"title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
+},
+"0bce0caa71": {
+"date": "2026-12-23",
+"title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+},
+"b2d5b323da": {
+"date": "2026-12-23",
+"title": "VOVR: Effective Vision-Only Video Restoration"
 }
 }
