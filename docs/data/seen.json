@@ -1,132 +1,4 @@
 {
-"65bcd918dd": {
-"date": "2026-12-16",
-"title": "ChatGPT and Claude often keep using personal details after agreeing to forget them"
-},
-"3e457bc640": {
-"date": "2026-12-16",
-"title": "ChatGPT’s Skydive is a wild vision of the AI computer future"
-},
-"ec96568345": {
-"date": "2026-12-16",
-"title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
-},
-"a629fa486f": {
-"date": "2026-12-16",
-"title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
-},
-"e04ac360ed": {
-"date": "2026-12-16",
-"title": "Gemini Decision 2"
-},
-"c08d0e268c": {
-"date": "2026-12-16",
-"title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
-},
-"50a4dae2f9": {
-"date": "2026-12-16",
-"title": "Making data security an advantage in the AI era"
-},
-"91d0dd82b0": {
-"date": "2026-12-16",
-"title": "AI shopping is glitchy, messy, and maybe great for business"
-},
-"69aa693c4a": {
-"date": "2026-12-16",
-"title": "AI attack tools are making margin calls on tech debt"
-},
-"8d295b7ed0": {
-"date": "2026-12-16",
-"title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
-},
-"b68be167f1": {
-"date": "2026-12-16",
-"title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
-},
-"4b418c76bf": {
-"date": "2026-12-16",
-"title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs"
-},
-"0f14ce5d69": {
-"date": "2026-12-16",
-"title": "Nvidia reportedly pauses AI chip shipments to China"
-},
-"8084db0a1c": {
-"date": "2026-12-16",
-"title": "AI agents are running into a busywork problem"
-},
-"e7d1442e16": {
-"date": "2026-12-16",
-"title": "Ollive AI keeps agents in check with the Decisions API and Codex"
-},
-"7b1a45eb0a": {
-"date": "2026-12-16",
-"title": "Building Robust and Domain-Adapted Tabular Foundation Models"
-},
-"a914997cff": {
-"date": "2026-12-16",
-"title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
-},
-"bab42aca15": {
-"date": "2026-12-16",
-"title": "How Deutsche Telekom turns conversation into connection"
-},
-"ae32fbd774": {
-"date": "2026-12-16",
-"title": "Lyria 4: Evolving music generation into co-production"
-},
-"659e6e336b": {
-"date": "2026-12-16",
-"title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
-},
-"ebacc5aff5": {
-"date": "2026-12-16",
-"title": "A web app for running live transcription through Cohere Transcribe 2"
-},
-"a472c2a4d6": {
-"date": "2026-12-16",
-"title": "RSI's human factors"
-},
-"8fe77cc20e": {
-"date": "2026-12-16",
-"title": "360°-JEPA: Latent Prediction Is All You Need"
-},
-"cfa5f4c852": {
-"date": "2026-12-16",
-"title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
-},
-"c21225034e": {
-"date": "2026-12-16",
-"title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue"
-},
-"80b37d1f62": {
-"date": "2026-12-16",
-"title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry"
-},
-"652e300431": {
-"date": "2026-12-16",
-"title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation"
-},
-"de9ed562e8": {
-"date": "2026-12-16",
-"title": "Finding scientific opportunities for artificial intelligence"
-},
-"cc28a62b65": {
-"date": "2026-12-16",
-"title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future"
-},
-"1cf53a62aa": {
-"date": "2026-12-16",
-"title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding"
-},
-"f3b4e4ab96": {
-"date": "2026-12-16",
-"title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video"
-},
-"d9faa085cd": {
-"date": "2026-12-16",
-"title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports"
-},
 "ae943c8f3d": {
 "date": "2026-12-17",
 "title": "I don't want your goddamn Claude output"
@@ -1010,5 +882,141 @@
 "b2d5b323da": {
 "date": "2026-12-23",
 "title": "VOVR: Effective Vision-Only Video Restoration"
+},
+"68a889451e": {
+"date": "2026-12-24",
+"title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
+},
+"1dbe473a80": {
+"date": "2026-12-24",
+"title": "Tell HN: Claude is stopping my everything"
+},
+"a2b4d40c2b": {
+"date": "2026-12-24",
+"title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
+},
+"debfb7c8ec": {
+"date": "2026-12-24",
+"title": "Did OpenAI just ban Codex from composing music through code?"
+},
+"ed787b9694": {
+"date": "2026-12-24",
+"title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
+},
+"7961b417b7": {
+"date": "2026-12-24",
+"title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+},
+"fa035a9450": {
+"date": "2026-12-24",
+"title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+},
+"a2629c19bb": {
+"date": "2026-12-24",
+"title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
+},
+"57dfb3160a": {
+"date": "2026-12-24",
+"title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+},
+"5998c93a59": {
+"date": "2026-12-24",
+"title": "Claude is refusing to do a ton of math now"
+},
+"00c6b5b8fe": {
+"date": "2026-12-24",
+"title": "US AI regulations, from principles to (a lack of) actions"
+},
+"15e02a7a91": {
+"date": "2026-12-24",
+"title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+},
+"c5422d67a9": {
+"date": "2026-12-24",
+"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+},
+"c5d3ce6850": {
+"date": "2026-12-24",
+"title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+},
+"35a9c7456e": {
+"date": "2026-12-24",
+"title": "See the data behind our investigation of deaths at the border"
+},
+"28d968d7b7": {
+"date": "2026-12-24",
+"title": "Opening an OpenAI Office in Canada"
+},
+"11af01232a": {
+"date": "2026-12-24",
+"title": "A Sonnet for Another Machine"
+},
+"bf066db5df": {
+"date": "2026-12-24",
+"title": "Transforming raw NMR spectra into precise molecular structures"
+},
+"547eb3e54a": {
+"date": "2026-12-24",
+"title": "Gemini Decision 2: A frontier decision model"
+},
+"7b1a45eb0a": {
+"date": "2026-12-24",
+"title": "Building Robust and Domain-Adapted Tabular Foundation Models"
+},
+"a914997cff": {
+"date": "2026-12-24",
+"title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+},
+"5bdd54ba68": {
+"date": "2026-12-24",
+"title": "Google Research 2026: Asking bold questions, accelerating breakthroughs"
+},
+"ae32fbd774": {
+"date": "2026-12-24",
+"title": "Lyria 4: Evolving music generation into co-production"
+},
+"2a8327019b": {
+"date": "2026-12-24",
+"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
+},
+"cfc614c154": {
+"date": "2026-12-24",
+"title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents"
+},
+"354f1418ab": {
+"date": "2026-12-24",
+"title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
+},
+"2018b9ac7c": {
+"date": "2026-12-24",
+"title": "Parallelizing Flows for One-Pass Action Generation"
+},
+"0760f43b93": {
+"date": "2026-12-24",
+"title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation"
+},
+"e8a10b4eea": {
+"date": "2026-12-24",
+"title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+},
+"6cb1e692bb": {
+"date": "2026-12-24",
+"title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization"
+},
+"8abc523e32": {
+"date": "2026-12-24",
+"title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?"
+},
+"62e1938a51": {
+"date": "2026-12-24",
+"title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
+},
+"92a6fdbf6f": {
+"date": "2026-12-24",
+"title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
+},
+"7672bfbc0b": {
+"date": "2026-12-24",
+"title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
 }
 }

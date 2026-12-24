@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 37,
+  "count": 38,
   "recent": [
    {
-    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-    "date": "2026-12-23"
+    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "date": "2026-12-24"
    },
    {
-    "title": "AI agents are asking questions about their consciousness",
-    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "date": "2026-12-23"
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "date": "2026-12-24"
    },
    {
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "date": "2026-12-23"
+    "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+    "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+    "date": "2026-12-24"
    },
    {
-    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-    "date": "2026-12-23"
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2026-12-24"
    },
    {
-    "title": "An AI Agent Walks Into a Bank…",
-    "url": "https://share.transistor.fm/s/687949d4",
-    "date": "2026-12-23"
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "url": "https://huggingface.co/papers/2612.37536",
+    "date": "2026-12-24"
    },
    {
-    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-    "url": "https://huggingface.co/papers/2612.36899",
-    "date": "2026-12-23"
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "url": "https://huggingface.co/papers/2612.39625",
+    "date": "2026-12-24"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -104,15 +104,20 @@
   "category": "Architecture",
   "definition": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
   "first_seen": "2026-12-10",
-  "count": 8,
+  "count": 9,
   "recent": [
+   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "date": "2026-12-24"
+   },
    {
     "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
     "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-24"
  },
  "benchmark": {
   "term": "Benchmark",
@@ -334,7 +339,7 @@
   "category": "Models",
   "definition": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
   "first_seen": "2026-12-09",
-  "count": 5,
+  "count": 6,
   "recent": [
    {
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -367,7 +372,7 @@
     "date": "2026-12-11"
    }
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-24"
  },
  "gpu": {
   "term": "GPU",
@@ -444,8 +449,18 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 15,
+  "count": 16,
   "recent": [
+   {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "url": "https://huggingface.co/papers/2612.38446",
+    "date": "2026-12-24"
+   },
    {
     "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
     "url": "https://huggingface.co/papers/2612.33569",
@@ -465,19 +480,9 @@
     "title": "Gemini Decision 2",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "date": "2026-12-16"
-   },
-   {
-    "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-    "url": "https://huggingface.co/papers/2612.21257",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-24"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -649,8 +654,28 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 16,
+  "count": 17,
   "recent": [
+   {
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "url": "https://huggingface.co/papers/2612.37079",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "url": "https://huggingface.co/papers/2612.37032",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "url": "https://huggingface.co/papers/2612.38306",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "url": "https://huggingface.co/papers/2612.38446",
+    "date": "2026-12-24"
+   },
    {
     "title": "AI in science: 5 existential questions, answered",
     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -660,29 +685,9 @@
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
     "date": "2026-12-23"
-   },
-   {
-    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-    "url": "https://huggingface.co/papers/2612.35514",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "Robots build solar farms as US solar power growth faces labor shortage",
-    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-    "url": "https://huggingface.co/papers/2612.34071",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Keep Moving, Robot",
-    "url": "https://huggingface.co/papers/2612.35234",
-    "date": "2026-12-22"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -749,8 +754,18 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 17,
+  "count": 18,
   "recent": [
+   {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+    "url": "https://huggingface.co/papers/2612.38455",
+    "date": "2026-12-24"
+   },
    {
     "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
     "url": "https://huggingface.co/papers/2612.32684",
@@ -770,19 +785,9 @@
     "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
     "url": "https://huggingface.co/papers/2612.12225",
     "date": "2026-12-09"
-   },
-   {
-    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-    "url": "https://huggingface.co/papers/2612.11533",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
-    "url": "https://huggingface.co/papers/2612.11071",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-24"
  },
  "video generation": {
   "term": "Video Generation",

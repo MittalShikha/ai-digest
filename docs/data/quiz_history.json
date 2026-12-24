@@ -1,14 +1,4 @@
 {
- "2026-12-09": [
-  "Video Generation",
-  "Data Center",
-  "Transformer",
-  "Attention",
-  "Quantization",
-  "Guardrails",
-  "AI Coding Assistant",
-  "Tool Use"
- ],
  "2026-12-10": [
   "Robotics Foundation Model",
   "Foundation Model",
@@ -148,5 +138,15 @@
   "Token",
   "Multimodal",
   "Guardrails"
+ ],
+ "2026-12-24": [
+  "Transformer",
+  "Attention",
+  "AI Regulation",
+  "AGI",
+  "Text-to-Speech",
+  "Video Generation",
+  "Diffusion Model",
+  "AI Coding Assistant"
  ]
 }
