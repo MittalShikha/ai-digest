@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 38,
+  "count": 39,
   "recent": [
    {
-    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "date": "2026-12-24"
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "date": "2026-12-25"
    },
    {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "date": "2026-12-24"
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "date": "2026-12-25"
    },
    {
-    "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-    "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-    "date": "2026-12-24"
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "date": "2026-12-25"
    },
    {
-    "title": "A Sonnet for Another Machine",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "date": "2026-12-24"
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+    "date": "2026-12-25"
    },
    {
-    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-    "url": "https://huggingface.co/papers/2612.37536",
-    "date": "2026-12-24"
+    "title": "An AI Agent Walks Into a Bank…",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "date": "2026-12-25"
    },
    {
-    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-    "url": "https://huggingface.co/papers/2612.39625",
-    "date": "2026-12-24"
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "date": "2026-12-25"
    }
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -124,8 +124,18 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 19,
+  "count": 20,
   "recent": [
+   {
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "date": "2026-12-25"
+   },
    {
     "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
     "url": "https://huggingface.co/papers/2612.37602",
@@ -145,19 +155,9 @@
     "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
     "url": "https://huggingface.co/papers/2612.29327",
     "date": "2026-12-20"
-   },
-   {
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
-    "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
-    "date": "2026-12-18"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-25"
  },
  "chain of thought": {
   "term": "Chain of Thought",
@@ -584,8 +584,13 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 6,
+  "count": 7,
   "recent": [
+   {
+    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+    "url": "https://huggingface.co/papers/2612.38888",
+    "date": "2026-12-25"
+   },
    {
     "title": "Is It Still Worth Learning to Code in the Age of AI?",
     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
@@ -607,7 +612,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-25"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -654,8 +659,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 17,
+  "count": 18,
   "recent": [
+   {
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://huggingface.co/papers/2612.38897",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "MoRA-World: A World Robots Can Practice In",
+    "url": "https://huggingface.co/papers/2612.40964",
+    "date": "2026-12-25"
+   },
    {
     "title": "Parallelizing Flows for One-Pass Action Generation",
     "url": "https://huggingface.co/papers/2612.37079",
@@ -675,19 +690,9 @@
     "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
     "url": "https://huggingface.co/papers/2612.38446",
     "date": "2026-12-24"
-   },
-   {
-    "title": "AI in science: 5 existential questions, answered",
-    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "date": "2026-12-23"
    }
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -729,8 +734,13 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "url": "https://huggingface.co/papers/2612.41368",
+    "date": "2026-12-25"
+   },
    {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
     "url": "https://huggingface.co/papers/2612.10424",
@@ -747,14 +757,14 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-25"
  },
  "transformer": {
   "term": "Transformer",
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 18,
+  "count": 19,
   "recent": [
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -787,7 +797,7 @@
     "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "video generation": {
   "term": "Video Generation",

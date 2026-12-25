@@ -1,14 +1,4 @@
 {
- "2026-12-10": [
-  "Robotics Foundation Model",
-  "Foundation Model",
-  "Pre-training",
-  "AI Alignment",
-  "Large Language Model",
-  "Neural Network",
-  "Inference",
-  "Reasoning Model"
- ],
  "2026-12-11": [
   "Hallucination",
   "Overfitting",
@@ -148,5 +138,15 @@
   "Video Generation",
   "Diffusion Model",
   "AI Coding Assistant"
+ ],
+ "2026-12-25": [
+  "Robotics Foundation Model",
+  "Tool Use",
+  "Reasoning Model",
+  "Large Language Model",
+  "Foundation Model",
+  "Pre-training",
+  "Chain of Thought",
+  "Small Language Model"
  ]
 }

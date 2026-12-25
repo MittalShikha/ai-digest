@@ -1,210 +1,180 @@
 {
- "generated_at": "2026-12-24T09:01:58+00:00",
- "date": "2026-12-24",
+ "generated_at": "2026-12-25T09:15:17+00:00",
+ "date": "2026-12-25",
  "engine": "rule-based",
  "brief": [],
  "news": [
   {
-   "id": "68a889451e",
+   "id": "92b1571d3c",
    "section": "news",
    "source": "The Decoder",
-   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech.",
-   "published": "2026-12-24T08:50:06+00:00",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent.",
+   "published": "2026-12-25T08:00:10+00:00",
    "also": [],
-   "level": "beginner",
+   "level": "intermediate",
    "concepts": [
-    "Prompt"
+    "AI Agent",
+    "Benchmark"
    ]
   },
   {
-   "id": "1dbe473a80",
+   "id": "d259095bd8",
    "section": "news",
    "source": "Hacker News",
-   "title": "Tell HN: Claude is stopping my everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "discussion": "https://news.ycombinator.com/item?id=51019938",
-   "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 723,
-   "published": "2026-12-23T08:07:08+00:00",
-   "points": 1603,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "discussion": "https://news.ycombinator.com/item?id=51036170",
+   "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+   "comments": 722,
+   "published": "2026-12-24T11:33:09+00:00",
+   "points": 1200,
    "also": [],
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "a2b4d40c2b",
+   "id": "b37816112f",
    "section": "news",
    "source": "Hacker News",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "discussion": "https://news.ycombinator.com/item?id=51027707",
-   "summary": "No preview was available from Hacker News. Open the story for the full details.",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "discussion": "https://news.ycombinator.com/item?id=51042083",
+   "summary": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer?",
    "comments": 210,
-   "published": "2026-12-23T19:26:21+00:00",
-   "points": 533,
+   "published": "2026-12-24T20:02:13+00:00",
+   "points": 487,
    "also": [],
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "debfb7c8ec",
+   "id": "95c68ee570",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "published": "2026-12-24T22:32:42+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Agent"
+   ]
+  },
+  {
+   "id": "c239d2e737",
    "section": "news",
    "source": "Hacker News",
-   "title": "Did OpenAI just ban Codex from composing music through code?",
-   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-   "discussion": "https://news.ycombinator.com/item?id=51033607",
-   "summary": "From the discussion: Only one explanation makes sense and that’s gotta be the threat of music industry litigation.",
-   "comments": 37,
-   "published": "2026-12-24T05:23:39+00:00",
-   "points": 90,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "discussion": "https://news.ycombinator.com/item?id=51039008",
+   "summary": "Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively .",
+   "comments": 225,
+   "published": "2026-12-24T15:42:51+00:00",
+   "points": 495,
    "also": [],
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "ed787b9694",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work.",
-   "published": "2026-12-23T20:23:10+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "7961b417b7",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded…",
-   "published": "2026-12-23T18:51:10+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "fa035a9450",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.",
-   "published": "2026-12-23T22:19:38+00:00",
-   "also": [],
-   "level": "intermediate",
-   "concepts": [
-    "AI Alignment"
-   ]
-  },
-  {
-   "id": "a2629c19bb",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs.",
-   "published": "2026-12-23T11:25:58+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "57dfb3160a",
+   "id": "59aa7564c3",
    "section": "news",
    "source": "The Verge",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "published": "2026-12-23T16:07:21+00:00",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't…",
+   "published": "2026-12-24T10:50:37+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI Agent"
+   ]
+  },
+  {
+   "id": "575563c5eb",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode.",
+   "published": "2026-12-24T15:01:33+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "5998c93a59",
-   "section": "news",
-   "source": "The Verge",
-   "title": "Claude is refusing to do a ton of math now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
-   "published": "2026-12-23T15:13:22+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "00c6b5b8fe",
-   "section": "news",
-   "source": "Ars Technica",
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "published": "2026-12-23T16:01:07+00:00",
-   "minutes": 1,
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "AI Regulation"
-   ]
-  },
-  {
-   "id": "15e02a7a91",
-   "section": "news",
-   "source": "Ars Technica",
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "summary": "AI LAWYERING “Avoid Americanisms”: Drowning in AI complaints, UK judge suggests better prompts Without good prompts, AI writes too many words too quickly.",
-   "published": "2026-12-23T18:30:32+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": [
-    "Prompt"
-   ]
-  },
-  {
-   "id": "c5422d67a9",
+   "id": "030bc2c4c8",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "published": "2026-12-23T18:12:10+00:00",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "published": "2026-12-24T15:00:00+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "c5d3ce6850",
+   "id": "cf2b0a45e1",
    "section": "news",
-   "source": "Ars Technica",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-   "published": "2026-12-23T17:22:03+00:00",
+   "source": "The Decoder",
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel.",
+   "published": "2026-12-24T11:46:27+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "35a9c7456e",
+   "id": "ef080b5efb",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+   "published": "2026-12-24T13:08:03+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": [
+    "AI and Copyright"
+   ]
+  },
+  {
+   "id": "dd87d41dc2",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+   "published": "2026-12-24T18:00:00+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "6ef33df76d",
    "section": "news",
    "source": "MIT Technology Review",
-   "title": "See the data behind our investigation of deaths at the border",
-   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
-   "published": "2026-12-23T17:00:00+00:00",
-   "minutes": 3,
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+   "published": "2026-12-24T10:00:00+00:00",
+   "minutes": 11,
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "e1e483354d",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "published": "2026-12-24T16:01:28+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
@@ -212,99 +182,79 @@
  ],
  "blogs": [
   {
-   "id": "28d968d7b7",
+   "id": "057414f2b5",
    "section": "blogs",
-   "source": "OpenAI",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "published": "2026-12-22T00:00:00+00:00",
+   "source": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details.",
+   "published": "2026-12-16T20:03:38+00:00",
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "11af01232a",
-   "section": "blogs",
-   "source": "OpenAI",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "published": "2026-12-23T00:00:00+00:00",
-   "level": "intermediate",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "bf066db5df",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
-   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-   "summary": "We introduce a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and Antigravity’s /teamwork multi-agent harness to decode raw NMR spectra into precise molecular structures.",
-   "published": "2026-12-23T15:21:10+00:00",
-   "level": "proficient",
-   "concepts": [
-    "Machine Learning",
-    "Agentic Workflow"
-   ]
-  },
-  {
-   "id": "547eb3e54a",
+   "id": "23695ecd0b",
    "section": "blogs",
    "source": "Google DeepMind",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "summary": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.",
-   "published": "2026-12-15T09:55:26+00:00",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new.",
+   "published": "2026-12-16T16:00:35+00:00",
    "level": "intermediate",
-   "concepts": [
-    "Multimodal AI"
-   ]
+   "concepts": []
   },
   {
-   "id": "7b1a45eb0a",
+   "id": "19e31c1d63",
    "section": "blogs",
    "source": "Hugging Face",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "summary": "Overview Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model.",
-   "published": "2026-12-15T15:13:08+00:00",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "summary": "The open source community historically is decentralized, with a plurality of contributors, opinions, and voices.",
+   "published": "2026-12-16T12:20:44+00:00",
    "level": "intermediate",
-   "concepts": [
-    "Machine Learning"
-   ]
+   "concepts": []
   },
   {
-   "id": "a914997cff",
+   "id": "161319e6b5",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "published": "2026-12-21T06:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "996a2b0ffa",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "fa3cb8f4cc",
+   "section": "blogs",
+   "source": "Google Research",
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "summary": "Building outbreak resilience means helping health systems and communities prepare for, absorb, and recover from disease threats while keeping essential care running.",
+   "published": "2026-12-16T21:50:44+00:00",
+   "level": "proficient",
+   "concepts": []
+  },
+  {
+   "id": "f258e33b5e",
    "section": "blogs",
    "source": "Hugging Face",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "url": "https://huggingface.co/blog/phonon-small",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "published": "2026-12-15T00:00:00+00:00",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "5bdd54ba68",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "summary": "In 2026, Google Research teams delivered pioneering breakthroughs at an accelerated pace and turned them into real-world impact across products, science, and society.",
-   "published": "2026-12-15T20:59:00+00:00",
-   "level": "proficient",
-   "concepts": []
-  },
-  {
-   "id": "ae32fbd774",
-   "section": "blogs",
-   "source": "Google DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "summary": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.",
-   "published": "2026-12-15T18:01:30+00:00",
+   "published": "2026-12-16T00:00:00+00:00",
    "level": "intermediate",
    "concepts": []
   },
@@ -334,9 +284,38 @@
     "Transformer",
     "Open-weight Model"
    ]
+  },
+  {
+   "id": "33e277dfbe",
+   "section": "blogs",
+   "source": "Interconnects",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "published": "2026-12-19T14:24:43+00:00",
+   "minutes": 11,
+   "level": "proficient",
+   "concepts": [
+    "Prompt Injection"
+   ]
   }
  ],
  "podcasts": [
+  {
+   "id": "b5653c0d94",
+   "section": "podcasts",
+   "source": "TWIML AI Podcast",
+   "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+   "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+   "summary": "When agent costs climb, the disciplined move is to set a quality bar in your evals and find the cheapest model that clears it.",
+   "published": "2026-12-16T15:28:00+00:00",
+   "minutes": 73,
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3",
+   "level": "intermediate",
+   "concepts": [
+    "Benchmark"
+   ]
+  },
   {
    "id": "a0d34b2f1b",
    "section": "podcasts",
@@ -366,170 +345,158 @@
    "concepts": [
     "AI Agent"
    ]
-  },
-  {
-   "id": "b5653c0d94",
-   "section": "podcasts",
-   "source": "TWIML AI Podcast",
-   "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
-   "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
-   "summary": "When agent costs climb, the disciplined move is to set a quality bar in your evals and find the cheapest model that clears it.",
-   "published": "2026-12-16T15:28:00+00:00",
-   "minutes": 73,
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3",
-   "level": "intermediate",
-   "concepts": [
-    "Benchmark"
-   ]
   }
  ],
  "papers": [
   {
-   "id": "cfc614c154",
+   "id": "bafb9f6747",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-   "url": "https://huggingface.co/papers/2612.37536",
-   "pdf": "https://arxiv.org/pdf/2612.37536",
-   "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control…",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 83,
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "pdf": "https://arxiv.org/pdf/2612.39766",
+   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
+   "published": "2026-12-22T19:00:00.000Z",
+   "upvotes": 214,
    "level": "proficient",
    "concepts": [
-    "Large Language Model",
-    "Prompt",
+    "AI Agent",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "257287419e",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "pdf": "https://arxiv.org/pdf/2612.31967",
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating…",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 56,
+   "level": "proficient",
+   "concepts": [
     "AI Agent"
    ]
   },
   {
-   "id": "354f1418ab",
+   "id": "1cf455f981",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-   "url": "https://huggingface.co/papers/2612.39625",
-   "pdf": "https://arxiv.org/pdf/2612.39625",
-   "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging.",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "pdf": "https://arxiv.org/pdf/2612.39353",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives.",
    "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 47,
+   "upvotes": 44,
    "level": "proficient",
-   "concepts": [
-    "AI Agent",
-    "Agentic Workflow"
-   ]
+   "concepts": []
   },
   {
-   "id": "2018b9ac7c",
+   "id": "4e3d89fc57",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Parallelizing Flows for One-Pass Action Generation",
-   "url": "https://huggingface.co/papers/2612.37079",
-   "pdf": "https://arxiv.org/pdf/2612.37079",
-   "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.",
-   "published": "2026-12-21T19:00:00.000Z",
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://huggingface.co/papers/2612.39578",
+   "pdf": "https://arxiv.org/pdf/2612.39578",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes.",
+   "published": "2026-12-22T19:00:00.000Z",
    "upvotes": 33,
    "level": "proficient",
    "concepts": []
   },
   {
-   "id": "0760f43b93",
+   "id": "478721b0ed",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-   "url": "https://huggingface.co/papers/2612.37032",
-   "pdf": "https://arxiv.org/pdf/2612.37032",
-   "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact.",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 29,
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "pdf": "https://arxiv.org/pdf/2612.41368",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context…",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 25,
+   "level": "proficient",
+   "concepts": [
+    "Large Language Model",
+    "Prompt",
+    "AI Agent",
+    "Tool Use",
+    "Agentic Workflow"
+   ]
+  },
+  {
+   "id": "06d65145c2",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "pdf": "https://arxiv.org/pdf/2612.41443",
+   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video.",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 22,
    "level": "proficient",
    "concepts": []
   },
   {
-   "id": "e8a10b4eea",
+   "id": "209c14c97a",
    "section": "papers",
    "source": "Hugging Face Papers",
-   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-   "url": "https://huggingface.co/papers/2612.38306",
-   "pdf": "https://arxiv.org/pdf/2612.38306",
-   "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training.",
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "url": "https://huggingface.co/papers/2612.38897",
+   "pdf": "https://arxiv.org/pdf/2612.38897",
+   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate.",
    "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 27,
+   "upvotes": 22,
+   "level": "proficient",
+   "concepts": [
+    "AI Agent",
+    "Computer Use"
+   ]
+  },
+  {
+   "id": "8f893a17f1",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "url": "https://huggingface.co/papers/2612.38888",
+   "pdf": "https://arxiv.org/pdf/2612.38888",
+   "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories.",
+   "published": "2026-12-22T19:00:00.000Z",
+   "upvotes": 20,
+   "level": "proficient",
+   "concepts": [
+    "Large Language Model",
+    "Fine-tuning",
+    "Test-time Compute"
+   ]
+  },
+  {
+   "id": "19ae94870f",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "https://huggingface.co/papers/2612.40964",
+   "pdf": "https://arxiv.org/pdf/2612.40964",
+   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance.",
+   "published": "2026-12-23T19:00:00.000Z",
+   "upvotes": 14,
+   "level": "proficient",
+   "concepts": []
+  },
+  {
+   "id": "d776b157e8",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "url": "https://huggingface.co/papers/2612.38570",
+   "pdf": "https://arxiv.org/pdf/2612.38570",
+   "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions.",
+   "published": "2026-12-22T19:00:00.000Z",
+   "upvotes": 14,
    "level": "proficient",
    "concepts": [
     "Large Language Model",
     "AI Agent"
-   ]
-  },
-  {
-   "id": "6cb1e692bb",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-   "url": "https://huggingface.co/papers/2612.36232",
-   "pdf": "https://arxiv.org/pdf/2612.36232",
-   "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step.",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 23,
-   "level": "proficient",
-   "concepts": []
-  },
-  {
-   "id": "8abc523e32",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "url": "https://huggingface.co/papers/2612.37522",
-   "pdf": "https://arxiv.org/pdf/2612.37522",
-   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move.",
-   "published": "2026-12-21T19:00:00.000Z",
-   "upvotes": 21,
-   "level": "proficient",
-   "concepts": []
-  },
-  {
-   "id": "62e1938a51",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-   "url": "https://huggingface.co/papers/2612.39200",
-   "pdf": "https://arxiv.org/pdf/2612.39200",
-   "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response.",
-   "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 17,
-   "level": "proficient",
-   "concepts": [
-    "AI Agent"
-   ]
-  },
-  {
-   "id": "92a6fdbf6f",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-   "url": "https://huggingface.co/papers/2612.38455",
-   "pdf": "https://arxiv.org/pdf/2612.38455",
-   "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers.",
-   "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 17,
-   "level": "proficient",
-   "concepts": [
-    "Transformer"
-   ]
-  },
-  {
-   "id": "7672bfbc0b",
-   "section": "papers",
-   "source": "Hugging Face Papers",
-   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.38446",
-   "pdf": "https://arxiv.org/pdf/2612.38446",
-   "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move.",
-   "published": "2026-12-22T19:00:00.000Z",
-   "upvotes": 12,
-   "level": "proficient",
-   "concepts": [
-    "Multimodal AI",
-    "AI Agent",
-    "Computer Use"
    ]
   }
  ],
@@ -539,17 +506,26 @@
    "category": "Applications",
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
-    "ed787b9694",
-    "7961b417b7",
-    "a2629c19bb",
-    "11af01232a",
+    "92b1571d3c",
+    "95c68ee570",
+    "59aa7564c3",
     "a0d34b2f1b",
     "03f5a0ecba",
-    "cfc614c154",
-    "354f1418ab",
-    "e8a10b4eea",
-    "62e1938a51",
-    "7672bfbc0b"
+    "bafb9f6747",
+    "257287419e",
+    "478721b0ed",
+    "209c14c97a",
+    "d776b157e8"
+   ]
+  },
+  {
+   "term": "Benchmark",
+   "category": "Research",
+   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_ids": [
+    "92b1571d3c",
+    "b5653c0d94",
+    "bafb9f6747"
    ]
   },
   {
@@ -557,10 +533,8 @@
    "category": "Applications",
    "explainer": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
    "item_ids": [
-    "2018b9ac7c",
-    "0760f43b93",
-    "e8a10b4eea",
-    "7672bfbc0b"
+    "209c14c97a",
+    "19ae94870f"
    ]
   },
   {
@@ -568,146 +542,136 @@
    "category": "Architecture",
    "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
    "item_ids": [
-    "2a8327019b",
-    "92a6fdbf6f"
+    "2a8327019b"
    ]
   },
   {
-   "term": "Multimodal",
+   "term": "Tool Use",
+   "category": "Techniques",
+   "explainer": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+   "item_ids": [
+    "478721b0ed"
+   ]
+  },
+  {
+   "term": "Reasoning Model",
    "category": "Models",
-   "explainer": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
+   "explainer": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
    "item_ids": [
-    "547eb3e54a",
-    "7672bfbc0b"
-   ]
-  },
-  {
-   "term": "Attention",
-   "category": "Architecture",
-   "explainer": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
-   "item_ids": [
-    "fa035a9450"
-   ]
-  },
-  {
-   "term": "Foundation Model",
-   "category": "Models",
-   "explainer": "A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
-   "item_ids": [
-    "7b1a45eb0a"
+    "8f893a17f1"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap”?",
+   "question": "Which AI concept comes up in today's story “LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence”?",
    "options": [
-    "Attention",
-    "Transformer",
-    "Mixture of Experts",
-    "Generative AI"
-   ],
-   "answer": 1,
-   "explanation": "Transformer: The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
-   "item_id": "2a8327019b",
-   "term": "Transformer"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Attention” mean?",
-   "options": [
-    "A dense numeric vector that represents the meaning of text, images or other data.",
-    "A mechanism that lets a model focus on the most relevant parts of its input when producing each output.",
-    "An alternative sequence architecture to transformers, such as this, that processes sequences in linear time, which makes very long contexts more efficient.",
-    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them."
-   ],
-   "answer": 1,
-   "explanation": "A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
-   "item_id": "fa035a9450",
-   "term": "Attention"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “Laws and policies governing how AI is developed and used.”",
-   "options": [
-    "Copyright and Training Data",
-    "Transformer",
     "Robotics Foundation Model",
-    "AI Regulation"
+    "Text-to-Speech",
+    "AI Coding Assistant",
+    "Model Context Protocol"
    ],
-   "answer": 3,
-   "explanation": "Laws and policies governing how AI is developed and used. Examples include the EU AI Act's risk-based rules and government guidance on frontier model safety.",
-   "item_id": "00c6b5b8fe",
-   "term": "AI Regulation"
+   "answer": 0,
+   "explanation": "Robotics Foundation Model: Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
+   "item_id": "209c14c97a",
+   "term": "Robotics Foundation Model"
   },
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “See2Work: Benchmarking Working Agents in Realistic Visual Workspaces”?",
+   "question": "What does “Tool Use” mean?",
    "options": [
-    "Scaling Laws",
-    "Tool Use",
-    "Quantization",
-    "AGI"
+    "Empirical relationships showing model performance improves predictably as compute, data and parameters increase.",
+    "Prompting or training a model to write out intermediate reasoning steps before its final answer.",
+    "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+    "A model doing a task with no examples (this) or only a few examples in the prompt (this)."
+   ],
+   "answer": 2,
+   "explanation": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
+   "item_id": "478721b0ed",
+   "term": "Tool Use"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.”",
+   "options": [
+    "Text-to-Speech",
+    "Foundation Model",
+    "Vector Database",
+    "Reasoning Model"
    ],
    "answer": 3,
-   "explanation": "AGI: Artificial General Intelligence: a hypothetical AI that matches or exceeds human ability across most cognitive tasks. Superintelligence (ASI) would far surpass it.",
-   "item_id": "62e1938a51",
-   "term": "AGI"
+   "explanation": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
+   "item_id": "8f893a17f1",
+   "term": "Reasoning Model"
+  },
+  {
+   "type": "mcq",
+   "question": "In AI, what does “LLM” stand for?",
+   "options": [
+    "AI Agent",
+    "Large Language Model",
+    "Reasoning Model",
+    "Context Window"
+   ],
+   "answer": 1,
+   "explanation": "LLM = Large Language Model. A neural network, usually a transformer, trained on huge amounts of text to predict the next token. With enough scale it can write, summarize, translate, reason and write code from natural-language instructions.",
+   "item_id": "478721b0ed",
+   "term": "Large Language Model"
   },
   {
    "type": "tf",
-   "question": "True or false? Text-to-Speech: “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
+   "question": "True or false? Foundation Model: “A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.”",
    "options": [
     "True",
     "False"
    ],
    "answer": 1,
-   "explanation": "That describes Diffusion Model, not Text-to-Speech. Text-to-Speech: Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
-   "item_id": "a914997cff",
-   "term": "Text-to-Speech"
+   "explanation": "That describes Small Language Model, not Foundation Model. Foundation Model: A large model trained on broad data that can be adapted to many downstream tasks. 'Frontier' models are the most capable ones at any given time.",
+   "item_id": null,
+   "term": "Foundation Model"
   },
   {
    "type": "mcq",
-   "question": "What does “Video Generation” mean?",
+   "question": "What does “Pre-training” mean?",
    "options": [
-    "Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
-    "Stored attention keys and values from already-processed tokens, reused so the model doesn't recompute them.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "Generative models that create video from text or images."
+    "Further training of a pre-trained model on a smaller, task-specific dataset, so it adapts to a domain, style or task without being trained from scratch.",
+    "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
+    "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.",
+    "Humans rank model outputs, a reward model learns those preferences, and the language model is then optimized with RL to produce outputs people prefer."
+   ],
+   "answer": 1,
+   "explanation": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
+   "item_id": null,
+   "term": "Pre-training"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “Prompting or training a model to write out intermediate reasoning steps before its final answer.”",
+   "options": [
+    "Token",
+    "Semantic Search",
+    "Zero-shot Learning",
+    "Chain of Thought"
    ],
    "answer": 3,
-   "explanation": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
-   "item_id": "e8a10b4eea",
-   "term": "Video Generation"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
-   "options": [
-    "Diffusion Model",
-    "Pre-training",
-    "Reasoning Model",
-    "Text-to-Speech"
-   ],
-   "answer": 0,
-   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "explanation": "Prompting or training a model to write out intermediate reasoning steps before its final answer. This often improves accuracy on multi-step problems.",
    "item_id": null,
-   "term": "Diffusion Model"
+   "term": "Chain of Thought"
   },
   {
    "type": "mcq",
-   "question": "What does “AI Coding Assistant” mean?",
+   "question": "What does “Small Language Model” mean?",
    "options": [
-    "A system where a language model plans and takes multi-step actions toward a goal.",
-    "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
-    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning.",
-    "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories."
+    "Large facilities filled with servers and AI accelerators.",
+    "The maximum number of tokens a model can consider at once, covering both the prompt and the output.",
+    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally.",
+    "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities."
    ],
    "answer": 3,
-   "explanation": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+   "explanation": "A compact language model, typically a few billion parameters or less, designed to run cheaply or on devices such as phones and laptops, while keeping useful capabilities.",
    "item_id": null,
-   "term": "AI Coding Assistant"
+   "term": "Small Language Model"
   }
  ],
  "sources": [
@@ -752,7 +716,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 24
+   "count": 8
   },
   {
    "name": "OpenAI",

@@ -1,148 +1,4 @@
 {
-"ae943c8f3d": {
-"date": "2026-12-17",
-"title": "I don't want your goddamn Claude output"
-},
-"7df2261b84": {
-"date": "2026-12-17",
-"title": "Google will let schools switch off AI in Search after $1B FTC settlement"
-},
-"c0c6a76833": {
-"date": "2026-12-17",
-"title": "Condemn Alpöge and Anthropic's anti-scientific behavior"
-},
-"6d1aade10c": {
-"date": "2026-12-17",
-"title": "Gemini Titanium"
-},
-"578819d008": {
-"date": "2026-12-17",
-"title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
-},
-"abd11cb3bd": {
-"date": "2026-12-17",
-"title": "Photoshop and Lightroom will let you disable generative AI"
-},
-"ea7daf6e72": {
-"date": "2026-12-17",
-"title": "You can talk to Muse on Meta’s AI smart glasses now"
-},
-"05d1211086": {
-"date": "2026-12-17",
-"title": "How Higgsfield built a fast-growing business around AI video"
-},
-"8173df42b0": {
-"date": "2026-12-17",
-"title": "AI isn't killing US jobs yet, Anthropic says"
-},
-"b58f395e0b": {
-"date": "2026-12-17",
-"title": "OpenAI thinks AI agents need to get simpler"
-},
-"546b3c64e6": {
-"date": "2026-12-17",
-"title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks"
-},
-"7f98f0741a": {
-"date": "2026-12-17",
-"title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
-},
-"f29ed358c1": {
-"date": "2026-12-17",
-"title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
-},
-"0418693892": {
-"date": "2026-12-17",
-"title": "Google’s hard stance on AI search in schools just cost it $1 billion"
-},
-"8a02740011": {
-"date": "2026-12-17",
-"title": "Modernizing enterprise infrastructure for AI"
-},
-"057414f2b5": {
-"date": "2026-12-17",
-"title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-},
-"23695ecd0b": {
-"date": "2026-12-17",
-"title": "Advancing frontier cyber defense with Gemini Titanium"
-},
-"19e31c1d63": {
-"date": "2026-12-17",
-"title": "Hugging Face Memo Series"
-},
-"fa3cb8f4cc": {
-"date": "2026-12-17",
-"title": "Building planetary resilience against disease outbreaks"
-},
-"9d8294588b": {
-"date": "2026-12-17",
-"title": "Millennium expands access to OpenAI models and expertise"
-},
-"6b47347d51": {
-"date": "2026-12-17",
-"title": "Is insurance the answer?"
-},
-"f258e33b5e": {
-"date": "2026-12-17",
-"title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-},
-"9a633cb62f": {
-"date": "2026-12-17",
-"title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
-},
-"dd694cc3ff": {
-"date": "2026-12-17",
-"title": "Global models, local rivers: our flood forecasting pilot with the WMO"
-},
-"b5653c0d94": {
-"date": "2026-12-17",
-"title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789"
-},
-"9e41a8b61f": {
-"date": "2026-12-17",
-"title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788"
-},
-"57fa64c29c": {
-"date": "2026-12-17",
-"title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
-},
-"0f479f3146": {
-"date": "2026-12-17",
-"title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses"
-},
-"15d0c101d2": {
-"date": "2026-12-17",
-"title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space"
-},
-"e18d50b4bc": {
-"date": "2026-12-17",
-"title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation"
-},
-"852911b8ef": {
-"date": "2026-12-17",
-"title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation"
-},
-"a6bdc50cf0": {
-"date": "2026-12-17",
-"title": "AuraWorld: An Agent Harness for Self-Evolving Code to World"
-},
-"e7565dd661": {
-"date": "2026-12-17",
-"title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?"
-},
-"91b8f24b57": {
-"date": "2026-12-17",
-"title": "Grounding Dexterous World Action Models in Physical Representations"
-},
-"39dac41d03": {
-"date": "2026-12-17",
-"title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers"
-},
-"091414cd58": {
-"date": "2026-12-17",
-"title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models"
-},
 "329aa05784": {
 "date": "2026-12-18",
 "title": "Mistral 5 Nano and Flash"
@@ -1018,5 +874,129 @@
 "7672bfbc0b": {
 "date": "2026-12-24",
 "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+},
+"92b1571d3c": {
+"date": "2026-12-25",
+"title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+},
+"d259095bd8": {
+"date": "2026-12-25",
+"title": "Jensen Huang says Nvidia will now be a frontier AI model company"
+},
+"b37816112f": {
+"date": "2026-12-25",
+"title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+},
+"95c68ee570": {
+"date": "2026-12-25",
+"title": "In defense of OpenAI’s anti-capitalist poet AI agents"
+},
+"c239d2e737": {
+"date": "2026-12-25",
+"title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+},
+"59aa7564c3": {
+"date": "2026-12-25",
+"title": "OpenAI resumes testing model that wrote poetry and held a wedding"
+},
+"575563c5eb": {
+"date": "2026-12-25",
+"title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool"
+},
+"030bc2c4c8": {
+"date": "2026-12-25",
+"title": "Popular to-do app Things now works with ChatGPT and Claude"
+},
+"cf2b0a45e1": {
+"date": "2026-12-25",
+"title": "Gemini Helium for cyber is Google's latest AI model for cyber defense"
+},
+"ef080b5efb": {
+"date": "2026-12-25",
+"title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+},
+"dd87d41dc2": {
+"date": "2026-12-25",
+"title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+},
+"6ef33df76d": {
+"date": "2026-12-25",
+"title": "AI is giving people an extreme case of future shock"
+},
+"e1e483354d": {
+"date": "2026-12-25",
+"title": "Why tech made us feel insane this year"
+},
+"057414f2b5": {
+"date": "2026-12-25",
+"title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+},
+"23695ecd0b": {
+"date": "2026-12-25",
+"title": "Advancing frontier cyber defense with Gemini Titanium"
+},
+"19e31c1d63": {
+"date": "2026-12-25",
+"title": "Hugging Face Memo Series"
+},
+"161319e6b5": {
+"date": "2026-12-25",
+"title": "GPT-Ada helps physicists make progress on decades-old problems"
+},
+"996a2b0ffa": {
+"date": "2026-12-25",
+"title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+},
+"fa3cb8f4cc": {
+"date": "2026-12-25",
+"title": "Building planetary resilience against disease outbreaks"
+},
+"f258e33b5e": {
+"date": "2026-12-25",
+"title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
+},
+"b5653c0d94": {
+"date": "2026-12-25",
+"title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789"
+},
+"bafb9f6747": {
+"date": "2026-12-25",
+"title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
+},
+"257287419e": {
+"date": "2026-12-25",
+"title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"
+},
+"1cf455f981": {
+"date": "2026-12-25",
+"title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate"
+},
+"4e3d89fc57": {
+"date": "2026-12-25",
+"title": "WorldVerse: Any Views To Compose, One World To Traverse"
+},
+"478721b0ed": {
+"date": "2026-12-25",
+"title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+},
+"06d65145c2": {
+"date": "2026-12-25",
+"title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering"
+},
+"209c14c97a": {
+"date": "2026-12-25",
+"title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence"
+},
+"8f893a17f1": {
+"date": "2026-12-25",
+"title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"
+},
+"19ae94870f": {
+"date": "2026-12-25",
+"title": "MoRA-World: A World Robots Can Practice In"
+},
+"d776b157e8": {
+"date": "2026-12-25",
+"title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
 }
 }
