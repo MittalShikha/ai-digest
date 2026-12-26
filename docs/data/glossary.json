@@ -4,40 +4,40 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 39,
+  "count": 40,
   "recent": [
    {
-    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-    "date": "2026-12-25"
+    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "date": "2026-12-26"
    },
    {
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "date": "2026-12-25"
+    "title": "Researchers test AI agents on cloning popular open-source software without source code",
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "date": "2026-12-26"
    },
    {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "date": "2026-12-25"
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "date": "2026-12-26"
    },
    {
-    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-    "date": "2026-12-25"
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-26"
    },
    {
-    "title": "An AI Agent Walks Into a Bank…",
-    "url": "https://share.transistor.fm/s/687949d4",
-    "date": "2026-12-25"
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "date": "2026-12-26"
    },
    {
-    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-    "url": "https://huggingface.co/papers/2612.39766",
-    "date": "2026-12-25"
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "date": "2026-12-26"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -124,8 +124,18 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 20,
+  "count": 21,
   "recent": [
+   {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+    "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+    "date": "2026-12-26"
+   },
    {
     "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
@@ -145,19 +155,9 @@
     "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
     "url": "https://huggingface.co/papers/2612.33569",
     "date": "2026-12-22"
-   },
-   {
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "date": "2026-12-20"
-   },
-   {
-    "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-    "url": "https://huggingface.co/papers/2612.29327",
-    "date": "2026-12-20"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "chain of thought": {
   "term": "Chain of Thought",
@@ -409,8 +409,13 @@
   "category": "Safety",
   "definition": "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.",
   "first_seen": "2026-12-21",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "date": "2026-12-26"
+   },
    {
     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
@@ -427,7 +432,7 @@
     "date": "2026-12-21"
    }
   ],
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-26"
  },
  "mixture of experts": {
   "term": "Mixture of Experts",
@@ -489,8 +494,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 16,
+  "count": 17,
   "recent": [
+   {
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "date": "2026-12-26"
+   },
    {
     "title": "Intellect-4",
     "url": "https://huggingface.co/papers/2612.35428",
@@ -515,14 +525,9 @@
     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
     "date": "2026-12-11"
-   },
-   {
-    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-    "date": "2026-12-08"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-26"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -619,8 +624,23 @@
   "category": "Training",
   "definition": "A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
   "first_seen": "2026-12-03",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "Nesterov Policy Optimization",
+    "url": "https://huggingface.co/papers/2612.41057",
+    "date": "2026-12-26"
+   },
    {
     "title": "Intellect-4",
     "url": "https://huggingface.co/papers/2612.35428",
@@ -635,24 +655,9 @@
     "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
     "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
     "date": "2026-12-15"
-   },
-   {
-    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-    "url": "https://huggingface.co/papers/2612.21970",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-    "url": "https://huggingface.co/papers/2612.13675",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Commitment tuning: Training reasoning models without annotated rationales",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "date": "2026-12-06"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-26"
  },
  "robotics foundation model": {
   "term": "Robotics Foundation Model",
@@ -764,8 +769,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 19,
+  "count": 20,
   "recent": [
+   {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "https://huggingface.co/papers/2612.41432",
+    "date": "2026-12-26"
+   },
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
@@ -790,14 +800,9 @@
     "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
     "url": "https://huggingface.co/papers/2612.29360",
     "date": "2026-12-19"
-   },
-   {
-    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-    "url": "https://huggingface.co/papers/2612.12225",
-    "date": "2026-12-09"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "video generation": {
   "term": "Video Generation",

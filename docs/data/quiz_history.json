@@ -1,14 +1,4 @@
 {
- "2026-12-11": [
-  "Hallucination",
-  "Overfitting",
-  "Copyright and Training Data",
-  "Prompt Engineering",
-  "Embedding",
-  "GPU",
-  "Mixture of Experts",
-  "Distillation"
- ],
  "2026-12-12": [
   "TPU",
   "Deepfake",
@@ -148,5 +138,15 @@
   "Pre-training",
   "Chain of Thought",
   "Small Language Model"
+ ],
+ "2026-12-26": [
+  "GPU",
+  "KV Cache",
+  "Copyright and Training Data",
+  "AI Alignment",
+  "Data Center",
+  "Speech Recognition",
+  "Prompt Engineering",
+  "Embedding"
  ]
 }
