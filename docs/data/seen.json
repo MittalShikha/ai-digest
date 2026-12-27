@@ -1,144 +1,4 @@
 {
-"0aac0c93d4": {
-"date": "2026-12-19",
-"title": "Three bugs in Anthropic's verified Rattle parser"
-},
-"fb9ba942e8": {
-"date": "2026-12-19",
-"title": "Gemini Helium"
-},
-"5a77f8cdd4": {
-"date": "2026-12-19",
-"title": "Anthropic's Rattle Language"
-},
-"2fe628f83e": {
-"date": "2026-12-19",
-"title": "ChatGPT’s Skydive voice control is now on Windows"
-},
-"2229bf4ae6": {
-"date": "2026-12-19",
-"title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
-},
-"1d8802d127": {
-"date": "2026-12-19",
-"title": "Mom sues Google, says Gemini urged teen daughter to run away"
-},
-"81712eebd4": {
-"date": "2026-12-19",
-"title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
-},
-"06d6426bd3": {
-"date": "2026-12-19",
-"title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
-},
-"3b71120326": {
-"date": "2026-12-19",
-"title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-},
-"2d01740fb7": {
-"date": "2026-12-19",
-"title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
-},
-"b92221d49b": {
-"date": "2026-12-19",
-"title": "Anthropic wants to solve biology. It needs scientists’ help."
-},
-"dc02f8c9c1": {
-"date": "2026-12-19",
-"title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
-},
-"d714817ae2": {
-"date": "2026-12-19",
-"title": "OpenAI adds live video chat to ChatGPT"
-},
-"5d21ce2fab": {
-"date": "2026-12-19",
-"title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
-},
-"d2f963af8d": {
-"date": "2026-12-19",
-"title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
-},
-"31f53144ef": {
-"date": "2026-12-19",
-"title": "Mathematical proof discovery with Gemini"
-},
-"d7e1ba763c": {
-"date": "2026-12-19",
-"title": "How we built Intelligent UI in ChatGPT"
-},
-"82e2ef08ec": {
-"date": "2026-12-19",
-"title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-},
-"2bce7c1a02": {
-"date": "2026-12-19",
-"title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-},
-"8f6c1dc47e": {
-"date": "2026-12-19",
-"title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
-},
-"f4110be563": {
-"date": "2026-12-19",
-"title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-},
-"278c1a4cbf": {
-"date": "2026-12-19",
-"title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
-},
-"2ec9060bd9": {
-"date": "2026-12-19",
-"title": "Accurate, robust transcription for real-world audio"
-},
-"dd771960aa": {
-"date": "2026-12-19",
-"title": "Easing power grid congestion"
-},
-"b35b31c9f2": {
-"date": "2026-12-19",
-"title": "Advice for new people in ML"
-},
-"331b436307": {
-"date": "2026-12-19",
-"title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
-},
-"2e42b90dc6": {
-"date": "2026-12-19",
-"title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
-},
-"4a61230312": {
-"date": "2026-12-19",
-"title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
-},
-"7a08bef75e": {
-"date": "2026-12-19",
-"title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
-},
-"c37397a821": {
-"date": "2026-12-19",
-"title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching"
-},
-"d9f159d8e1": {
-"date": "2026-12-19",
-"title": "EMCoP: Efficient Multi-Task Cooperative Perception"
-},
-"4a56307fe3": {
-"date": "2026-12-19",
-"title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
-},
-"d0688ed982": {
-"date": "2026-12-19",
-"title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning"
-},
-"8467528618": {
-"date": "2026-12-19",
-"title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation"
-},
-"90bf9525c7": {
-"date": "2026-12-19",
-"title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"
-},
 "d608a5b048": {
 "date": "2026-12-20",
 "title": "MIT + NO CLAUDE License (MITNC-1.0)"
@@ -966,5 +826,61 @@
 "5525c8ee1b": {
 "date": "2026-12-26",
 "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast"
+},
+"a9af9ae659": {
+"date": "2026-12-27",
+"title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+},
+"b22f0f4dfc": {
+"date": "2026-12-27",
+"title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
+},
+"637c230c06": {
+"date": "2026-12-27",
+"title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
+},
+"8a11965a8a": {
+"date": "2026-12-27",
+"title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data"
+},
+"62186e6490": {
+"date": "2026-12-27",
+"title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
+},
+"ca76c4c363": {
+"date": "2026-12-27",
+"title": "US bill would require identity checks to download certain AI models"
+},
+"91b43cc492": {
+"date": "2026-12-27",
+"title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+},
+"fc0b80cb7d": {
+"date": "2026-12-27",
+"title": "Study finds AI chatbots abandon safe medical advice when users push back"
+},
+"31f53144ef": {
+"date": "2026-12-27",
+"title": "Mathematical proof discovery with Gemini"
+},
+"d7e1ba763c": {
+"date": "2026-12-27",
+"title": "How we built Intelligent UI in ChatGPT"
+},
+"82e2ef08ec": {
+"date": "2026-12-27",
+"title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+},
+"2bce7c1a02": {
+"date": "2026-12-27",
+"title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+},
+"8f6c1dc47e": {
+"date": "2026-12-27",
+"title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+},
+"f4110be563": {
+"date": "2026-12-27",
+"title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
 }
 }

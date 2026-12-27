@@ -4,8 +4,28 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 40,
+  "count": 41,
   "recent": [
+   {
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "An AI Agent Walks Into a Bank…",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "date": "2026-12-27"
+   },
    {
     "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
     "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
@@ -15,29 +35,9 @@
     "title": "Researchers test AI agents on cloning popular open-source software without source code",
     "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
     "date": "2026-12-26"
-   },
-   {
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "date": "2026-12-26"
-   },
-   {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "date": "2026-12-26"
-   },
-   {
-    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-    "url": "https://huggingface.co/papers/2612.41291",
-    "date": "2026-12-26"
-   },
-   {
-    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-    "url": "https://huggingface.co/papers/2612.41450",
-    "date": "2026-12-26"
    }
   ],
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -314,7 +314,7 @@
   "category": "Training",
   "definition": "Further training of a pre-trained model on a smaller, task-specific dataset, so it adapts to a domain, style or task without being trained from scratch.",
   "first_seen": "2026-12-10",
-  "count": 3,
+  "count": 4,
   "recent": [
    {
     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
@@ -332,7 +332,7 @@
     "date": "2026-12-10"
    }
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-27"
  },
  "foundation model": {
   "term": "Foundation Model",
@@ -434,6 +434,21 @@
   ],
   "last_seen": "2026-12-26"
  },
+ "lora": {
+  "term": "LoRA",
+  "category": "Training",
+  "definition": "Low-Rank Adaptation: a parameter-efficient fine-tuning method. The original weights are frozen and only small low-rank matrices added to them are trained, which cuts memory and compute dramatically.",
+  "first_seen": "2026-12-27",
+  "count": 1,
+  "recent": [
+   {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-27"
+   }
+  ],
+  "last_seen": "2026-12-27"
+ },
  "mixture of experts": {
   "term": "Mixture of Experts",
   "category": "Architecture",
@@ -494,8 +509,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 17,
+  "count": 18,
   "recent": [
+   {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "date": "2026-12-27"
+   },
    {
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
@@ -520,14 +540,9 @@
     "title": "The Open Data Behind Nemotron Models",
     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "date": "2026-12-14"
-   },
-   {
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "date": "2026-12-11"
    }
   ],
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -589,7 +604,7 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 7,
+  "count": 8,
   "recent": [
    {
     "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
@@ -617,7 +632,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-27"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -769,7 +784,7 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 20,
+  "count": 21,
   "recent": [
    {
     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
@@ -802,7 +817,7 @@
     "date": "2026-12-19"
    }
   ],
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "video generation": {
   "term": "Video Generation",

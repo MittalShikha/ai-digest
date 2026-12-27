@@ -1,14 +1,4 @@
 {
- "2026-12-12": [
-  "TPU",
-  "Deepfake",
-  "Token",
-  "Fine-tuning",
-  "State Space Model",
-  "Context Window",
-  "Semantic Search",
-  "Scaling Laws"
- ],
  "2026-12-13": [
   "AI Agent",
   "Open-Weight Model",
@@ -148,5 +138,15 @@
   "Speech Recognition",
   "Prompt Engineering",
   "Embedding"
+ ],
+ "2026-12-27": [
+  "Fine-tuning",
+  "LoRA",
+  "Mixture of Experts",
+  "Overfitting",
+  "RLHF",
+  "Jailbreak",
+  "Scaling Laws",
+  "Neural Network"
  ]
 }
