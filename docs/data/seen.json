@@ -1,128 +1,4 @@
 {
-"d608a5b048": {
-"date": "2026-12-20",
-"title": "MIT + NO CLAUDE License (MITNC-1.0)"
-},
-"7bbd39d1de": {
-"date": "2026-12-20",
-"title": "Don't pay Claude API rates"
-},
-"c8674f293d": {
-"date": "2026-12-20",
-"title": "Anthropic is becoming one of the greatest threats to scientific freedom"
-},
-"f2e7b284d7": {
-"date": "2026-12-20",
-"title": "OpenAI's AI agents took on more research decisions while humans lost track"
-},
-"3ca9dd03db": {
-"date": "2026-12-20",
-"title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
-},
-"0c10f50768": {
-"date": "2026-12-20",
-"title": "Google Deepmind safety researcher steps down, warns we could lose control of AI"
-},
-"a0810aa18a": {
-"date": "2026-12-20",
-"title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
-},
-"db38421563": {
-"date": "2026-12-20",
-"title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
-},
-"62ac0a4ffa": {
-"date": "2026-12-20",
-"title": "The year AI got better, and the backlash got worse"
-},
-"e6d959b1ae": {
-"date": "2026-12-20",
-"title": "Of course AI can’t make GTA VI"
-},
-"628588c4c4": {
-"date": "2026-12-20",
-"title": "Our favorite Installer things of 2026"
-},
-"7df8069ab8": {
-"date": "2026-12-20",
-"title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
-},
-"33e277dfbe": {
-"date": "2026-12-20",
-"title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
-},
-"2c0895affe": {
-"date": "2026-12-20",
-"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
-},
-"7937d54a3b": {
-"date": "2026-12-20",
-"title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
-},
-"3aeade938f": {
-"date": "2026-12-20",
-"title": "Introducing GPT-Live-1.2 with full-duplex video"
-},
-"347d71f1c4": {
-"date": "2026-12-20",
-"title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-},
-"2a964702e7": {
-"date": "2026-12-20",
-"title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
-},
-"d78bbcf7d2": {
-"date": "2026-12-20",
-"title": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
-},
-"736ec04c41": {
-"date": "2026-12-20",
-"title": "How US and Chinese LLMs Build on Each Other"
-},
-"6bfe8dfb4e": {
-"date": "2026-12-20",
-"title": "10 years: From a landmark paper to one million AI eye screenings"
-},
-"1eff93af51": {
-"date": "2026-12-20",
-"title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards"
-},
-"6c5c4712fc": {
-"date": "2026-12-20",
-"title": "Benchmarking Embodied Fluid Intelligence"
-},
-"d920b52889": {
-"date": "2026-12-20",
-"title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models"
-},
-"d81584a9c9": {
-"date": "2026-12-20",
-"title": "Joint Discrete Diffusion"
-},
-"39c650adbc": {
-"date": "2026-12-20",
-"title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation"
-},
-"cd03932848": {
-"date": "2026-12-20",
-"title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden"
-},
-"398aaae70c": {
-"date": "2026-12-20",
-"title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation"
-},
-"f24ae34756": {
-"date": "2026-12-20",
-"title": "Geometric Decomposition of Reasoning Logic in Latent Spaces"
-},
-"c2336d5db5": {
-"date": "2026-12-20",
-"title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models"
-},
-"24e12215ee": {
-"date": "2026-12-20",
-"title": "AMoMo: The Future as a Query for World Motion Models"
-},
 "35e85e6448": {
 "date": "2026-12-21",
 "title": "Goodbye, Anthropic"
@@ -882,5 +758,65 @@
 "f4110be563": {
 "date": "2026-12-27",
 "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+},
+"5837efec41": {
+"date": "2026-12-28",
+"title": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+},
+"73b3b05399": {
+"date": "2026-12-28",
+"title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"
+},
+"522784e822": {
+"date": "2026-12-28",
+"title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
+},
+"ee7dbe5863": {
+"date": "2026-12-28",
+"title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+},
+"b1ee354cd8": {
+"date": "2026-12-28",
+"title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack"
+},
+"22f3acf175": {
+"date": "2026-12-28",
+"title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
+},
+"0f10124902": {
+"date": "2026-12-28",
+"title": "AI models think GPT-6.2 Astra is hilarious, humans don't"
+},
+"d8e8d9067c": {
+"date": "2026-12-28",
+"title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+},
+"1048b41701": {
+"date": "2026-12-28",
+"title": "Asia-Pacific ends 2026 on high cyber alert"
+},
+"0f1ee0be94": {
+"date": "2026-12-28",
+"title": "Dedicated cryptanalysis safeguards for Gemini"
+},
+"33e277dfbe": {
+"date": "2026-12-28",
+"title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
+},
+"7937d54a3b": {
+"date": "2026-12-28",
+"title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+},
+"f63c4d8b71": {
+"date": "2026-12-28",
+"title": "The next generation of game development"
+},
+"d78bbcf7d2": {
+"date": "2026-12-28",
+"title": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
+},
+"2c0895affe": {
+"date": "2026-12-28",
+"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
 }
 }
