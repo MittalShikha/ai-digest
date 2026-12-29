@@ -1,68 +1,4 @@
 {
-"35e85e6448": {
-"date": "2026-12-21",
-"title": "Goodbye, Anthropic"
-},
-"eac6358bcb": {
-"date": "2026-12-21",
-"title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
-},
-"293a93e689": {
-"date": "2026-12-21",
-"title": "Block Anthropic traffic from your websites"
-},
-"305e0e084d": {
-"date": "2026-12-21",
-"title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
-},
-"09001d9677": {
-"date": "2026-12-21",
-"title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
-},
-"b5bc40303c": {
-"date": "2026-12-21",
-"title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
-},
-"8619b8e1c2": {
-"date": "2026-12-21",
-"title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
-},
-"ca4e492657": {
-"date": "2026-12-21",
-"title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
-},
-"bb3ff95e94": {
-"date": "2026-12-21",
-"title": "‘Dune’ director says ‘there’s no AI in the film’"
-},
-"c42d354102": {
-"date": "2026-12-21",
-"title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
-},
-"75265be231": {
-"date": "2026-12-21",
-"title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
-},
-"d0c14dbf5a": {
-"date": "2026-12-21",
-"title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
-},
-"d89c0cd582": {
-"date": "2026-12-21",
-"title": "From better models to faster inference with Etched"
-},
-"826ff95d40": {
-"date": "2026-12-21",
-"title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
-},
-"824bc94222": {
-"date": "2026-12-21",
-"title": "SmolSwarm: learning to collaborate through self-distillation"
-},
-"a0d34b2f1b": {
-"date": "2026-12-21",
-"title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming"
-},
 "c20d3e9977": {
 "date": "2026-12-22",
 "title": "Claude won't finish an XSS audit on my own website without “Defense Access”"
@@ -818,5 +754,89 @@
 "2c0895affe": {
 "date": "2026-12-28",
 "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
+},
+"6d30b833ec": {
+"date": "2026-12-29",
+"title": "Check if Claude Desktop's hidden device check ran on your computer"
+},
+"02098b1a61": {
+"date": "2026-12-29",
+"title": "Removing a fraud prevention test from Claude"
+},
+"b5ded3646b": {
+"date": "2026-12-29",
+"title": "Anthropic is stealing researchers' work and banning their accounts?"
+},
+"7511b56deb": {
+"date": "2026-12-29",
+"title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
+},
+"85c63f7564": {
+"date": "2026-12-29",
+"title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+},
+"dd0a9142e8": {
+"date": "2026-12-29",
+"title": "Vague prompts are holding your AI coding agent back, new benchmark shows"
+},
+"4c2bf6d81e": {
+"date": "2026-12-29",
+"title": "Anthropic faces criticism over hidden data collection in Claude apps"
+},
+"c9f18b4d6a": {
+"date": "2026-12-29",
+"title": "AI’s gift to workers in 2027 could be more security holes to patch"
+},
+"0b23b08d87": {
+"date": "2026-12-29",
+"title": "Can a word-guessing game keep AI under control?"
+},
+"15b7a4e9af": {
+"date": "2026-12-29",
+"title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+},
+"c312559509": {
+"date": "2026-12-29",
+"title": "2026 was the year that AI changed security forever"
+},
+"a996544897": {
+"date": "2026-12-29",
+"title": "I’m ready to hand my inbox over to AI"
+},
+"ceb80ababb": {
+"date": "2026-12-29",
+"title": "The year AI broke our faith in the written world"
+},
+"a0d34b2f1b": {
+"date": "2026-12-29",
+"title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming"
+},
+"0ba5f2cd0d": {
+"date": "2026-12-29",
+"title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex"
+},
+"7d322828b9": {
+"date": "2026-12-29",
+"title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome"
+},
+"2bb69423a4": {
+"date": "2026-12-29",
+"title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+},
+"ec46ef4f46": {
+"date": "2026-12-29",
+"title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation"
+},
+"33aa195b58": {
+"date": "2026-12-29",
+"title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction"
+},
+"251520545f": {
+"date": "2026-12-29",
+"title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
+},
+"59142725a3": {
+"date": "2026-12-29",
+"title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
 }
 }

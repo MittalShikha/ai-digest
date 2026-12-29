@@ -1,14 +1,4 @@
 {
- "2026-12-14": [
-  "Attention",
-  "Small Language Model",
-  "AI Coding Assistant",
-  "Video Generation",
-  "Tool Use",
-  "Data Center",
-  "Transformer",
-  "Diffusion Model"
- ],
  "2026-12-15": [
   "Robotics Foundation Model",
   "Pre-training",
@@ -148,5 +138,15 @@
   "Multimodal",
   "Computer Use",
   "Retrieval-Augmented Generation"
+ ],
+ "2026-12-29": [
+  "Transformer",
+  "AI Coding Assistant",
+  "Token",
+  "Attention",
+  "Video Generation",
+  "Diffusion Model",
+  "Generative AI",
+  "Synthetic Data"
  ]
 }

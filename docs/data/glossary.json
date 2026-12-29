@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 42,
+  "count": 43,
   "recent": [
+   {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "url": "https://huggingface.co/papers/2612.44940",
+    "date": "2026-12-29"
+   },
    {
     "title": "Bringing real-time security oversight to AI agents",
     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -25,19 +35,9 @@
     "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
     "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
     "date": "2026-12-27"
-   },
-   {
-    "title": "An AI Agent Walks Into a Bank…",
-    "url": "https://share.transistor.fm/s/687949d4",
-    "date": "2026-12-27"
-   },
-   {
-    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-    "date": "2026-12-26"
    }
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -124,8 +124,23 @@
   "category": "Research",
   "definition": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
   "first_seen": "2026-12-02",
-  "count": 22,
+  "count": 23,
   "recent": [
+   {
+    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+    "url": "https://huggingface.co/papers/2612.44391",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "url": "https://huggingface.co/papers/2612.44940",
+    "date": "2026-12-29"
+   },
    {
     "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
     "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -140,24 +155,9 @@
     "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
     "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
     "date": "2026-12-26"
-   },
-   {
-    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-    "date": "2026-12-25"
-   },
-   {
-    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-    "url": "https://huggingface.co/papers/2612.39766",
-    "date": "2026-12-25"
-   },
-   {
-    "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-    "url": "https://huggingface.co/papers/2612.37602",
-    "date": "2026-12-23"
    }
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "chain of thought": {
   "term": "Chain of Thought",
@@ -514,7 +514,7 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 19,
+  "count": 20,
   "recent": [
    {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -547,15 +547,25 @@
     "date": "2026-12-14"
    }
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "pre-training": {
   "term": "Pre-training",
   "category": "Training",
   "definition": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
   "first_seen": "2026-12-03",
-  "count": 5,
+  "count": 6,
   "recent": [
+   {
+    "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+    "url": "https://huggingface.co/papers/2612.44439",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "url": "https://huggingface.co/papers/2612.44397",
+    "date": "2026-12-29"
+   },
    {
     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
     "url": "https://huggingface.co/papers/2612.37744",
@@ -575,19 +585,9 @@
     "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
     "url": "https://huggingface.co/papers/2612.22942",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-    "url": "https://huggingface.co/papers/2612.03216",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-    "url": "https://huggingface.co/papers/2612.03900",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-29"
  },
  "prompt engineering": {
   "term": "Prompt Engineering",
@@ -609,8 +609,13 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 9,
+  "count": 10,
   "recent": [
+   {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "url": "https://huggingface.co/papers/2612.44397",
+    "date": "2026-12-29"
+   },
    {
     "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
     "url": "https://huggingface.co/papers/2612.38888",
@@ -637,7 +642,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -789,8 +794,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 22,
+  "count": 23,
   "recent": [
+   {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "url": "https://huggingface.co/papers/2612.44397",
+    "date": "2026-12-29"
+   },
    {
     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
     "url": "https://huggingface.co/papers/2612.41432",
@@ -815,14 +825,9 @@
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
     "date": "2026-12-20"
-   },
-   {
-    "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-    "url": "https://huggingface.co/papers/2612.29360",
-    "date": "2026-12-19"
    }
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "video generation": {
   "term": "Video Generation",

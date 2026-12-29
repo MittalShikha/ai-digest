@@ -1,124 +1,176 @@
 {
- "generated_at": "2026-12-28T10:00:06+00:00",
- "date": "2026-12-28",
+ "generated_at": "2026-12-29T09:47:43+00:00",
+ "date": "2026-12-29",
  "engine": "rule-based",
  "brief": [],
  "news": [
   {
-   "id": "5837efec41",
+   "id": "6d30b833ec",
    "section": "news",
    "source": "Hacker News",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "discussion": "https://news.ycombinator.com/item?id=51080837",
-   "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.",
-   "comments": 404,
-   "published": "2026-12-28T02:32:15+00:00",
-   "points": 1432,
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "discussion": "https://news.ycombinator.com/item?id=51093851",
+   "summary": "Made by Rokas , who is also making Nopular , a free daily game launching on 10 January.",
+   "comments": 327,
+   "published": "2026-12-28T20:36:56+00:00",
+   "points": 947,
    "also": [],
    "level": "intermediate",
    "concepts": []
   },
   {
-   "id": "73b3b05399",
+   "id": "02098b1a61",
    "section": "news",
    "source": "Hacker News",
-   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-   "discussion": "https://news.ycombinator.com/item?id=51080089",
-   "summary": "While much of the world looks ahead at the coming year, bracing for potential new legislation around AI and the mountain of cyber security work ahead , Michael Graczyk’s concerns are elsewhere.",
-   "comments": 8,
-   "published": "2026-12-28T01:04:18+00:00",
-   "points": 153,
-   "also": [],
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "522784e822",
-   "section": "news",
-   "source": "Hacker News",
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "url": "https://news.ycombinator.com/item?id=51080871",
-   "discussion": "https://news.ycombinator.com/item?id=51080871",
-   "summary": "No preview was available from Hacker News. Open the story for the full details.",
-   "comments": 87,
-   "published": "2026-12-28T02:37:09+00:00",
-   "points": 296,
-   "also": [],
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "ee7dbe5863",
-   "section": "news",
-   "source": "TechCrunch",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "published": "2026-12-27T19:32:22+00:00",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "discussion": "https://news.ycombinator.com/item?id=51097445",
+   "summary": "Copy for LLM We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts.",
+   "comments": 415,
+   "published": "2026-12-29T01:18:53+00:00",
+   "points": 604,
    "also": [],
    "level": "intermediate",
    "concepts": [
-    "Prompt Injection"
+    "Large Language Model"
    ]
   },
   {
-   "id": "b1ee354cd8",
+   "id": "b5ded3646b",
+   "section": "news",
+   "source": "Hacker News",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "discussion": "https://news.ycombinator.com/item?id=51086611",
+   "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.",
+   "comments": 571,
+   "published": "2026-12-28T12:36:17+00:00",
+   "points": 1979,
+   "also": [],
+   "level": "intermediate",
+   "concepts": []
+  },
+  {
+   "id": "7511b56deb",
    "section": "news",
    "source": "The Decoder",
-   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-   "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios.",
-   "published": "2026-12-28T09:00:37+00:00",
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+   "published": "2026-12-29T09:35:14+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "22f3acf175",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy.",
-   "published": "2026-12-27T18:35:03+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "0f10124902",
-   "section": "news",
-   "source": "The Decoder",
-   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time.",
-   "published": "2026-12-27T15:09:44+00:00",
-   "also": [],
-   "level": "beginner",
-   "concepts": []
-  },
-  {
-   "id": "d8e8d9067c",
+   "id": "85c63f7564",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "published": "2026-12-27T22:15:00+00:00",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-28T20:33:01+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
   },
   {
-   "id": "1048b41701",
+   "id": "dd0a9142e8",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
+   "published": "2026-12-28T18:41:12+00:00",
+   "also": [],
+   "level": "intermediate",
+   "concepts": [
+    "Prompt",
+    "AI Coding Assistant",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "4c2bf6d81e",
+   "section": "news",
+   "source": "The Decoder",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing.",
+   "published": "2026-12-28T15:38:17+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "c9f18b4d6a",
    "section": "news",
    "source": "TechCrunch",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-   "published": "2026-12-27T17:00:00+00:00",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "published": "2026-12-28T22:30:28+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "0b23b08d87",
+   "section": "news",
+   "source": "TechCrunch",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-28T21:27:00+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "15b7a4e9af",
+   "section": "news",
+   "source": "The Verge",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+   "published": "2026-12-28T15:13:10+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "c312559509",
+   "section": "news",
+   "source": "Ars Technica",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "summary": "The good, the bad, and the hype of AI’s role in today’s security regimens.",
+   "published": "2026-12-28T13:00:38+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "a996544897",
+   "section": "news",
+   "source": "The Verge",
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.",
+   "published": "2026-12-28T13:00:00+00:00",
+   "also": [],
+   "level": "beginner",
+   "concepts": []
+  },
+  {
+   "id": "ceb80ababb",
+   "section": "news",
+   "source": "The Verge",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+   "published": "2026-12-28T12:30:00+00:00",
    "also": [],
    "level": "beginner",
    "concepts": []
@@ -137,6 +189,19 @@
    "concepts": []
   },
   {
+   "id": "c0efd3bb69",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "published": "2026-12-22T12:00:00+00:00",
+   "level": "intermediate",
+   "concepts": [
+    "Training vs. Inference"
+   ]
+  },
+  {
    "id": "33e277dfbe",
    "section": "blogs",
    "source": "Interconnects",
@@ -148,41 +213,6 @@
    "level": "proficient",
    "concepts": [
     "Prompt Injection"
-   ]
-  },
-  {
-   "id": "7937d54a3b",
-   "section": "blogs",
-   "source": "OpenAI",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "published": "2026-12-18T11:30:00+00:00",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "f63c4d8b71",
-   "section": "blogs",
-   "source": "OpenAI",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "published": "2026-12-21T05:44:00+00:00",
-   "level": "intermediate",
-   "concepts": []
-  },
-  {
-   "id": "d78bbcf7d2",
-   "section": "blogs",
-   "source": "Google Research",
-   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-   "summary": "Our evaluation of the European Commission’s search data sharing mandate shows that it exposes millions of users in Europe to severe privacy risks, particularly given the abilities of modern AI tools.",
-   "published": "2026-12-18T22:05:00+00:00",
-   "level": "proficient",
-   "concepts": [
-    "Benchmark"
    ]
   },
   {
@@ -200,6 +230,17 @@
     "Open-weight Model",
     "Reasoning Model"
    ]
+  },
+  {
+   "id": "aeb6ccc70b",
+   "section": "blogs",
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "published": "2026-12-22T19:00:00+00:00",
+   "level": "intermediate",
+   "concepts": []
   },
   {
    "id": "7f261ffd79",
@@ -242,15 +283,32 @@
    ]
   },
   {
-   "id": "31f53144ef",
+   "id": "324d29ff2f",
    "section": "blogs",
-   "source": "Google Research",
-   "title": "Mathematical proof discovery with Gemini",
-   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-   "summary": "As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory…",
-   "published": "2026-12-18T19:40:00+00:00",
+   "source": "BAIR",
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is…",
+   "published": "2026-12-21T21:30:00+00:00",
+   "minutes": 5,
    "level": "proficient",
-   "concepts": []
+   "concepts": [
+    "Neural Network"
+   ]
+  },
+  {
+   "id": "d7185ea5b9",
+   "section": "blogs",
+   "source": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "Enterprise + Article Published December 21, 2026 Upvote 55 +49 Oluwaseun Doherty seun-doherty Follow nvidia Oyindamola Omotuyi OOyindamola Follow nvidia Aditya Sahu adsahu-nv Follow nvidia Aaron Young…",
+   "published": "2026-12-21T17:08:49+00:00",
+   "level": "intermediate",
+   "concepts": [
+    "Prompt",
+    "Agentic Workflow"
+   ]
   }
  ],
  "podcasts": [
@@ -270,24 +328,152 @@
    ]
   }
  ],
- "papers": [],
- "terms": [
+ "papers": [
   {
-   "term": "Transformer",
-   "category": "Architecture",
-   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
-   "item_ids": [
-    "2c0895affe",
-    "2a8327019b"
+   "id": "0ba5f2cd0d",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "url": "https://huggingface.co/papers/2612.44721",
+   "pdf": "https://arxiv.org/pdf/2612.44721",
+   "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive…",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 36,
+   "level": "proficient",
+   "concepts": [
+    "Mixture of Experts"
    ]
   },
+  {
+   "id": "7d322828b9",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "url": "https://huggingface.co/papers/2612.44391",
+   "pdf": "https://arxiv.org/pdf/2612.44391",
+   "summary": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and…",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 9,
+   "level": "proficient",
+   "concepts": [
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "2bb69423a4",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "url": "https://huggingface.co/papers/2612.45387",
+   "pdf": "https://arxiv.org/pdf/2612.45387",
+   "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations.",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 9,
+   "level": "proficient",
+   "concepts": []
+  },
+  {
+   "id": "ec46ef4f46",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "url": "https://huggingface.co/papers/2612.44940",
+   "pdf": "https://arxiv.org/pdf/2612.44940",
+   "summary": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF.",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 2,
+   "level": "proficient",
+   "concepts": [
+    "Agentic Workflow",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "33aa195b58",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "url": "https://huggingface.co/papers/2612.44439",
+   "pdf": "https://arxiv.org/pdf/2612.44439",
+   "summary": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures.",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 0,
+   "level": "proficient",
+   "concepts": [
+    "Pre-training"
+   ]
+  },
+  {
+   "id": "251520545f",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+   "url": "https://huggingface.co/papers/2612.44397",
+   "pdf": "https://arxiv.org/pdf/2612.44397",
+   "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops.",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 0,
+   "level": "proficient",
+   "concepts": [
+    "Token",
+    "Transformer",
+    "Pre-training",
+    "Reasoning Model"
+   ]
+  },
+  {
+   "id": "59142725a3",
+   "section": "papers",
+   "source": "Hugging Face Papers",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "url": "https://huggingface.co/papers/2612.44071",
+   "pdf": "https://arxiv.org/pdf/2612.44071",
+   "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video.",
+   "published": "2026-12-27T19:00:00.000Z",
+   "upvotes": 0,
+   "level": "proficient",
+   "concepts": []
+  }
+ ],
+ "terms": [
   {
    "term": "AI Agent",
    "category": "Applications",
    "explainer": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
    "item_ids": [
     "05b4320b4b",
-    "a0d34b2f1b"
+    "d7185ea5b9",
+    "a0d34b2f1b",
+    "ec46ef4f46"
+   ]
+  },
+  {
+   "term": "Transformer",
+   "category": "Architecture",
+   "explainer": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
+   "item_ids": [
+    "2c0895affe",
+    "2a8327019b",
+    "251520545f"
+   ]
+  },
+  {
+   "term": "Benchmark",
+   "category": "Research",
+   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
+   "item_ids": [
+    "dd0a9142e8",
+    "7d322828b9",
+    "ec46ef4f46"
+   ]
+  },
+  {
+   "term": "Reasoning Model",
+   "category": "Models",
+   "explainer": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
+   "item_ids": [
+    "2c0895affe",
+    "251520545f"
    ]
   },
   {
@@ -300,141 +486,125 @@
    ]
   },
   {
-   "term": "Guardrails",
-   "category": "Safety",
-   "explainer": "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.",
+   "term": "Pre-training",
+   "category": "Training",
+   "explainer": "The first, most expensive training stage, where a model learns general patterns from massive unlabeled data, for example by predicting the next token, before any task-specific tuning.",
    "item_ids": [
-    "ee7dbe5863",
-    "33e277dfbe"
-   ]
-  },
-  {
-   "term": "Reasoning Model",
-   "category": "Models",
-   "explainer": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
-   "item_ids": [
-    "2c0895affe"
-   ]
-  },
-  {
-   "term": "Benchmark",
-   "category": "Research",
-   "explainer": "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_ids": [
-    "d78bbcf7d2"
+    "33aa195b58",
+    "251520545f"
    ]
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Bringing real-time security oversight to AI agents”?",
+   "question": "Which AI concept comes up in today's story “Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap”?",
    "options": [
-    "AI Agent",
-    "Robotics Foundation Model",
-    "Computer Use",
-    "Vector Database"
+    "State Space Model",
+    "Prompt Engineering",
+    "Attention",
+    "Transformer"
    ],
-   "answer": 0,
-   "explanation": "AI Agent: A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
-   "item_id": "05b4320b4b",
-   "term": "AI Agent"
-  },
-  {
-   "type": "mcq",
-   "question": "What does “Open-Weight Model” mean?",
-   "options": [
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-    "Models that turn written text into natural-sounding spoken audio, often in a chosen or cloned voice.",
-    "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally.",
-    "Search based on meaning rather than exact keyword matches, usually by comparing embeddings."
-   ],
-   "answer": 2,
-   "explanation": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
+   "answer": 3,
+   "explanation": "Transformer: The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
    "item_id": "2c0895affe",
-   "term": "Open-Weight Model"
+   "term": "Transformer"
   },
   {
    "type": "mcq",
-   "question": "Which concept is this? “Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.”",
+   "question": "What does “AI Coding Assistant” mean?",
    "options": [
-    "AI Alignment",
-    "Mixture of Experts",
-    "Guardrails",
-    "Hallucination"
-   ],
-   "answer": 2,
-   "explanation": "Checks and policies placed around a model's inputs and outputs to block unsafe, off-topic or non-compliant behavior in production.",
-   "item_id": "ee7dbe5863",
-   "term": "Guardrails"
-  },
-  {
-   "type": "mcq",
-   "question": "Which AI concept comes up in today's story “Why Europe’s search data sharing mandate puts users’ privacy at risk”?",
-   "options": [
-    "Benchmark",
-    "Zero-shot Learning",
-    "AGI",
-    "Scaling Laws"
+    "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+    "An open protocol that standardizes how AI applications connect to external tools and data sources, so one integration works across many AI assistants.",
+    "A system where a language model plans and takes multi-step actions toward a goal.",
+    "A hypothetical AI that matches or exceeds human ability across most cognitive tasks."
    ],
    "answer": 0,
-   "explanation": "Benchmark: A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning. Results must be read carefully because of possible data contamination.",
-   "item_id": "d78bbcf7d2",
-   "term": "Benchmark"
+   "explanation": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
+   "item_id": "dd0a9142e8",
+   "term": "AI Coding Assistant"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “The basic unit of text a language model processes, typically a word piece.”",
+   "options": [
+    "Overfitting",
+    "Token",
+    "Fine-tuning",
+    "Neural Network"
+   ],
+   "answer": 1,
+   "explanation": "The basic unit of text a language model processes, typically a word piece. Models read and generate tokens, and pricing and context limits are measured in them.",
+   "item_id": "251520545f",
+   "term": "Token"
   },
   {
    "type": "tf",
-   "question": "True or false? Reinforcement Learning: “A learning paradigm where an agent takes actions in an environment and learns from rewards.”",
+   "question": "True or false? Attention: “A mechanism that lets a model focus on the most relevant parts of its input when producing each output.”",
    "options": [
     "True",
     "False"
    ],
    "answer": 0,
-   "explanation": "That's the right definition. Reinforcement Learning: A learning paradigm where an agent takes actions in an environment and learns from rewards. In modern LLMs it is used to train reasoning and to align behavior with human preferences.",
+   "explanation": "That's the right definition. Attention: A mechanism that lets a model focus on the most relevant parts of its input when producing each output. Every token scores every other token and takes a weighted mix of their information.",
    "item_id": null,
-   "term": "Reinforcement Learning"
+   "term": "Attention"
   },
   {
    "type": "mcq",
-   "question": "What does “Multimodal” mean?",
+   "question": "What does “Video Generation” mean?",
    "options": [
+    "Automatic this: models that convert spoken audio into text.",
     "A large model trained on broad data that can be adapted to many downstream tasks.",
-    "A learning paradigm where an agent takes actions in an environment and learns from rewards.",
-    "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering.",
-    "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system."
-   ],
-   "answer": 3,
-   "explanation": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
-   "item_id": null,
-   "term": "Multimodal"
-  },
-  {
-   "type": "mcq",
-   "question": "Which concept is this? “An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.”",
-   "options": [
-    "Robotics Foundation Model",
-    "Deepfake",
-    "Computer Use",
-    "Model Context Protocol"
+    "Generative models that create video from text or images.",
+    "A standardized test set used to measure and compare model capabilities, such as coding, math or reasoning."
    ],
    "answer": 2,
-   "explanation": "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
+   "explanation": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
    "item_id": null,
-   "term": "Computer Use"
+   "term": "Video Generation"
   },
   {
    "type": "mcq",
-   "question": "What does “Retrieval-Augmented Generation” mean?",
+   "question": "Which concept is this? “A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process.”",
    "options": [
-    "A model doing a task with no examples (this) or only a few examples in the prompt (this).",
-    "AI systems that create new content (text, images, audio, video, code) rather than only classifying or predicting from existing data.",
-    "Prompting or training a model to write out intermediate reasoning steps before its final answer.",
-    "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt."
+    "Diffusion Model",
+    "Large Language Model",
+    "Inference",
+    "Text-to-Speech"
+   ],
+   "answer": 0,
+   "explanation": "A generative model that learns to turn random noise into data step by step, by reversing a gradual noising process. It is the dominant approach for image and video generation.",
+   "item_id": null,
+   "term": "Diffusion Model"
+  },
+  {
+   "type": "mcq",
+   "question": "What does “Generative AI” mean?",
+   "options": [
+    "The basic unit of text a language model processes, typically a word piece.",
+    "A dense numeric vector that represents the meaning of text, images or other data.",
+    "An architecture that splits a model into many 'expert' sub-networks plus a router that sends each token to only a few of them.",
+    "AI systems that create new content (text, images, audio, video, code) rather than only classifying or predicting from existing data."
    ],
    "answer": 3,
-   "explanation": "A technique where relevant documents are first looked up in an external knowledge source, often a vector database, and placed in the model's prompt. Answers are then grounded in up-to-date or private data, which reduces hallucination.",
+   "explanation": "AI systems that create new content (text, images, audio, video, code) rather than only classifying or predicting from existing data.",
    "item_id": null,
-   "term": "Retrieval-Augmented Generation"
+   "term": "Generative AI"
+  },
+  {
+   "type": "mcq",
+   "question": "Which concept is this? “Training data generated by models or simulations rather than collected from the real world.”",
+   "options": [
+    "Multimodal",
+    "Synthetic Data",
+    "Reinforcement Learning",
+    "Direct Preference Optimization"
+   ],
+   "answer": 1,
+   "explanation": "Training data generated by models or simulations rather than collected from the real world. It is increasingly used to cover gaps and to teach reasoning or tool use.",
+   "item_id": null,
+   "term": "Synthetic Data"
   }
  ],
  "sources": [
@@ -479,7 +649,7 @@
    "name": "Hacker News",
    "section": "news",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "name": "OpenAI",
