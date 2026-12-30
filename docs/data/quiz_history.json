@@ -1,14 +1,4 @@
 {
- "2026-12-15": [
-  "Robotics Foundation Model",
-  "Pre-training",
-  "Zero-shot Learning",
-  "Large Language Model",
-  "Generative AI",
-  "AI Alignment",
-  "Foundation Model",
-  "Reasoning Model"
- ],
  "2026-12-16": [
   "GPU",
   "Copyright and Training Data",
@@ -148,5 +138,15 @@
   "Diffusion Model",
   "Generative AI",
   "Synthetic Data"
+ ],
+ "2026-12-30": [
+  "Reasoning Model",
+  "Robotics Foundation Model",
+  "Large Language Model",
+  "Inference",
+  "Pre-training",
+  "Tool Use",
+  "Foundation Model",
+  "Chain of Thought"
  ]
 }

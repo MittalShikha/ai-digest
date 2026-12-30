@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 43,
+  "count": 44,
   "recent": [
+   {
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "url": "https://huggingface.co/papers/2612.45943",
+    "date": "2026-12-30"
+   },
    {
     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -25,19 +35,9 @@
     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
     "date": "2026-12-27"
-   },
-   {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "date": "2026-12-27"
-   },
-   {
-    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-    "date": "2026-12-27"
    }
   ],
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -64,8 +64,18 @@
   "category": "Applications",
   "definition": "Tools that use language models to write, explain, review and refactor code, ranging from autocomplete to autonomous agents that change entire repositories.",
   "first_seen": "2026-12-03",
-  "count": 7,
+  "count": 8,
   "recent": [
+   {
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "url": "https://huggingface.co/papers/2612.45348",
+    "date": "2026-12-30"
+   },
    {
     "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
     "url": "https://latent.space/p/lovable",
@@ -85,19 +95,9 @@
     "title": "Three LLM inflection points in twelve months",
     "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-30"
  },
  "attention": {
   "term": "Attention",
@@ -474,8 +474,13 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 16,
+  "count": 17,
   "recent": [
+   {
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "url": "https://huggingface.co/papers/2612.45136",
+    "date": "2026-12-30"
+   },
    {
     "title": "Gemini Decision 2: A frontier decision model",
     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -500,14 +505,9 @@
     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
     "url": "https://huggingface.co/papers/2612.26075",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "date": "2026-12-16"
    }
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-30"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -609,7 +609,7 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 10,
+  "count": 11,
   "recent": [
    {
     "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
@@ -642,7 +642,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -794,8 +794,13 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 23,
+  "count": 24,
   "recent": [
+   {
+    "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+    "url": "https://huggingface.co/papers/2612.46746",
+    "date": "2026-12-30"
+   },
    {
     "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
     "url": "https://huggingface.co/papers/2612.44397",
@@ -820,22 +825,32 @@
     "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
     "url": "https://huggingface.co/papers/2612.32684",
     "date": "2026-12-22"
-   },
-   {
-    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-    "date": "2026-12-20"
    }
   ],
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "video generation": {
   "term": "Video Generation",
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 13,
+  "count": 14,
   "recent": [
+   {
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "url": "https://huggingface.co/papers/2612.45408",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "url": "https://huggingface.co/papers/2612.45409",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "url": "https://huggingface.co/papers/2612.47147",
+    "date": "2026-12-30"
+   },
    {
     "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
     "url": "https://huggingface.co/papers/2612.28590",
@@ -850,23 +865,8 @@
     "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
     "url": "https://huggingface.co/papers/2612.28983",
     "date": "2026-12-19"
-   },
-   {
-    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-    "url": "https://huggingface.co/papers/2612.29445",
-    "date": "2026-12-19"
-   },
-   {
-    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-    "url": "https://huggingface.co/papers/2612.26425",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
-    "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
-    "date": "2026-12-17"
    }
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-30"
  }
 }

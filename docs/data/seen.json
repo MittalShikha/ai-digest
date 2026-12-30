@@ -1,144 +1,4 @@
 {
-"c20d3e9977": {
-"date": "2026-12-22",
-"title": "Claude won't finish an XSS audit on my own website without “Defense Access”"
-},
-"73ecc1a3f7": {
-"date": "2026-12-22",
-"title": "DeepSeek prices may be causing Anthropic to influence government regulations"
-},
-"72623fe194": {
-"date": "2026-12-22",
-"title": "I hope Anthropic don’t bring an end to our luck"
-},
-"e08a47024c": {
-"date": "2026-12-22",
-"title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners"
-},
-"4fe5b42968": {
-"date": "2026-12-22",
-"title": "Around 9,100 malicious skills trick AI agents into installing malware"
-},
-"9347fa48f6": {
-"date": "2026-12-22",
-"title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
-},
-"73718ec6f8": {
-"date": "2026-12-22",
-"title": "Nvidia scandal propels Congress to crack down on chip exports"
-},
-"6d7f51d51a": {
-"date": "2026-12-22",
-"title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
-},
-"83ded02c4e": {
-"date": "2026-12-22",
-"title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence"
-},
-"353ec62059": {
-"date": "2026-12-22",
-"title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
-},
-"60c0e7ed2f": {
-"date": "2026-12-22",
-"title": "Anthropic debuts new models with controversial restrictions on AI research"
-},
-"3a7e46b4e5": {
-"date": "2026-12-22",
-"title": "When AI can outthink us, what still makes humans special?"
-},
-"ca72581ccd": {
-"date": "2026-12-22",
-"title": "Why biologists sense an AI reckoning ahead"
-},
-"130099018c": {
-"date": "2026-12-22",
-"title": "Instinct is the first AI agent given access to Amazon listings"
-},
-"041cdce2b5": {
-"date": "2026-12-22",
-"title": "Robots build solar farms as US solar power growth faces labor shortage"
-},
-"7f261ffd79": {
-"date": "2026-12-22",
-"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
-},
-"6c6bf9729b": {
-"date": "2026-12-22",
-"title": "Introducing OpenAI Voyager"
-},
-"1c9692f315": {
-"date": "2026-12-22",
-"title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
-},
-"2bc4f3e014": {
-"date": "2026-12-22",
-"title": "Is It Still Worth Learning to Code in the Age of AI?"
-},
-"324d29ff2f": {
-"date": "2026-12-22",
-"title": "Hardening Neural Networks for Space"
-},
-"d7185ea5b9": {
-"date": "2026-12-22",
-"title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
-},
-"b809d75988": {
-"date": "2026-12-22",
-"title": "Learning Continually from Inference Compute"
-},
-"ed86357ab2": {
-"date": "2026-12-22",
-"title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty"
-},
-"ee9a46c1cd": {
-"date": "2026-12-22",
-"title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
-},
-"a1a890e0b6": {
-"date": "2026-12-22",
-"title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
-},
-"87b9db5b84": {
-"date": "2026-12-22",
-"title": "Self-Managing Agent Teams Achieve Collective Intelligence"
-},
-"ddb05600e6": {
-"date": "2026-12-22",
-"title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation"
-},
-"65b9b4c7e4": {
-"date": "2026-12-22",
-"title": "Ichnia: From General to Medical Deep Research"
-},
-"aec8191d6f": {
-"date": "2026-12-22",
-"title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans"
-},
-"1f1f118694": {
-"date": "2026-12-22",
-"title": "Keep Moving, Robot"
-},
-"6a73d131bd": {
-"date": "2026-12-22",
-"title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?"
-},
-"298001175b": {
-"date": "2026-12-22",
-"title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation"
-},
-"3085b07b7c": {
-"date": "2026-12-22",
-"title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
-},
-"c6c1bd403e": {
-"date": "2026-12-22",
-"title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"
-},
-"5e752b8854": {
-"date": "2026-12-22",
-"title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents"
-},
 "89ef39eb0c": {
 "date": "2026-12-23",
 "title": "Mistral Discovery: Frontier AI in the hands of scientists"
@@ -838,5 +698,133 @@
 "59142725a3": {
 "date": "2026-12-29",
 "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
+},
+"5d15ba3af1": {
+"date": "2026-12-30",
+"title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
+},
+"267d9a2daf": {
+"date": "2026-12-30",
+"title": "I'm starting to feel like I need a lawyer present when talking to Claude"
+},
+"316265e313": {
+"date": "2026-12-30",
+"title": "Why Anthropic is a bad company"
+},
+"55697b2014": {
+"date": "2026-12-30",
+"title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+},
+"bba5642fa7": {
+"date": "2026-12-30",
+"title": "Hacker steals code from two of Google's Gemini AI models"
+},
+"674dbfc108": {
+"date": "2026-12-30",
+"title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+},
+"4ac39f63b9": {
+"date": "2026-12-30",
+"title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it"
+},
+"f8c877cc7f": {
+"date": "2026-12-30",
+"title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+},
+"6577ca1e06": {
+"date": "2026-12-30",
+"title": "Claude’s office suite is a logical step toward workplace slopification"
+},
+"711573dcb6": {
+"date": "2026-12-30",
+"title": "Anthropic removes Claude feature that silently scanned your devices"
+},
+"5fa257f7d2": {
+"date": "2026-12-30",
+"title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+},
+"6f15d55e03": {
+"date": "2026-12-30",
+"title": "AI will get cheaper to use, and pricier to build, in 2027"
+},
+"8f206ced24": {
+"date": "2026-12-30",
+"title": "2026 Interconnects year in review"
+},
+"6dcb883e8d": {
+"date": "2026-12-30",
+"title": "Datasette video advent calendar retrospective"
+},
+"7f261ffd79": {
+"date": "2026-12-30",
+"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+},
+"6c6bf9729b": {
+"date": "2026-12-30",
+"title": "Introducing OpenAI Voyager"
+},
+"1c9692f315": {
+"date": "2026-12-30",
+"title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+},
+"2bc4f3e014": {
+"date": "2026-12-30",
+"title": "Is It Still Worth Learning to Code in the Age of AI?"
+},
+"324d29ff2f": {
+"date": "2026-12-30",
+"title": "Hardening Neural Networks for Space"
+},
+"d7185ea5b9": {
+"date": "2026-12-30",
+"title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+},
+"b809d75988": {
+"date": "2026-12-30",
+"title": "Learning Continually from Inference Compute"
+},
+"a1a890e0b6": {
+"date": "2026-12-30",
+"title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+},
+"b8db6d47e4": {
+"date": "2026-12-30",
+"title": "When Agents Can Rewrite Model Weights"
+},
+"96151579d0": {
+"date": "2026-12-30",
+"title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
+},
+"cc6504d04d": {
+"date": "2026-12-30",
+"title": "YiMu: Direct Your Avatar in Real Time with Versatile Control"
+},
+"30971d49f5": {
+"date": "2026-12-30",
+"title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"
+},
+"313d702f69": {
+"date": "2026-12-30",
+"title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis"
+},
+"346063117c": {
+"date": "2026-12-30",
+"title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference"
+},
+"4959001a79": {
+"date": "2026-12-30",
+"title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming"
+},
+"95d665ad6b": {
+"date": "2026-12-30",
+"title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration"
+},
+"78ce597c98": {
+"date": "2026-12-30",
+"title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers"
+},
+"95ec6a4068": {
+"date": "2026-12-30",
+"title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models"
 }
 }
