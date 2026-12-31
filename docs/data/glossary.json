@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 44,
+  "count": 45,
   "recent": [
+   {
+    "title": "Omni Agents' Last Exam",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "date": "2026-12-31"
+   },
    {
     "title": "When Agents Can Rewrite Model Weights",
     "url": "https://huggingface.co/papers/2612.44245",
@@ -25,19 +35,9 @@
     "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
     "url": "https://huggingface.co/papers/2612.44940",
     "date": "2026-12-29"
-   },
-   {
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "date": "2026-12-27"
    }
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -164,30 +164,45 @@
   "category": "Techniques",
   "definition": "Prompting or training a model to write out intermediate reasoning steps before its final answer. This often improves accuracy on multi-step problems.",
   "first_seen": "2026-12-20",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "url": "https://huggingface.co/papers/2612.45939",
+    "date": "2026-12-31"
+   },
    {
     "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
     "url": "https://huggingface.co/papers/2612.28819",
     "date": "2026-12-20"
    }
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-31"
  },
  "computer use": {
   "term": "Computer Use",
   "category": "Applications",
   "definition": "An agent capability where a model operates a computer like a human would: it looks at screenshots, moves the mouse, clicks and types to finish tasks in ordinary software.",
   "first_seen": "2026-12-13",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+    "url": "https://huggingface.co/papers/2612.48633",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "date": "2026-12-31"
+   },
    {
     "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
     "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
     "date": "2026-12-13"
    }
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-31"
  },
  "copyright and training data": {
   "term": "Copyright and Training Data",
@@ -474,8 +489,23 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 17,
+  "count": 18,
   "recent": [
+   {
+    "title": "Omni Agents' Last Exam",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "url": "https://huggingface.co/papers/2612.47191",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "url": "https://huggingface.co/papers/2612.46430",
+    "date": "2026-12-31"
+   },
    {
     "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
     "url": "https://huggingface.co/papers/2612.45136",
@@ -490,24 +520,9 @@
     "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
     "url": "https://huggingface.co/papers/2612.38446",
     "date": "2026-12-24"
-   },
-   {
-    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
-    "url": "https://huggingface.co/papers/2612.33569",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-    "url": "https://huggingface.co/papers/2612.26075",
-    "date": "2026-12-17"
    }
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -609,7 +624,7 @@
   "category": "Models",
   "definition": "A model trained, often with reinforcement learning, to 'think' through a long internal chain of reasoning before answering. Spending more compute at inference time improves results on math, coding and logic.",
   "first_seen": "2026-12-03",
-  "count": 11,
+  "count": 12,
   "recent": [
    {
     "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
@@ -642,7 +657,7 @@
     "date": "2026-12-03"
    }
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "reinforcement learning": {
   "term": "Reinforcement Learning",
@@ -794,8 +809,18 @@
   "category": "Architecture",
   "definition": "The neural network architecture behind most modern AI models. It uses self-attention to weigh how relevant every token in a sequence is to every other token, so whole sequences can be processed in parallel.",
   "first_seen": "2026-12-01",
-  "count": 24,
+  "count": 25,
   "recent": [
+   {
+    "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "url": "https://huggingface.co/papers/2612.45939",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "R-DiT: Recursive Diffusion Transformers",
+    "url": "https://huggingface.co/papers/2612.48479",
+    "date": "2026-12-31"
+   },
    {
     "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
     "url": "https://huggingface.co/papers/2612.46746",
@@ -815,19 +840,9 @@
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
     "date": "2026-12-24"
-   },
-   {
-    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-    "url": "https://huggingface.co/papers/2612.38455",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
-    "url": "https://huggingface.co/papers/2612.32684",
-    "date": "2026-12-22"
    }
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "video generation": {
   "term": "Video Generation",
