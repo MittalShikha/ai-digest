@@ -1,140 +1,4 @@
 {
-"68a889451e": {
-"date": "2026-12-24",
-"title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
-},
-"1dbe473a80": {
-"date": "2026-12-24",
-"title": "Tell HN: Claude is stopping my everything"
-},
-"a2b4d40c2b": {
-"date": "2026-12-24",
-"title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
-},
-"debfb7c8ec": {
-"date": "2026-12-24",
-"title": "Did OpenAI just ban Codex from composing music through code?"
-},
-"ed787b9694": {
-"date": "2026-12-24",
-"title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
-},
-"7961b417b7": {
-"date": "2026-12-24",
-"title": "Inside Anthropic, AI agents run the show and humans try to catch up"
-},
-"fa035a9450": {
-"date": "2026-12-24",
-"title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
-},
-"a2629c19bb": {
-"date": "2026-12-24",
-"title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
-},
-"57dfb3160a": {
-"date": "2026-12-24",
-"title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
-},
-"5998c93a59": {
-"date": "2026-12-24",
-"title": "Claude is refusing to do a ton of math now"
-},
-"00c6b5b8fe": {
-"date": "2026-12-24",
-"title": "US AI regulations, from principles to (a lack of) actions"
-},
-"15e02a7a91": {
-"date": "2026-12-24",
-"title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
-},
-"c5422d67a9": {
-"date": "2026-12-24",
-"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
-},
-"c5d3ce6850": {
-"date": "2026-12-24",
-"title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
-},
-"35a9c7456e": {
-"date": "2026-12-24",
-"title": "See the data behind our investigation of deaths at the border"
-},
-"28d968d7b7": {
-"date": "2026-12-24",
-"title": "Opening an OpenAI Office in Canada"
-},
-"11af01232a": {
-"date": "2026-12-24",
-"title": "A Sonnet for Another Machine"
-},
-"bf066db5df": {
-"date": "2026-12-24",
-"title": "Transforming raw NMR spectra into precise molecular structures"
-},
-"547eb3e54a": {
-"date": "2026-12-24",
-"title": "Gemini Decision 2: A frontier decision model"
-},
-"7b1a45eb0a": {
-"date": "2026-12-24",
-"title": "Building Robust and Domain-Adapted Tabular Foundation Models"
-},
-"a914997cff": {
-"date": "2026-12-24",
-"title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
-},
-"5bdd54ba68": {
-"date": "2026-12-24",
-"title": "Google Research 2026: Asking bold questions, accelerating breakthroughs"
-},
-"ae32fbd774": {
-"date": "2026-12-24",
-"title": "Lyria 4: Evolving music generation into co-production"
-},
-"2a8327019b": {
-"date": "2026-12-24",
-"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
-},
-"cfc614c154": {
-"date": "2026-12-24",
-"title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents"
-},
-"354f1418ab": {
-"date": "2026-12-24",
-"title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
-},
-"2018b9ac7c": {
-"date": "2026-12-24",
-"title": "Parallelizing Flows for One-Pass Action Generation"
-},
-"0760f43b93": {
-"date": "2026-12-24",
-"title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation"
-},
-"e8a10b4eea": {
-"date": "2026-12-24",
-"title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
-},
-"6cb1e692bb": {
-"date": "2026-12-24",
-"title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization"
-},
-"8abc523e32": {
-"date": "2026-12-24",
-"title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?"
-},
-"62e1938a51": {
-"date": "2026-12-24",
-"title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
-},
-"92a6fdbf6f": {
-"date": "2026-12-24",
-"title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
-},
-"7672bfbc0b": {
-"date": "2026-12-24",
-"title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
-},
 "92b1571d3c": {
 "date": "2026-12-25",
 "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
@@ -786,5 +650,105 @@
 "80aa29dd13": {
 "date": "2026-12-31",
 "title": "R-DiT: Recursive Diffusion Transformers"
+},
+"4ec1379169": {
+"date": "2027-01-01",
+"title": "ChatGPT Desktop uploads local code with training and analytics off"
+},
+"30ad3e9051": {
+"date": "2027-01-01",
+"title": "Claude Sift Beacon Evidence"
+},
+"ff673f0498": {
+"date": "2027-01-01",
+"title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+},
+"48810b28fa": {
+"date": "2027-01-01",
+"title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+},
+"ba74a8e8f4": {
+"date": "2027-01-01",
+"title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+},
+"a30f5604b0": {
+"date": "2027-01-01",
+"title": "Claude made a biology problem more complicated than it needed to be, critics say"
+},
+"c0d9030908": {
+"date": "2027-01-01",
+"title": "AI is coming up with math that even experts find strange"
+},
+"41d836294a": {
+"date": "2027-01-01",
+"title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+},
+"c6effd7a31": {
+"date": "2027-01-01",
+"title": "2026’s biggest power play"
+},
+"ea2319d768": {
+"date": "2027-01-01",
+"title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next"
+},
+"8b75178096": {
+"date": "2027-01-01",
+"title": "Grok 5 and River-1-Base"
+},
+"5ad9c8e16b": {
+"date": "2027-01-01",
+"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+},
+"11af01232a": {
+"date": "2027-01-01",
+"title": "A Sonnet for Another Machine"
+},
+"bf066db5df": {
+"date": "2027-01-01",
+"title": "Transforming raw NMR spectra into precise molecular structures"
+},
+"d0fc8c7c7f": {
+"date": "2027-01-01",
+"title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy"
+},
+"943c3227d9": {
+"date": "2027-01-01",
+"title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models"
+},
+"d93c6e2047": {
+"date": "2027-01-01",
+"title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code"
+},
+"1f17a53894": {
+"date": "2027-01-01",
+"title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model"
+},
+"a280e0ca91": {
+"date": "2027-01-01",
+"title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies"
+},
+"ed6442f42e": {
+"date": "2027-01-01",
+"title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents"
+},
+"f8a16b9cbb": {
+"date": "2027-01-01",
+"title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
+},
+"1cff4beda9": {
+"date": "2027-01-01",
+"title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation"
+},
+"d9b72a7401": {
+"date": "2027-01-01",
+"title": "PAMPA: Photos And Multilingual Polygon Annotations"
+},
+"4a7226a6c3": {
+"date": "2027-01-01",
+"title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"
+},
+"6d8de342b7": {
+"date": "2027-01-01",
+"title": "Compiling Omni-Modality via Unified Programmatic Representation"
 }
 }

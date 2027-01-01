@@ -1,14 +1,4 @@
 {
- "2026-12-17": [
-  "Quantization",
-  "Token",
-  "Inference",
-  "Fine-tuning",
-  "AGI",
-  "Neural Network",
-  "Interpretability",
-  "Distillation"
- ],
  "2026-12-18": [
   "AI Agent",
   "Benchmark",
@@ -148,5 +138,15 @@
   "Copyright and Training Data",
   "Prompt Engineering",
   "Embedding"
+ ],
+ "2027-01-01": [
+  "Overfitting",
+  "Fine-tuning",
+  "LoRA",
+  "Mixture of Experts",
+  "Deepfake",
+  "Semantic Search",
+  "KV Cache",
+  "Interpretability"
  ]
 }

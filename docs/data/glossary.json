@@ -4,48 +4,58 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 45,
+  "count": 46,
   "recent": [
    {
-    "title": "Omni Agents' Last Exam",
-    "url": "https://huggingface.co/papers/2612.48994",
-    "date": "2026-12-31"
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "date": "2027-01-01"
    },
    {
-    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2612.48821",
-    "date": "2026-12-31"
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "date": "2027-01-01"
    },
    {
-    "title": "When Agents Can Rewrite Model Weights",
-    "url": "https://huggingface.co/papers/2612.44245",
-    "date": "2026-12-30"
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2027-01-01"
    },
    {
-    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-    "url": "https://huggingface.co/papers/2612.45943",
-    "date": "2026-12-30"
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "date": "2027-01-01"
    },
    {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "date": "2026-12-29"
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "url": "https://huggingface.co/papers/2612.48731",
+    "date": "2027-01-01"
    },
    {
-    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-    "url": "https://huggingface.co/papers/2612.44940",
-    "date": "2026-12-29"
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "url": "https://huggingface.co/papers/2612.47935",
+    "date": "2027-01-01"
    }
   ],
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "ai alignment": {
   "term": "AI Alignment",
   "category": "Safety",
   "definition": "The research field focused on making AI systems reliably pursue the goals and values their designers and users intend, and avoid harmful behavior.",
   "first_seen": "2026-12-12",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2027-01-01"
+   },
    {
     "title": "Introducing GPT‑6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -57,7 +67,7 @@
     "date": "2026-12-12"
    }
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2027-01-01"
  },
  "ai coding assistant": {
   "term": "AI Coding Assistant",
@@ -489,8 +499,23 @@
   "category": "Models",
   "definition": "A model that can understand or generate more than one type of data, such as text, images, audio and video, within a single system.",
   "first_seen": "2026-12-02",
-  "count": 18,
+  "count": 19,
   "recent": [
+   {
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "url": "https://huggingface.co/papers/2612.48731",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "url": "https://huggingface.co/papers/2612.47935",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "url": "https://huggingface.co/papers/2612.48314",
+    "date": "2027-01-01"
+   },
    {
     "title": "Omni Agents' Last Exam",
     "url": "https://huggingface.co/papers/2612.48994",
@@ -505,24 +530,9 @@
     "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
     "url": "https://huggingface.co/papers/2612.46430",
     "date": "2026-12-31"
-   },
-   {
-    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-    "url": "https://huggingface.co/papers/2612.45136",
-    "date": "2026-12-30"
-   },
-   {
-    "title": "Gemini Decision 2: A frontier decision model",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-    "url": "https://huggingface.co/papers/2612.38446",
-    "date": "2026-12-24"
    }
   ],
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "open-weight model": {
   "term": "Open-Weight Model",
@@ -704,8 +714,23 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 18,
+  "count": 19,
   "recent": [
+   {
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "url": "https://huggingface.co/papers/2612.48731",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+    "url": "https://huggingface.co/papers/2612.48085",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "url": "https://huggingface.co/papers/2612.47935",
+    "date": "2027-01-01"
+   },
    {
     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
     "url": "https://huggingface.co/papers/2612.38897",
@@ -720,24 +745,9 @@
     "title": "Parallelizing Flows for One-Pass Action Generation",
     "url": "https://huggingface.co/papers/2612.37079",
     "date": "2026-12-24"
-   },
-   {
-    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-    "url": "https://huggingface.co/papers/2612.37032",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-    "url": "https://huggingface.co/papers/2612.38306",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-    "url": "https://huggingface.co/papers/2612.38446",
-    "date": "2026-12-24"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2027-01-01"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -779,8 +789,13 @@
   "category": "Techniques",
   "definition": "A model's ability to output structured calls to external functions or APIs, such as search, calculators or databases, and then use the results in its answer.",
   "first_seen": "2026-12-01",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "url": "https://huggingface.co/papers/2612.47935",
+    "date": "2027-01-01"
+   },
    {
     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
     "url": "https://huggingface.co/papers/2612.41368",
@@ -802,7 +817,7 @@
     "date": "2026-12-01"
    }
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2027-01-01"
  },
  "transformer": {
   "term": "Transformer",
@@ -849,8 +864,13 @@
   "category": "Models",
   "definition": "Generative models that create video from text or images. World models go further and simulate how environments evolve over time, which is useful for robotics and games.",
   "first_seen": "2026-12-02",
-  "count": 14,
+  "count": 15,
   "recent": [
+   {
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "url": "https://huggingface.co/papers/2612.49296",
+    "date": "2027-01-01"
+   },
    {
     "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
     "url": "https://huggingface.co/papers/2612.45408",
@@ -875,13 +895,8 @@
     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
     "url": "https://huggingface.co/papers/2612.29130",
     "date": "2026-12-19"
-   },
-   {
-    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-    "url": "https://huggingface.co/papers/2612.28983",
-    "date": "2026-12-19"
    }
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  }
 }
