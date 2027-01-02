@@ -1,14 +1,4 @@
 {
- "2026-12-18": [
-  "AI Agent",
-  "Benchmark",
-  "Reinforcement Learning",
-  "Multimodal",
-  "Open-Weight Model",
-  "Guardrails",
-  "Speech Recognition",
-  "Computer Use"
- ],
  "2026-12-19": [
   "Video Generation",
   "Transformer",
@@ -148,5 +138,15 @@
   "Semantic Search",
   "KV Cache",
   "Interpretability"
+ ],
+ "2027-01-02": [
+  "AI Agent",
+  "Open-Weight Model",
+  "Distillation",
+  "Neural Network",
+  "Multimodal",
+  "Computer Use",
+  "Benchmark",
+  "Guardrails"
  ]
 }

@@ -1,128 +1,4 @@
 {
-"92b1571d3c": {
-"date": "2026-12-25",
-"title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
-},
-"d259095bd8": {
-"date": "2026-12-25",
-"title": "Jensen Huang says Nvidia will now be a frontier AI model company"
-},
-"b37816112f": {
-"date": "2026-12-25",
-"title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
-},
-"95c68ee570": {
-"date": "2026-12-25",
-"title": "In defense of OpenAI’s anti-capitalist poet AI agents"
-},
-"c239d2e737": {
-"date": "2026-12-25",
-"title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
-},
-"59aa7564c3": {
-"date": "2026-12-25",
-"title": "OpenAI resumes testing model that wrote poetry and held a wedding"
-},
-"575563c5eb": {
-"date": "2026-12-25",
-"title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool"
-},
-"030bc2c4c8": {
-"date": "2026-12-25",
-"title": "Popular to-do app Things now works with ChatGPT and Claude"
-},
-"cf2b0a45e1": {
-"date": "2026-12-25",
-"title": "Gemini Helium for cyber is Google's latest AI model for cyber defense"
-},
-"ef080b5efb": {
-"date": "2026-12-25",
-"title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
-},
-"dd87d41dc2": {
-"date": "2026-12-25",
-"title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
-},
-"6ef33df76d": {
-"date": "2026-12-25",
-"title": "AI is giving people an extreme case of future shock"
-},
-"e1e483354d": {
-"date": "2026-12-25",
-"title": "Why tech made us feel insane this year"
-},
-"057414f2b5": {
-"date": "2026-12-25",
-"title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-},
-"23695ecd0b": {
-"date": "2026-12-25",
-"title": "Advancing frontier cyber defense with Gemini Titanium"
-},
-"19e31c1d63": {
-"date": "2026-12-25",
-"title": "Hugging Face Memo Series"
-},
-"161319e6b5": {
-"date": "2026-12-25",
-"title": "GPT-Ada helps physicists make progress on decades-old problems"
-},
-"996a2b0ffa": {
-"date": "2026-12-25",
-"title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
-},
-"fa3cb8f4cc": {
-"date": "2026-12-25",
-"title": "Building planetary resilience against disease outbreaks"
-},
-"f258e33b5e": {
-"date": "2026-12-25",
-"title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-},
-"b5653c0d94": {
-"date": "2026-12-25",
-"title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789"
-},
-"bafb9f6747": {
-"date": "2026-12-25",
-"title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
-},
-"257287419e": {
-"date": "2026-12-25",
-"title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"
-},
-"1cf455f981": {
-"date": "2026-12-25",
-"title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate"
-},
-"4e3d89fc57": {
-"date": "2026-12-25",
-"title": "WorldVerse: Any Views To Compose, One World To Traverse"
-},
-"478721b0ed": {
-"date": "2026-12-25",
-"title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
-},
-"06d65145c2": {
-"date": "2026-12-25",
-"title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering"
-},
-"209c14c97a": {
-"date": "2026-12-25",
-"title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence"
-},
-"8f893a17f1": {
-"date": "2026-12-25",
-"title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"
-},
-"19ae94870f": {
-"date": "2026-12-25",
-"title": "MoRA-World: A World Robots Can Practice In"
-},
-"d776b157e8": {
-"date": "2026-12-25",
-"title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
-},
 "7223e14357": {
 "date": "2026-12-26",
 "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
@@ -750,5 +626,69 @@
 "6d8de342b7": {
 "date": "2027-01-01",
 "title": "Compiling Omni-Modality via Unified Programmatic Representation"
+},
+"ca07ed9e35": {
+"date": "2027-01-02",
+"title": "2026 in LLMs: The year of tools in a loop"
+},
+"511a81fa11": {
+"date": "2027-01-02",
+"title": "Newer Claude seems more willing to implement user tracking"
+},
+"21f74f94fe": {
+"date": "2027-01-02",
+"title": "Tell HN: You can't ever change your Anthropic email"
+},
+"876d8d407b": {
+"date": "2027-01-02",
+"title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate"
+},
+"953292800c": {
+"date": "2027-01-02",
+"title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+},
+"ba52a75102": {
+"date": "2027-01-02",
+"title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
+},
+"c4373aa06e": {
+"date": "2027-01-02",
+"title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
+},
+"5085c48145": {
+"date": "2027-01-02",
+"title": "Physical AI’s big year came with warning signs of a possible slowdown"
+},
+"51d23a277c": {
+"date": "2027-01-02",
+"title": "Plaud says a hacker may have accessed your private recordings and conversations"
+},
+"c6fd94d540": {
+"date": "2027-01-02",
+"title": "Meet the new tech laws of 2027"
+},
+"ade22c93c6": {
+"date": "2027-01-02",
+"title": "How to regain control of your feed if you’re sticking with social media"
+},
+"83307abb14": {
+"date": "2027-01-02",
+"title": "My AI Predictions for 2027"
+},
+"b36c773d41": {
+"date": "2027-01-02",
+"title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"
+},
+"a445a69c7d": {
+"date": "2027-01-02",
+"title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
+},
+"cabd9cbb4f": {
+"date": "2027-01-02",
+"title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
+},
+"6323401a8d": {
+"date": "2027-01-02",
+"title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"
 }
 }

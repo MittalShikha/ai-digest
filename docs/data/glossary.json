@@ -4,8 +4,18 @@
   "category": "Applications",
   "definition": "A system where a language model plans and takes multi-step actions toward a goal. It calls tools, browses, writes and runs code, and observes the results, rather than just answering a single prompt.",
   "first_seen": "2026-12-01",
-  "count": 46,
+  "count": 47,
   "recent": [
+   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "date": "2027-01-02"
+   },
+   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "date": "2027-01-02"
+   },
    {
     "title": "AI is coming up with math that even experts find strange",
     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -25,19 +35,9 @@
     "title": "Bringing real-time security oversight to AI agents",
     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "date": "2027-01-01"
-   },
-   {
-    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-    "url": "https://huggingface.co/papers/2612.48731",
-    "date": "2027-01-01"
-   },
-   {
-    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-    "url": "https://huggingface.co/papers/2612.47935",
-    "date": "2027-01-01"
    }
   ],
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "ai alignment": {
   "term": "AI Alignment",
@@ -319,6 +319,21 @@
   ],
   "last_seen": "2026-12-17"
  },
+ "distillation": {
+  "term": "Distillation",
+  "category": "Training",
+  "definition": "Training a smaller 'student' model to imitate a larger 'teacher' model's outputs, transferring much of its capability into a cheaper model.",
+  "first_seen": "2027-01-02",
+  "count": 1,
+  "recent": [
+   {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "date": "2027-01-02"
+   }
+  ],
+  "last_seen": "2027-01-02"
+ },
  "embedding": {
   "term": "Embedding",
   "category": "Fundamentals",
@@ -539,8 +554,13 @@
   "category": "Models",
   "definition": "A model whose trained parameters are publicly released, so anyone can download, run and fine-tune it locally. Licenses vary in how open they are.",
   "first_seen": "2026-12-03",
-  "count": 20,
+  "count": 21,
   "recent": [
+   {
+    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "date": "2027-01-02"
+   },
    {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -565,14 +585,9 @@
     "title": "Can you trust Hugging Face downloads as a metric of success?",
     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
     "date": "2026-12-21"
-   },
-   {
-    "title": "The Open Data Behind Nemotron Models",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "date": "2026-12-14"
    }
   ],
-  "last_seen": "2026-12-29"
+  "last_seen": "2027-01-02"
  },
  "pre-training": {
   "term": "Pre-training",
@@ -619,15 +634,20 @@
   "category": "Techniques",
   "definition": "Designing the instructions, examples and context given to a model to reliably get the desired behavior, without changing its weights.",
   "first_seen": "2026-12-06",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "date": "2027-01-02"
+   },
    {
     "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
     "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
     "date": "2026-12-06"
    }
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2027-01-02"
  },
  "reasoning model": {
   "term": "Reasoning Model",
@@ -714,8 +734,18 @@
   "category": "Applications",
   "definition": "Large models that connect perception and language to physical actions, letting robots generalize across tasks. Vision-Language-Action (VLA) models are a common form.",
   "first_seen": "2026-12-06",
-  "count": 19,
+  "count": 20,
   "recent": [
+   {
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "date": "2027-01-02"
+   },
+   {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "url": "https://huggingface.co/papers/2612.51119",
+    "date": "2027-01-02"
+   },
    {
     "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
     "url": "https://huggingface.co/papers/2612.48731",
@@ -735,19 +765,9 @@
     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
     "url": "https://huggingface.co/papers/2612.38897",
     "date": "2026-12-25"
-   },
-   {
-    "title": "MoRA-World: A World Robots Can Practice In",
-    "url": "https://huggingface.co/papers/2612.40964",
-    "date": "2026-12-25"
-   },
-   {
-    "title": "Parallelizing Flows for One-Pass Action Generation",
-    "url": "https://huggingface.co/papers/2612.37079",
-    "date": "2026-12-24"
    }
   ],
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "small language model": {
   "term": "Small Language Model",
@@ -769,8 +789,13 @@
   "category": "Models",
   "definition": "Automatic Speech Recognition: models that convert spoken audio into text.",
   "first_seen": "2026-12-11",
-  "count": 1,
+  "count": 2,
   "recent": [
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "date": "2027-01-02"
+   },
    {
     "title": "Google’s new Gemini transcription models are built right into the app",
     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
@@ -782,7 +807,7 @@
     "date": "2026-12-11"
    }
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2027-01-02"
  },
  "tool use": {
   "term": "Tool Use",
